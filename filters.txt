@@ -511,6 +511,15 @@ n.news.naver.com###channelBanner > .media_end_channel_banner_wrap
 n.news.naver.com##.media_end_head_info_variety_left
 n.news.naver.com##._TOGGLE.media_end_head_channel_button
 n.news.naver.com###likeItCountViewDiv > ._faceLayer.u_likeit_layer
+n.news.naver.com##body.n_news:has(article#dic_area) :is(.end_container > header.as_gnb,.u_ft_inner > footer,.ct_scroll_wrapper > .outside_area,#contents > .ad_box)
+n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area):style(width: 100% !important; max-width: 680px !important; min-width: 0 !important; margin-inline: auto !important; padding-inline: 0 !important)
+n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area)::before:style(display: none !important)
+n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area)::after:style(display: none !important)
+n.news.naver.com###newsct:has(article#dic_area):style(width: 100% !important; min-width: 0 !important; padding-inline: 0 !important)
+n.news.naver.com###ct.newsct:has(article#dic_area):style(width: 100% !important; box-sizing: border-box !important; padding-inline: 20px !important)
+n.news.naver.com###contents:has(article#dic_area):style(padding-inline: 0 !important)
+n.news.naver.com###ct.newsct:has(article#dic_area) .media_end_head_title:style(margin-inline: 0 !important)
+n.news.naver.com##article#dic_area:style(font-size: 18px !important; line-height: 1.8 !important)
 
 ! news.sbs.co.kr
 news.sbs.co.kr##.w_article_side
