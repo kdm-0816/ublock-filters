@@ -1353,6 +1353,10 @@ www.reddit.com##.mb-0.pt-md.mt-md.border-x-0.border-neutral-border-weak.border-s
 www.reddit.com##.xs\:block.hidden.py-md.rounded-2.bg-neutral-background-weak > .xs\:block.py-md
 www.reddit.com##.m\:border-t-0.mb-0.pt-md.mt-md.border-x-0.border-neutral-border-weak.border-solid.border-b-0.border-t-sm
 www.reddit.com##.items-center.flex.no-underline
+www.reddit.com##[slot="credit-bar"] .avatar
+www.reddit.com##.credit-bar-avatar-link
+www.reddit.com##shreddit-comments-page-ad
+www.reddit.com##shreddit-ad-post
 
 ! www.teamblind.com
 www.teamblind.com##.aside
