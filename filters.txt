@@ -1116,6 +1116,10 @@ section.blog.naver.com##a.item:nth-of-type(3)
 section.blog.naver.com##.menu_my_article > a.item:nth-of-type(3)
 section.blog.naver.com###gnb_notice_layer
 
+! substack.com
+substack.com##.single-post-container > .container:style(max-width:640px!important)
+substack.com##.available-content .body.markup :is(p,li):style(font-size:18px!important;line-height:1.8!important)
+
 ! tistory.com
 tistory.com##.tt_article_useless_p_margin:style(max-width:640px!important;margin-left:auto!important;margin-right:auto!important;font-size:18px!important;line-height:1.8!important)
 tistory.com##.tt_article_useless_p_margin :is(p,li,blockquote):style(font-size:18px!important;line-height:1.8!important)
