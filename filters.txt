@@ -1078,6 +1078,10 @@ namu.wiki##.live-recent
 namu.wiki##.content-tools
 namu.wiki##li.nav-item:nth-of-type(3)
 namu.wiki##li.nav-item:nth-of-type(4)
+namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > div > h1) ~ div:has(a[href^="/Go?q="])
+namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > div > h1) ~ div:has(#_gad_sidebar)
+namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > div > h1):style(flex:1 1 auto!important;min-width:0!important;max-width:none!important)
+namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > h1):style(box-sizing:border-box!important;width:100%!important;max-width:690px!important;margin-left:auto!important;margin-right:auto!important;font-size:18px!important;line-height:1.8!important)
 
 ! psat-bamdori.tistory.com
 psat-bamdori.tistory.com##.jb-blog-information-image.jb-blog-information
