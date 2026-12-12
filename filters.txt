@@ -1417,6 +1417,7 @@ www.amazon.co.jp##.a-spacing-top-medium.a-spacing-medium.a-alert-error.a-alert.a
 www.reddit.com##.cursor-pointer.leading-4.rounded-5.px-\[6px\].box-border.align-text-bottom.font-normal.text-12.max-w-full.truncate.inline-block.bg-tone-4
 www.reddit.com##author-flair-event-handler
 www.reddit.com##shreddit-comment [slot="commentAvatar"]
+www.reddit.com##shreddit-post-flair > a[href*="flair_name"] > span:style(filter: grayscale(100%) !important)
 
 ! 2026. 8. 11. https://search.naver.com
 search.naver.com###fdr-df0b619717bd4b138c05b0550f098afb
@@ -2573,6 +2574,8 @@ m.naver.com##div.brick-vowel > .id_comp_home_feed.grid1
 m.naver.com##.type_square_card.comp_container
 www.donga.com##.panthomAd-ad-loader
 www.donga.com##.inner_aside.inner > aside
+www.donga.com##.view_body .inner.inner_aside > .main_view:style(grid-column: 1 / -1 !important; max-width: 800px !important; margin-inline: auto !important; width: 100% !important)
+www.donga.com##.view_head > .inner:style(max-width: 832px !important; margin-inline: auto !important)
 ||image.donga.com/donga_v1/images/img_series_bg03.png$image
 www.donga.com##.publish.issue_sub02.issue_sub.subscribe_wrap
 www.donga.com##.comment_ui
