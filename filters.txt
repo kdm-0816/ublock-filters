@@ -420,9 +420,10 @@ www.naver.com##.link_service
 www.naver.com##.api_atcmp_wrap
 www.naver.com##.MyView-module__info_security_setting___vFCDd
 www.naver.com##.MyView-module__thumb_setting___WBtqF
-www.naver.com##.search_area
 www.naver.com###footer
 www.naver.com##.SettingView-module__type_system___D2RuT.SettingView-module__btn_setting___eRCMw
+www.naver.com###shopping
+www.naver.com##div[class^="Layout-module__banner_area"]
 
 ! www.startpage.com
 www.startpage.com##.css-1hcywgz.search-suggest
