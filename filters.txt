@@ -1496,6 +1496,9 @@ read.amazon.co.jp##.in-toolbar.ios.kindle-app-banner
 search.shopping.naver.com##._footer_footer_area_sGI8C
 search.shopping.naver.com##.brandStorePromotionBanner_banner__PlDMt
 search.shopping.naver.com##._nlog_impression_element._nlog_click._gnbContent_link_search_p7UXH
+search.shopping.naver.com##li.composite_card_container:has(a[data-shp-contents-grp="ad"])
+search.shopping.naver.com##[id^="basic_product_card_information_"] :is([class^="reviewStat_star__"],[class^="priceTag_discount_ratio__"],[class^="priceTag_lowest_price_badge__"],[class^="deliveryBadge_delivery_badge__"],[class^="mallBadge_mall_badge__"]):style(filter: grayscale(100%) !important)
+search.shopping.naver.com##[class*="asideSection"] span[class^="_image_type_"]:style(filter: grayscale(100%) !important)
 
 ! shopping.naver.com
 shopping.naver.com##._footer_footer_area_sGI8C
