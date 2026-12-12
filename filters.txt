@@ -1947,6 +1947,9 @@ www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-o
 www.youtube.com###avatar-btn
 www.youtube.com##.ytwHowThisWasMadeSectionViewModelHost
 www.youtube.com###section-items > ytd-guide-entry-renderer.ytd-guide-collapsible-section-entry-renderer.style-scope:nth-of-type(1)
+www.youtube.com##ytd-ad-slot-renderer
+www.youtube.com##ytd-mini-guide-entry-renderer:has(> a[href="/shorts/"])
+www.youtube.com##yt-chip-cloud-chip-renderer:has-text(/^\s*Shorts\s*$/)
 
 ! youtube.com
 youtube.com##yt-searchbox > [class*=ComponentSuggestion]
