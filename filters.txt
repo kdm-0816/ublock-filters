@@ -633,14 +633,23 @@ www.donga.com##.view_head_setting
 www.donga.com##.is_tool.is_fix.sub_page
 www.donga.com##.panthomAd-ad-loader
 www.donga.com##.inner_aside.inner > aside
-www.donga.com##.view_body .inner.inner_aside > .main_view:style(grid-column: 1 / -1 !important; max-width: 800px !important; margin-inline: auto !important; width: 100% !important)
-www.donga.com##.view_head > .inner:style(max-width: 832px !important; margin-inline: auto !important)
 www.donga.com##.publish.issue_sub02.issue_sub.subscribe_wrap
 www.donga.com##.comment_ui
 www.donga.com##.view_foot
 www.donga.com##.sub_inner > .sub_news_sec
 www.donga.com###is_trend_m > .trend_list_wrap.side_list_wrap
 www.donga.com##.news_subscription
+www.donga.com##[id^="view_ad"]
+www.donga.com##[class^="view_ad"]
+www.donga.com##[class^="view_m_ad"]
+www.donga.com##html > ins[id^="gpt_unit_"]
+www.donga.com##.view_body .inner.inner_aside > .main_view:style(grid-column: 1 / -1 !important; max-width: 640px !important; margin-inline: auto !important; width: auto !important)
+www.donga.com##.view_head > .inner:style(display: block !important; max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important)
+www.donga.com##.main_view > .news_view:style(width: auto !important; max-width: 100% !important; font-size: 18px !important; line-height: 1.8 !important)
+www.donga.com##.news_view img:style(max-width: 100% !important; height: auto !important)
+www.donga.com##.news_view iframe:style(max-width: 100% !important)
+www.donga.com##.view_body .inner.inner_aside:style(min-height: 0 !important; column-gap: 0 !important)
+www.donga.com###wrapper.view_page:style(padding-top: 0 !important)
 
 ! www.etnews.com
 www.etnews.com##.topnews
