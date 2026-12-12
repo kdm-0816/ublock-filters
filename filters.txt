@@ -1,6 +1,6 @@
 ! Title: 동민 uBlock 필터
 ! Description: PC·휴대폰·태블릿 공용 사용자 필터 (uBlock Origin)
-! Expires: 6 hours
+! Expires: 4 hours
 ! Homepage: https://github.com/kdmo-o/ublock-filters
 
 ! 2026. 2. 21. https://www.naver.com
