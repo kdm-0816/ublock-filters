@@ -1233,15 +1233,12 @@ m.dcinside.com##.lazy.written_dccon
 m.dcinside.com##.cbg_3b4890.txtdccon.written_dccon
 m.dcinside.com##.dccon-view-box
 m.dcinside.com##.detail-top-lst
-m.dcinside.com##.nick
-m.dcinside.com##li:nth-of-type(2)
 m.dcinside.com###img_comment_open_btn1102759
 m.dcinside.com##[href="https://nstatic.dcinside.com/dc/m/useinfo/use.html"]
 m.dcinside.com###callAppBtn
 m.dcinside.com##[href="https://m.dcinside.com/galltotal"]
 m.dcinside.com##div.ft-util > [href]
 m.dcinside.com##section.grid:nth-of-type(6)
-m.dcinside.com##section.grid:nth-of-type(7)
 m.dcinside.com##.swiper-wrapper.menu-scroll-lst
 m.dcinside.com##.blue.lt
 m.dcinside.com##.reco-cicle-lst
