@@ -915,7 +915,10 @@ brunch.co.kr##.wrap_article_footer_banner
 brunch.co.kr##.wrap_page_article
 brunch.co.kr##.slot_feature_today
 brunch.co.kr##.info_cheer
-brunch.co.kr##astro-island > .wrap_related_article
+brunch.co.kr###ArticleView .wrap_item:style(width:auto!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
+brunch.co.kr###ArticleView p.item_type_text:style(font-size:18px!important;line-height:1.8!important)
+brunch.co.kr###ArticleView p.item_type_text span:style(font-size:inherit!important;line-height:inherit!important)
+brunch.co.kr##.wrap_related_article
 
 ! dict.naver.com
 dict.naver.com##.gnb_mail > .gnb_ico_num
