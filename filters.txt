@@ -701,6 +701,13 @@ www.hani.co.kr##.ArticleDetailView_audioWrap__559ME > div
 www.hani.co.kr##.article_taboolaWrap__nHWbJ.article_bottomSection__drt1W
 www.hani.co.kr##.BaseProgressBar_progress__UU_d5
 www.hani.co.kr##.HeaderMobile_header__D9L0Q
+www.hani.co.kr##.article-text [class*="ArticleDetailContent_adWrap"]
+www.hani.co.kr##[class^="BaseAd_adWrapper"]
+www.hani.co.kr##[class^="ArticleDetail_taboolaWrap"]
+www.hani.co.kr##html > ins[id^="gpt_unit_"]
+www.hani.co.kr##[class^="ArticleDetail_viewWrap"]:style(max-width: 640px !important; width: auto !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important)
+www.hani.co.kr##article[class^="ArticleDetailView_article"]:style(width: auto !important; max-width: none !important)
+www.hani.co.kr##.article-text p.text:style(font-size: 18px !important; line-height: 1.8 !important)
 
 ! www.hankookilbo.com
 www.hankookilbo.com##.no-print.py-8.text-center.justify-center.flex-col.flex
