@@ -3791,7 +3791,6 @@ claude.ai##.duration-300.transition-opacity
 ! 2026. 8. 10. https://annas-archive.pk
 ! 2026. 8. 10. https://arca.live
 ! 2026. 8. 10. https://www.reddit.com
-www.reddit.com##[src]
 
 ! 2026. 8. 11. https://www.reddit.com
 ! 2026. 8. 12. https://www.startpage.com
