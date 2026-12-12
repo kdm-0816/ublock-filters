@@ -1919,7 +1919,10 @@ www.yes24.com###bookclubFirstOrdPopUpBanner > .marketingTp.sizeTp01.yPartnerPop
 www.yes24.com##.cateCrC
 www.yes24.com##.yBotBn
 www.yes24.com##.cateENT
-www.yes24.com##.bdr_top.gd_infoTb
+www.yes24.com###buyNCateGoodsWrap
+www.yes24.com##.star.rating:style(filter: grayscale(100%) !important)
+www.yes24.com##.iconC:style(filter: grayscale(100%) !important)
+www.yes24.com##.ico_present:style(filter: grayscale(100%) !important)
 
 ! ===== 동영상 =====
 
