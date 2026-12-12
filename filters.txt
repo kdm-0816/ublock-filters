@@ -1109,6 +1109,15 @@ section.blog.naver.com##a.item:nth-of-type(3)
 section.blog.naver.com##.menu_my_article > a.item:nth-of-type(3)
 section.blog.naver.com###gnb_notice_layer
 
+! tistory.com
+tistory.com##.tt_article_useless_p_margin:style(max-width:640px!important;margin-left:auto!important;margin-right:auto!important;font-size:18px!important;line-height:1.8!important)
+tistory.com##.tt_article_useless_p_margin :is(p,li,blockquote):style(font-size:18px!important;line-height:1.8!important)
+tistory.com##.tt_article_useless_p_margin img:style(max-width:100%!important;height:auto!important)
+tistory.com##.tt_article_useless_p_margin :is(iframe,video,embed,object,figure):style(max-width:100%!important;box-sizing:border-box!important)
+tistory.com###tt-body-page .related-articles
+tistory.com###tt-body-page .jb-column-sidebar
+tistory.com###tt-body-page .jb-column-content:style(float:none!important;box-sizing:content-box!important;width:auto!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
+
 ! ===== 커뮤니티 =====
 
 ! arca.live
