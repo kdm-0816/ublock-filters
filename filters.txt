@@ -353,13 +353,14 @@ www.google.com###rso > div.MjjYud > .vt6azd.Ww4FFb.wHYlTd.AuVD > .Wt5Tfe
 www.google.com###mdlogo
 www.google.com###_8rhaasvEHLnmosUP0M7xsA4_5
 www.google.com###bres > .ULSxyf
-www.google.com###rso > .ULSxyf
 www.google.com##.EyBRub.UUbT9
 www.google.com##.SSwjIe.KxwPGc
 www.google.com##.uU7dJb
 www.google.com##.Ib7Efc
 www.google.com##.SLPe5b > .B4GxFc > div
 www.google.com##.M8OgIe.bzXtMb > .EjQTId.YNk70c
+www.google.com###rso > .ULSxyf:has([data-aim-bootstrapper])
+www.google.com###tvcap
 
 ! www.naver.com
 ! #feed와 자식 헤더 유지: 조상 규칙의 예외 적용 시 자식 숨김이 필요.
