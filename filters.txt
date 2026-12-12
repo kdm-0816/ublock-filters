@@ -763,6 +763,13 @@ www.joongang.co.kr##.fixed.default.re.sticky_menu
 www.joongang.co.kr###breakingnews_ticker > .layer_body
 www.joongang.co.kr##.related_link
 www.joongang.co.kr##.series_list_wrap
+www.joongang.co.kr##.ad_wrap
+www.joongang.co.kr##html > ins[id^="gpt_unit_"]
+www.joongang.co.kr##section.contents > article.article:style(max-width: 640px !important; width: auto !important; margin-inline: auto !important; box-sizing: content-box !important; float: none !important)
+www.joongang.co.kr##article.article > .article_header:style(width: auto !important; max-width: none !important)
+www.joongang.co.kr###article_body:style(width: auto !important; max-width: none !important)
+www.joongang.co.kr###article_body .ab_photo:style(max-width: 100% !important; margin-inline: auto !important)
+www.joongang.co.kr###article_body p:not(.caption):style(font-size: 18px !important; line-height: 1.8 !important)
 
 ! www.khan.co.kr
 www.khan.co.kr##.article-wrap > .list-wrap
