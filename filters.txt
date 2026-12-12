@@ -1740,6 +1740,18 @@ www.amazon.co.jp###sc-saved-889380a2-15af-45f5-a4af-191531a0e730 > .sc-list-item
 www.amazon.co.jp###nav-app-banner-container
 www.amazon.co.jp##._books-deals-explorer-card_style_explorer-container__1pwFh
 www.amazon.co.jp##._books-deals-explorer-card_HeaderBanner_header__MEqOb.a-section
+www.amazon.co.jp##.s-result-item.AdHolder
+www.amazon.co.jp##.s-result-item:has([cel_widget_id^="MAIN-FEATURED_ASINS_LIST"])
+www.amazon.co.jp##.s-result-item:has([cel_widget_id^="MAIN-TEXT_REFORMULATION"])
+www.amazon.co.jp###amsDetailRight-dramabot_feature_div
+www.amazon.co.jp###heroQuickPromo_feature_div
+www.amazon.co.jp##[cel_widget_id^="p13n-desktop-carousel_DetailPage"]
+www.amazon.co.jp##[cel_widget_id^="desktop-dp-sims_"]
+www.amazon.co.jp##[cel_widget_id^="multi-brand-lifestyle-creative-desktop"]
+www.amazon.co.jp##[cel_widget_id^="p13n-rvi_"]
+www.amazon.co.jp##i[class*="a-icon-star"]:style(filter: grayscale(100%) !important)
+www.amazon.co.jp##.a-badge:style(filter: grayscale(100%) !important)
+www.amazon.co.jp##.mvt-ac-badge-wrapper:style(filter: grayscale(100%) !important)
 
 ! www.amazon.com
 www.amazon.com###gwm-Deck-cf
