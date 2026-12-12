@@ -1416,6 +1416,7 @@ www.amazon.co.jp##.a-spacing-top-medium.a-spacing-medium.a-alert-error.a-alert.a
 ! 2026. 8. 11. https://www.reddit.com
 www.reddit.com##.cursor-pointer.leading-4.rounded-5.px-\[6px\].box-border.align-text-bottom.font-normal.text-12.max-w-full.truncate.inline-block.bg-tone-4
 www.reddit.com##author-flair-event-handler
+www.reddit.com##shreddit-comment [slot="commentAvatar"]
 
 ! 2026. 8. 11. https://search.naver.com
 search.naver.com###fdr-df0b619717bd4b138c05b0550f098afb
