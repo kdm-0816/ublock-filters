@@ -1138,6 +1138,9 @@ arca.live##div.row:nth-of-type(23)
 arca.live##div.row:nth-of-type(24)
 arca.live##div.row:nth-of-type(25)
 arca.live##div.row:nth-of-type(4)
+arca.live##div.avatar
+arca.live##.channel-icon-link
+arca.live##.badge:style(filter: grayscale(100%) !important)
 
 ! bbs.ruliweb.com
 bbs.ruliweb.com##.side_wrapper
