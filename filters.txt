@@ -468,6 +468,23 @@ biz.chosun.com###kr-data-container
 biz.chosun.com##div.layout--bg:nth-of-type(1) > .grid__col--sm-12.grid__col--md-12.grid__col--lg-12
 biz.chosun.com##.width--100.flex--align-items-center.flex--justify-space-between.flex.\|.article-dateline__bottom
 biz.chosun.com##.story-card--sm.false.box--hidden-md.box--hidden-lg.hide-liveblogging.hide-deck.\|.story-card-wrapper--art-only.story-card-wrapper--null.story-card-wrapper
+biz.chosun.com##div.article > footer.layout--footer
+biz.chosun.com##.layout__article-header > .box--bg-grey-10
+biz.chosun.com##.article-control-bar
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper:has(.article-tags)
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper:has(.article-related-content)
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper:has(.story-card)
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper:has(.story-feed)
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper:has(.comment-feed)
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper.box--bg-null
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper.box--bg-grey-10
+biz.chosun.com##article.layout__article-main > .flex-chain-wrapper.box--bg-grey-20
+biz.chosun.com##article.layout__article-main > .separator-container
+biz.chosun.com##.arcad-wrapper
+biz.chosun.com##body > div[id^="mobonDivBanner"]
+biz.chosun.com##.article-header__headline-container:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important)
+biz.chosun.com##article.layout__article-main:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important; flex: 1 1 auto !important)
+biz.chosun.com##p.article-body__content-text:style(font-size: 18px !important; line-height: 1.8 !important)
 
 ! health.chosun.com
 health.chosun.com##.hranking
