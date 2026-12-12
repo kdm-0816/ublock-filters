@@ -612,6 +612,17 @@ www.chosun.com##.grid__col--sm-12.grid__col--md-12.grid__col--lg-8-1.\|.layout__
 www.chosun.com##.box--border-horizontal-bottom.box--border-horizontal.box--border-black.box--border.scroll.grid__container-centered.grid__container.flex--justify-end.flex--direction-column.flex.\|.nav
 www.chosun.com##div.box--hidden-md.box--hidden-lg.box--border-horizontal-top.box--border-horizontal.box--border-xs.box--border-black.box--border.box--bg-undefined.box--pad-top-xs.width--100.box--margin-top-xxl-3.\|.sm.flex-chain-wrapper
 www.chosun.com##.article-body__content-rawhtml.article-body__content > div
+www.chosun.com##div.article > div.layout--bg:first-child
+www.chosun.com##div.article > footer.layout--footer
+www.chosun.com##.layout__article-header > .box--bg-grey-10
+www.chosun.com##article.layout__article-main > div.flex-chain-wrapper:first-child
+www.chosun.com##article.layout__article-main > .article-tags
+www.chosun.com##article.layout__article-main > .separator-container
+www.chosun.com##article.layout__article-main > .il-ar-bt-tracking-root
+www.chosun.com##.arcad-wrapper
+www.chosun.com##.article-header__headline-container:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important)
+www.chosun.com##article.layout__article-main:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important; flex: 1 1 auto !important)
+www.chosun.com##p.article-body__content-text:style(font-size: 18px !important; line-height: 1.8 !important)
 
 ! www.donga.com
 www.donga.com##.expression_wrap
