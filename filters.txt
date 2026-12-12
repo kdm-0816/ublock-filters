@@ -1479,7 +1479,7 @@ checkout.coupang.com###wa-footer
 checkout.gmarket.co.kr##.list__service-all
 
 ! coupang.com
-coupang.com##.fw-text-red-700:has-text(원):style(color: #ffffff !important;)
+coupang.com##img[data-badge-id]:style(filter: grayscale(100%) !important)
 
 ! event.yes24.com
 event.yes24.com##.yesGiftCont
