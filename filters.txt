@@ -320,13 +320,12 @@ search.naver.com##div[data-fender-root][data-block-id^="shortents/"]
 search.naver.com##div[data-fender-root][data-block-id^="aipick/"]
 ! 상단 탭의 "클립" 메뉴
 search.naver.com##div.tab_menu:has(> a[href*="ssc=tab.clip.all"])
-search.naver.com##div.tab_menu:nth-of-type(3) > .tab
-search.naver.com##div.tab_menu:nth-of-type(5) > .tab
-search.naver.com##div.tab_menu:nth-of-type(6) > .tab
-search.naver.com##div.tab_menu:nth-of-type(8) > .tab
-search.naver.com##div.tab_menu:nth-of-type(9) > .tab
 search.naver.com##._nav_more.nav_more
-search.naver.com##div.tab_menu:nth-of-type(7) > .tab
+search.naver.com##div.tab_menu:has(> a[href*="ssc=tab.influencer"])
+search.naver.com##section:has(> div[id^="pcPowerLink"])
+search.naver.com##.brand_search
+search.naver.com##div[data-fender-root][data-block-id^="review/prs_jsxon_review_powercontents"]
+search.naver.com##div[data-fender-root][data-block-id^="related-questions/"]
 
 ! start.duckduckgo.com
 start.duckduckgo.com##.minimal-homepage_minimalHeroLogo__AI9lc
