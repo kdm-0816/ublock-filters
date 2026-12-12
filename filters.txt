@@ -1129,6 +1129,12 @@ tistory.com###tt-body-page .related-articles
 tistory.com###tt-body-page .jb-column-sidebar
 tistory.com###tt-body-page .jb-column-content:style(float:none!important;box-sizing:content-box!important;width:auto!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
 
+! wikipedia.org
+wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #content > :is(.vector-page-titlebar,.vector-page-toolbar,#bodyContent):style(width:100%!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
+wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output p:style(font-size:max(18px,1em)!important;line-height:1.8!important)
+wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output section > :is(ul,ol) > li:style(font-size:max(18px,1em)!important;line-height:1.8!important)
+wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output > :is(ul,ol) > li:style(font-size:max(18px,1em)!important;line-height:1.8!important)
+
 ! ===== 커뮤니티 =====
 
 ! arca.live
