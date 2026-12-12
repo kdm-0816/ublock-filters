@@ -1642,17 +1642,13 @@ www.aladin.co.kr###pBanner1
 www.aladin.co.kr##div.info_list:nth-of-type(3) > ul > li:nth-of-type(5)
 www.aladin.co.kr##div.Ere_ht18.Ere_fs15:nth-of-type(1)
 www.aladin.co.kr##div.Ere_prod_mconts_box:nth-of-type(4)
-www.aladin.co.kr##.Ere_ht18.Ere_fs15.info_list > a[href="javascript:void(0);"]
 www.aladin.co.kr##div.info_list:nth-of-type(5) > ul > li:nth-of-type(1)
 www.aladin.co.kr##div.info_list:nth-of-type(5) > ul > li:nth-of-type(5)
 www.aladin.co.kr##.auto_complete_layer
 www.aladin.co.kr##.SM_search_keyword
 www.aladin.co.kr##div.Ere_prod_blogwrap > div.Ere_prod_mblog_box > .Ere_prod_mblog_L
 www.aladin.co.kr###wa_SearchResult_wa_search3_Result1_Wa_search_sponsorlink1_lblTopBannerImage
-www.aladin.co.kr##div.ss_book_box:nth-of-type(1) > table > tbody > tr > td:nth-of-type(3) > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1) > .ss_book_list > ul > li:nth-of-type(5)
-www.aladin.co.kr##.HL_star
 www.aladin.co.kr##a.Ere_fs13.Ere_sub_gray8
-www.aladin.co.kr##.Ere_prod_mblog_R > div.hundred_list > .HL_write > .blog_list3 [href]
 www.aladin.co.kr##.HL_write > .blog_list3 > ul > li > .right > div.Ere_btn_blog_sym > [href="javascript:void(0);"]
 www.aladin.co.kr##div.hundred_list > .blog_list3 > ul > li > .right > div.Ere_btn_blog_sym > [href="javascript:void(0);"]
 www.aladin.co.kr##.ebook_info_txt
@@ -1670,7 +1666,6 @@ www.aladin.co.kr##.new.w_footer_wrap2
 www.aladin.co.kr##.logo > [href^="/m/main.aspx"]
 www.aladin.co.kr##.keyword_box
 www.aladin.co.kr###default_section
-www.aladin.co.kr##div:nth-of-type(10)
 www.aladin.co.kr##div.pdp_AREA2:nth-of-type(30)
 www.aladin.co.kr##.samsungcard_wrap_m
 www.aladin.co.kr##.samsung_price_wrap2.pdp_mt2.areawrap
@@ -1702,11 +1697,14 @@ www.aladin.co.kr##li:nth-of-type(5) > .Litem
 www.aladin.co.kr##li:nth-of-type(5) > div.Ritem:nth-of-type(2)
 www.aladin.co.kr##div.info_list:nth-of-type(2) > ul > li:nth-of-type(1)
 www.aladin.co.kr##div.info_list:nth-of-type(2) > ul > li:nth-of-type(3)
-www.aladin.co.kr##div.ss_book_list:nth-of-type(1) > ul > li:nth-of-type(4)
 www.aladin.co.kr##div.ss_book_list:nth-of-type(2) > ul > li:nth-of-type(1)
 www.aladin.co.kr##.fixedBasket.Ere_layer_basket_bg
 www.aladin.co.kr##.ad_box
 www.aladin.co.kr##.open.welcome_layer_out_new
+www.aladin.co.kr##.star_score:style(filter: grayscale(100%) !important)
+www.aladin.co.kr##.HL_star:style(filter: grayscale(100%) !important)
+www.aladin.co.kr##.Ere_ht18.Ere_fs15.info_list > a[onclick^="showRankLayer"]:style(filter: grayscale(100%) !important)
+www.aladin.co.kr##.ss_book_list .ss_ht1:style(filter: grayscale(100%) !important)
 
 ! www.amazon.co.jp
 www.amazon.co.jp###pageContent > .celwidget
