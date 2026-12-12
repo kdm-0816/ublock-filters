@@ -801,6 +801,13 @@ www.khan.co.kr##.i-amphtml-layout.i-amphtml-built.i-amphtml-layout-nodisplay.i-a
 www.khan.co.kr##.bd_null.view_sec_wrap
 www.khan.co.kr##div.view_sec_wrap:nth-of-type(1)
 www.khan.co.kr##.wrap_bnr_shortcut
+www.khan.co.kr##[class^="banner-"]
+www.khan.co.kr##.ad-txt-picbtm
+www.khan.co.kr##.ad-wrap
+www.khan.co.kr##main:has(> section.article-wrap) ~ footer
+www.khan.co.kr##.btn-top
+www.khan.co.kr##section.article-wrap > article:style(max-width: 640px !important; width: auto !important; flex: 1 1 auto !important; min-width: 0 !important; margin-inline: auto !important; box-sizing: content-box !important)
+www.khan.co.kr###articleBody p.content_text:style(font-size: 18px !important; line-height: 1.8 !important)
 
 ! www.kmib.co.kr
 www.kmib.co.kr##.hidden_xs.hidden_sm.hidden_md.lline_lgnor.col_sm12.col_md12.aside
