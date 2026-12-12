@@ -1185,10 +1185,6 @@ gall.dcinside.com##.coment_dccon_img
 gall.dcinside.com##.daesgeulopen.sp_btnimg.btn_imgcmtopen
 gall.dcinside.com##.cbg_333333.coment_dccon_txt
 gall.dcinside.com##.clear.comment_dccon
-gall.dcinside.com##.ub-writer.gall_writer > .addbox > .in.nickname > em
-gall.dcinside.com##b > .in.nickname > em
-gall.dcinside.com##.addbox > .nickname > em
-gall.dcinside.com##.clear.cmt_info > .addbox > .cmt_nickbox > .ub-writer.gall_writer > .in.nickname > em
 gall.dcinside.com##.in.me.nickname > em
 gall.dcinside.com###reply_li_216070 > .clear.reply_info > .addbox > .cmt_nickbox > .ub-writer.gall_writer > .in.nickname > em
 gall.dcinside.com###reply_li_216051 > .clear.reply_info > .addbox > .cmt_nickbox > .ub-writer.gall_writer > .in.nickname > em
@@ -1198,24 +1194,22 @@ gall.dcinside.com##.icon_recomtxt.icon_img
 gall.dcinside.com##.written_dccon
 gall.dcinside.com##.mention
 gall.dcinside.com###reply_li_5706214 > .clear.reply_info > .addbox > .cmt_nickbox > .ub-writer.gall_writer > .in.nickname
-gall.dcinside.com##.fl > span > .in.nickname > em
 gall.dcinside.com##.alarm.pop_wrap.rtbAlarmPopup
-gall.dcinside.com###searchform > fieldset
 gall.dcinside.com##.clear.fl > li:nth-of-type(5)
 gall.dcinside.com##.info_policy > [href]
 gall.dcinside.com##.right_content > div
 gall.dcinside.com##.gnb_bar
 gall.dcinside.com##.issue_wrap
 gall.dcinside.com##.vst.newvisit_history
-gall.dcinside.com##.clear.top_search
 gall.dcinside.com##.dc_logo
 gall.dcinside.com##.gallery_box.issuebox
 gall.dcinside.com##.inner_box > div.inner
 gall.dcinside.com###zzbang_div
 gall.dcinside.com##.all_list
 gall.dcinside.com##.visit_bookmark
-gall.dcinside.com##.wrap_search
 gall.dcinside.com##.dclogo
+gall.dcinside.com##.cmt_list > li.dory
+gall.dcinside.com##.gall_list tbody tr:has(.icon_ad)
 
 ! m.cafe.naver.com
 m.cafe.naver.com##.type_mini.subscribe_layer_wrap
