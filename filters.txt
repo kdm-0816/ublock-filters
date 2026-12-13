@@ -1212,7 +1212,7 @@ tistory.com###tt-body-page .tt_article_useless_p_margin :is(p,li,blockquote):is(
 tistory.com###tt-body-page .tt_article_useless_p_margin > p:not(:has(> :is(br,img,iframe,video,embed,object,figure))) + p:not([style*="margin" i],:has(> :is(br,img,iframe,video,embed,object,figure))):style(margin-top:var(--mixdog-blog-paragraph,1.2em)!important)
 
 ! wikipedia.org
-wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #content > :is(.vector-page-titlebar,.vector-page-toolbar,#bodyContent):style(width:100%!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
+wikipedia.org##body.ns-0.action-view:not(.skin-minerva):not(:has(table.diff)) #content > :is(.vector-page-titlebar,.vector-page-toolbar,#bodyContent):style(width:100%!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
 wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output p:style(font-size:max(18px,1em)!important;line-height:1.8!important)
 wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output section > :is(ul,ol) > li:style(font-size:max(18px,1em)!important;line-height:1.8!important)
 wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output > :is(ul,ol) > li:style(font-size:max(18px,1em)!important;line-height:1.8!important)
