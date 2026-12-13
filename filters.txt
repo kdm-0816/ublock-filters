@@ -1291,6 +1291,10 @@ cafe.naver.com##.like_article
 cafe.naver.com##.box_left > .button_comment
 cafe.naver.com##.se-section-align-.se-l-default.se-section-image.se-section > .se-module-image.se-module > .__se_link.__se_image_link.se-module-image-link
 
+! dcinside.com
+dcinside.com,reddit.com##:root:not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:style(filter: grayscale(100%) !important)
+dcinside.com,reddit.com##:is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):style(filter: grayscale(100%) !important)
+
 ! gall.dcinside.com
 gall.dcinside.com###kakao_search
 gall.dcinside.com##.result_guide > p
@@ -1404,6 +1408,10 @@ old.reddit.com##div.spacer:nth-of-type(2)
 old.reddit.com##.titlebox
 old.reddit.com##div.spacer:nth-of-type(4)
 
+! reddit.com
+reddit.com##style#community-styles-style-element:remove()
+reddit.com##games-section-badge-wrapper:style(filter: grayscale(100%) !important)
+
 ! www.dcinside.com
 www.dcinside.com##.p_1.typet_list > li > .main_log
 www.dcinside.com##.clear.main_content
@@ -1454,7 +1462,6 @@ www.reddit.com##.nd\:visible > faceplate-expandable-section-helper > .rounded-no
 www.reddit.com##.cursor-pointer.leading-4.rounded-5.px-\[6px\].box-border.align-text-bottom.font-normal.text-12.max-w-full.truncate.inline-block.bg-tone-4
 www.reddit.com##author-flair-event-handler
 www.reddit.com##shreddit-comment [slot="commentAvatar"]
-www.reddit.com##shreddit-post-flair > a[href*="flair_name"] > span:style(filter: grayscale(100%) !important)
 www.reddit.com###sink-it-next-next-gen
 www.reddit.com###sink-it-back-to-top
 www.reddit.com##.res-floater-belowNavbar
@@ -1560,6 +1567,9 @@ checkout.gmarket.co.kr##.list__service-all
 
 ! coupang.com
 coupang.com##img[data-badge-id]:style(filter: grayscale(100%) !important)
+coupang.com##:root:not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
+coupang.com##:is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
+coupang.com##form.search-form:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
 
 ! event.yes24.com
 event.yes24.com##.yesGiftCont
