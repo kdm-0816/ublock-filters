@@ -1206,6 +1206,7 @@ tistory.com###tt-body-page .related-articles
 tistory.com###tt-body-page .jb-column-sidebar
 tistory.com###tt-body-page .jb-column-content:style(float:none!important;box-sizing:content-box!important;width:auto!important;max-width:var(--mixdog-width)!important;margin-inline:auto!important)
 tistory.com##.tt_article_useless_p_margin:style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+tistory.com###tt-body-page #content > .inner > #article-view.entry-content:has(> .tt_article_useless_p_margin):style(padding-inline:0!important)
 tistory.com###tt-body-page .tt_article_useless_p_margin:not([style*="font-size" i],[style*="line-height" i]):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
 tistory.com###tt-body-page .tt_article_useless_p_margin :is(p,li,blockquote):is([data-ke-size="size14"],[data-ke-size="size16"],[data-ke-size="size18"],:not([data-ke-size])):not([style*="font-size" i],[style*="line-height" i],[style*="font-size" i] *,[data-ke-size]:not([data-ke-size="size14"],[data-ke-size="size16"],[data-ke-size="size18"]) *,:has(:is(img,iframe,video,embed,object,figure))):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
 tistory.com###tt-body-page .tt_article_useless_p_margin > p:not(:has(> :is(br,img,iframe,video,embed,object,figure))) + p:not([style*="margin" i],:has(> :is(br,img,iframe,video,embed,object,figure))):style(margin-top:var(--mixdog-blog-paragraph,1.2em)!important)
