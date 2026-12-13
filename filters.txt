@@ -673,7 +673,7 @@ www.donga.com##.news_view iframe:style(max-width: 100% !important)
 www.donga.com##.view_body .inner.inner_aside:style(min-height: 0 !important; column-gap: 0 !important)
 www.donga.com###wrapper.view_page:style(padding-top: 0 !important)
 www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki,old.reddit.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
 www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 www.donga.com##.view_body .inner.inner_aside > .main_view:style(grid-column: 1 / -1 !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; width: auto !important)
 www.donga.com##.view_head > .inner:style(display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important; width: auto !important)
@@ -1304,6 +1304,7 @@ gall.dcinside.com##.morebox.recomuse_y.btn_recommend_box
 gall.dcinside.com##.positionr
 gall.dcinside.com##.dark.join_tip.pop_tipbox
 gall.dcinside.com##.tip_nomem_nick.tip_box2
+gall.dcinside.com###dcimg_num_tip
 gall.dcinside.com##[href="https://gallog.dcinside.com"]
 gall.dcinside.com##[href="https://gall.dcinside.com/"]
 gall.dcinside.com##[href="https://gall.dcinside.com/p"]
@@ -1377,6 +1378,8 @@ m.dcinside.com##section.grid > .md-tit-box > .md-tit
 m.dcinside.com##.reco-icon-lst
 m.dcinside.com##.ft-color.tab-basic > .tab-lst
 m.dcinside.com##.cbg_b4b4e1.txtdccon.written_dccon
+m.dcinside.com###light_tipbox
+m.dcinside.com###aivotePumTip
 
 ! m.ppomppu.co.kr
 m.ppomppu.co.kr##.cmAr
@@ -1407,6 +1410,42 @@ old.reddit.com##.account-activity-box [href]
 old.reddit.com##div.spacer:nth-of-type(2)
 old.reddit.com##.titlebox
 old.reddit.com##div.spacer:nth-of-type(4)
+old.reddit.com##:root:style(--mixdog-width: min(680px, var(--mixdog-page, 80vw) - 20px) !important)
+old.reddit.com##:where(#header, body > div.content) :not(input, textarea, button, select, code, pre, .md-spoiler-text, .error):style(color: inherit !important)
+old.reddit.com##:is(.tagline, .flat-list.buttons, .domain, .midcol, .rank, .morecomments, .nextprev, .panestack-title, .menuarea, #header-bottom-right):style(opacity: 0.7 !important)
+old.reddit.com##.md a:style(text-decoration: underline !important; text-decoration-thickness: 1px !important; text-underline-offset: 0.15em !important)
+old.reddit.com##a.title:visited:style(color: rgb(95, 95, 95) !important)
+old.reddit.com##html[data-darkreader-scheme="dark"] a.title:visited:style(color: rgb(150, 150, 150) !important)
+old.reddit.com##.res-nightmode a.title:visited:style(color: rgb(150, 150, 150) !important)
+old.reddit.com##.commentarea .menuarea:style(margin: 0 0 10px !important)
+old.reddit.com###header-bottom-left .tabmenu:style(display: flex !important; flex-wrap: wrap !important; gap: 4px 0 !important; white-space: normal !important)
+old.reddit.com###sr-header-area
+old.reddit.com##:is(#header-img-a, #header-img)
+old.reddit.com##.listing-chooser
+old.reddit.com###header-bottom-right:style(position: static !important; display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding: 8px 0 0 !important; background: none !important; border-radius: 0 !important; text-align: right !important)
+old.reddit.com###header-bottom-right a:style(text-align: left !important)
+old.reddit.com##body > .side
+old.reddit.com##.footer-parent
+old.reddit.com##.debuginfo
+old.reddit.com##link[title="applied_subreddit_stylesheet"]:remove()
+old.reddit.com###header:style(background: none !important; border: 0 !important; height: auto !important)
+old.reddit.com###header-bottom-left:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-top: 16px !important; height: auto !important)
+old.reddit.com##body > div.content[role="main"]:style(max-width: var(--mixdog-width) !important; margin: 0 auto !important; padding: 0 !important; float: none !important)
+old.reddit.com##.thing.link a.title:style(font-size: 18px !important; line-height: 1.4 !important; font-weight: 500 !important)
+old.reddit.com##.thing :is(.tagline, .flat-list.buttons):style(font-size: 13px !important)
+old.reddit.com##.thing.link .usertext-body > .md:style(max-width: none !important; font-size: 18px !important; line-height: 1.8 !important)
+old.reddit.com##.comment .usertext-body > .md:style(max-width: none !important; font-size: 17px !important; line-height: 1.7 !important)
+old.reddit.com##.usertext-body > .md :is(p, li):style(font-size: inherit !important; line-height: inherit !important)
+old.reddit.com##.usertext-body > .md p:style(margin-block: 0 1em !important)
+old.reddit.com##.thing.link .usertext-body > .md:matches-media((max-width: 699px)):style(line-height: 1.7 !important)
+old.reddit.com##.comment .child:style(margin-left: 4px !important; padding-left: 6px !important)
+old.reddit.com##.comment .child .comment:style(margin-left: 0 !important)
+old.reddit.com##:is(.usertext-edit, .usertext-edit textarea):style(max-width: 100% !important; box-sizing: border-box !important)
+old.reddit.com##:is(.linkflairlabel, .flair, .flairrichtext, .nsfw-stamp, .spoiler-stamp):style(background: transparent !important; border: 1px solid currentColor !important; opacity: 0.75 !important; filter: grayscale(100%) !important)
+old.reddit.com##.tagline :is(.flair, .flairrichtext):style(opacity: 1 !important)
+old.reddit.com##.media-preview-content:style(width: auto !important; max-width: 100% !important)
+old.reddit.com##:is(.media-preview-content, .usertext-body > .md) img:style(max-width: 100% !important; height: auto !important)
+old.reddit.com##.expando :is(iframe, video):style(max-width: 100% !important)
 
 ! reddit.com
 reddit.com##style#community-styles-style-element:remove()
