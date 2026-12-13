@@ -1937,10 +1937,25 @@ www.coupang.com##.DeliveryInfo_delivery__c7z4P > div > span:style(filter: graysc
 www.coupang.com##.fw-leading-\[15px\] > span:style(filter: grayscale(100%) !important)
 www.coupang.com##[id^="sdp-ad-banner-position"]
 www.coupang.com##.sdp-ads
-www.coupang.com##.rating-star-container:style(filter: grayscale(100%) !important)
-www.coupang.com##.sdp-review i[class*="-star"]:style(filter: grayscale(100%) !important)
-www.coupang.com##.sdp-review .twc-bg-\[\#FF9D5C\]:style(filter: grayscale(100%) !important)
-www.coupang.com##[class^="ProductRating_productRating"]:style(filter: grayscale(100%) !important)
+www.coupang.com##:is([class^="PriceArea_priceArea"] .fw-text-red-700.fw-font-bold,[class^="Price_priceValue"],[class^="Coupon_leftBorder"] > strong,.sales-price,[dco-data-parts="PRICING"],.cmg-dco-carousel-product span[style*="color: rgba(203, 20, 0"][style*="font-weight: bold"]):style(filter: grayscale(100%) !important)
+www.coupang.com##.twc-text-red-700:has-text(/^\s*[\d,]+\s*원?\s*$/):style(filter: grayscale(100%) !important)
+www.coupang.com##[class^="ProductRating_productRating"]
+www.coupang.com##.review-atf
+www.coupang.com##.promotion-item-review
+www.coupang.com##.rl-item__review
+www.coupang.com##.item-rating
+www.coupang.com##[dco-data-parts^="STAR_RATING"]
+www.coupang.com##[dco-data-parts^="STAR_RATING"] > *
+www.coupang.com##.filter-function-bar-rating .filter-function-bar-asset
+www.coupang.com##div.twc-inline-flex:has(> div[aria-label] > svg:nth-of-type(5))
+www.coupang.com##div.twc-flex.twc-items-center:has(> div[style*="width: 68px"] > div.twc-bg-repeat-x)
+www.coupang.com##.sdp-review div:has(> i[class*="-star"])
+www.coupang.com##.sdp-review div:has(> i[class*="-star"]) + span
+www.coupang.com##.sdp-review .twc-grid:has([class*="FF9D5C"])
+www.coupang.com##a[data-navbar-value="review"]:style(font-size: 0 !important)
+www.coupang.com##a[data-navbar-value="review"]::before:style(content: "상품평" !important; font-size: 1rem !important)
+www.coupang.com##div:has(> img[src*="/social_proof_purchase/"] + p)
+www.coupang.com##a.prod-banner-link:has(.prod-banner-description):has-text(/쿠폰\s*할인\s*상품\s*보기/)
 
 ! www.daisomall.co.kr
 www.daisomall.co.kr##.header-location-panel
