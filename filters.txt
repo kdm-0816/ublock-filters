@@ -482,9 +482,6 @@ biz.chosun.com##article.layout__article-main > .flex-chain-wrapper.box--bg-grey-
 biz.chosun.com##article.layout__article-main > .separator-container
 biz.chosun.com##.arcad-wrapper
 biz.chosun.com##body > div[id^="mobonDivBanner"]
-biz.chosun.com##.article-header__headline-container:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important)
-biz.chosun.com##article.layout__article-main:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important; flex: 1 1 auto !important)
-biz.chosun.com##p.article-body__content-text:style(font-size: 18px !important; line-height: 1.8 !important)
 
 ! health.chosun.com
 health.chosun.com##.hranking
@@ -528,14 +525,14 @@ n.news.naver.com##.media_end_head_info_variety_left
 n.news.naver.com##._TOGGLE.media_end_head_channel_button
 n.news.naver.com###likeItCountViewDiv > ._faceLayer.u_likeit_layer
 n.news.naver.com##body.n_news:has(article#dic_area) :is(.end_container > header.as_gnb,.u_ft_inner > footer,.ct_scroll_wrapper > .outside_area,#contents > .ad_box)
-n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area):style(width: 100% !important; max-width: 680px !important; min-width: 0 !important; margin-inline: auto !important; padding-inline: 0 !important)
 n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area)::before:style(display: none !important)
 n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area)::after:style(display: none !important)
 n.news.naver.com###newsct:has(article#dic_area):style(width: 100% !important; min-width: 0 !important; padding-inline: 0 !important)
 n.news.naver.com###ct.newsct:has(article#dic_area):style(width: 100% !important; box-sizing: border-box !important; padding-inline: 20px !important)
 n.news.naver.com###contents:has(article#dic_area):style(padding-inline: 0 !important)
 n.news.naver.com###ct.newsct:has(article#dic_area) .media_end_head_title:style(margin-inline: 0 !important)
-n.news.naver.com##article#dic_area:style(font-size: 18px !important; line-height: 1.8 !important)
+n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area):style(width: 100% !important; max-width: calc(var(--mixdog-width) + 40px) !important; min-width: 0 !important; margin-inline: auto !important; padding-inline: 0 !important)
+n.news.naver.com###contents.newsct_body article#dic_area:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! news.sbs.co.kr
 news.sbs.co.kr##.w_article_side
@@ -637,9 +634,9 @@ www.chosun.com##article.layout__article-main > .article-tags
 www.chosun.com##article.layout__article-main > .separator-container
 www.chosun.com##article.layout__article-main > .il-ar-bt-tracking-root
 www.chosun.com##.arcad-wrapper
-www.chosun.com##.article-header__headline-container:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important)
-www.chosun.com##article.layout__article-main:style(max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important; flex: 1 1 auto !important)
-www.chosun.com##p.article-body__content-text:style(font-size: 18px !important; line-height: 1.8 !important)
+www.chosun.com,biz.chosun.com##.article-header__headline-container:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important; width: auto !important)
+www.chosun.com,biz.chosun.com##article.layout__article-main:style(min-width: 0 !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important; width: auto !important; flex: 1 1 auto !important)
+www.chosun.com,biz.chosun.com##section.article-body > p.article-body__content-text:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important; margin-block: 0 var(--mixdog-news-gap, 1.2em) !important)
 
 ! www.donga.com
 www.donga.com##.expression_wrap
@@ -671,13 +668,19 @@ www.donga.com##[id^="view_ad"]
 www.donga.com##[class^="view_ad"]
 www.donga.com##[class^="view_m_ad"]
 www.donga.com##html > ins[id^="gpt_unit_"]
-www.donga.com##.view_body .inner.inner_aside > .main_view:style(grid-column: 1 / -1 !important; max-width: 640px !important; margin-inline: auto !important; width: auto !important)
-www.donga.com##.view_head > .inner:style(display: block !important; max-width: 640px !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important; width: auto !important)
-www.donga.com##.main_view > .news_view:style(width: auto !important; max-width: 100% !important; font-size: 18px !important; line-height: 1.8 !important)
 www.donga.com##.news_view img:style(max-width: 100% !important; height: auto !important)
 www.donga.com##.news_view iframe:style(max-width: 100% !important)
 www.donga.com##.view_body .inner.inner_aside:style(min-height: 0 !important; column-gap: 0 !important)
 www.donga.com###wrapper.view_page:style(padding-top: 0 !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
+www.donga.com##.view_body .inner.inner_aside > .main_view:style(grid-column: 1 / -1 !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; width: auto !important)
+www.donga.com##.view_head > .inner:style(display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important; width: auto !important)
+www.donga.com##.view_body > .inner.inner_aside:matches-media((max-width: 699px)):style(padding-inline: 20px !important)
+www.donga.com##.main_view > .news_view:style(width: auto !important; max-width: 100% !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.donga.com##.main_view:not([data-fz="m"], [data-fz="l"], [data-fz="xl"]) > .news_view:style(font-size: max(18px, 1em) !important)
+www.donga.com##.main_view > .news_view > p:not(:last-child):style(margin-block-end: var(--mixdog-news-gap, 1.2em) !important)
 
 ! www.etnews.com
 www.etnews.com##.topnews
@@ -705,9 +708,9 @@ www.hani.co.kr##.article-text [class*="ArticleDetailContent_adWrap"]
 www.hani.co.kr##[class^="BaseAd_adWrapper"]
 www.hani.co.kr##[class^="ArticleDetail_taboolaWrap"]
 www.hani.co.kr##html > ins[id^="gpt_unit_"]
-www.hani.co.kr##[class^="ArticleDetail_viewWrap"]:style(max-width: 640px !important; width: auto !important; margin-inline: auto !important; padding-inline: 16px !important; box-sizing: content-box !important)
 www.hani.co.kr##article[class^="ArticleDetailView_article"]:style(width: auto !important; max-width: none !important)
-www.hani.co.kr##.article-text p.text:style(font-size: 18px !important; line-height: 1.8 !important)
+www.hani.co.kr##[class^="ArticleDetail_viewWrap"]:style(max-width: var(--mixdog-width) !important; width: auto !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.hani.co.kr##.article-text > p.text:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important; margin-block: 0 var(--mixdog-news-gap, 1.2em) !important)
 
 ! www.hankookilbo.com
 www.hankookilbo.com##.no-print.py-8.text-center.justify-center.flex-col.flex
@@ -772,11 +775,12 @@ www.joongang.co.kr##.related_link
 www.joongang.co.kr##.series_list_wrap
 www.joongang.co.kr##.ad_wrap
 www.joongang.co.kr##html > ins[id^="gpt_unit_"]
-www.joongang.co.kr##section.contents > article.article:style(max-width: 640px !important; width: auto !important; margin-inline: auto !important; box-sizing: content-box !important; float: none !important)
 www.joongang.co.kr##article.article > .article_header:style(width: auto !important; max-width: none !important)
 www.joongang.co.kr###article_body:style(width: auto !important; max-width: none !important)
 www.joongang.co.kr###article_body .ab_photo:style(max-width: 100% !important; margin-inline: auto !important)
-www.joongang.co.kr###article_body p:not(.caption):style(font-size: 18px !important; line-height: 1.8 !important)
+www.joongang.co.kr##section.contents > article.article:style(max-width: var(--mixdog-width) !important; width: auto !important; margin-inline: auto !important; box-sizing: content-box !important; float: none !important)
+www.joongang.co.kr###article_body > p:not(.caption, .ab_subtitle):style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.joongang.co.kr###article_body > p:not(.caption, .ab_subtitle, .last_paragraph):style(padding-block-end: var(--mixdog-news-gap, 1.2em) !important)
 
 ! www.khan.co.kr
 www.khan.co.kr##.article-wrap > .list-wrap
@@ -806,8 +810,9 @@ www.khan.co.kr##.ad-txt-picbtm
 www.khan.co.kr##.ad-wrap
 www.khan.co.kr##main:has(> section.article-wrap) ~ footer
 www.khan.co.kr##.btn-top
-www.khan.co.kr##section.article-wrap > article:style(max-width: 640px !important; width: auto !important; flex: 1 1 auto !important; min-width: 0 !important; margin-inline: auto !important; box-sizing: content-box !important)
-www.khan.co.kr###articleBody p.content_text:style(font-size: 18px !important; line-height: 1.8 !important)
+www.khan.co.kr##section.article-wrap:has(> article #articleBody),section.article-wrap > article > section.art_cont:has(#articleBody):style(width: 100% !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important)
+www.khan.co.kr##section.article-wrap > article:style(max-width: var(--mixdog-width) !important; width: auto !important; flex: 1 1 auto !important; min-width: 0 !important; margin-inline: auto !important; box-sizing: content-box !important)
+www.khan.co.kr###articleBody > p.content_text:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important; margin-block-end: var(--mixdog-news-gap, 1.2em) !important)
 
 ! www.kmib.co.kr
 www.kmib.co.kr##.hidden_xs.hidden_sm.hidden_md.lline_lgnor.col_sm12.col_md12.aside
@@ -958,23 +963,32 @@ blog.naver.com##:matches-path(/PostView) #postListBottom
 blog.naver.com##:matches-path(/PostView) #whole-border:style(width:auto!important;max-width:none!important)
 blog.naver.com##:matches-path(/PostView) #wrapper:style(width:auto!important;max-width:none!important)
 blog.naver.com##:matches-path(/PostView) #twocols:style(display:block!important;width:auto!important;float:none!important)
-blog.naver.com##:matches-path(/PostView) #content-area:style(display:block!important;float:none!important;width:auto!important;max-width:640px!important;margin:0 auto!important;padding:0 16px!important)
 blog.naver.com##:matches-path(/PostView) #content-area table[class^="post-"]:style(width:100%!important)
 blog.naver.com##:matches-path(/PostView) .se-viewer .se-component-content:style(max-width:100%!important;padding-left:0!important;padding-right:0!important)
 blog.naver.com##:matches-path(/PostView) .se-viewer .se-section:style(max-width:100%!important)
 blog.naver.com##.se-viewer img.se-image-resource:style(max-width:100%!important;height:auto!important)
-blog.naver.com##.se-main-container .se-text-paragraph:style(font-size:18px!important;line-height:1.8!important)
-blog.naver.com##.se-main-container .se-module-text :is(.se-fs-,.se-fs-fs11,.se-fs-fs13,.se-fs-fs15,.se-fs-fs16):style(font-size:18px!important;line-height:1.8!important)
+blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com##html:matches-media((max-width: 900px)):style(--mixdog-blog-title:28px!important)
+blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com##html:root:matches-media((max-width: 699px)):style(--mixdog-blog-title:26px!important;--mixdog-blog-heading:20px!important;--mixdog-blog-leading:1.7!important;--mixdog-blog-paragraph:1em!important)
+blog.naver.com##:matches-path(/PostView) #content-area:style(display:block!important;float:none!important;width:auto!important;max-width:var(--mixdog-width)!important;margin:0 auto!important;padding:0!important)
+blog.naver.com##.se-viewer:not([class*="se-viewer-text-scale-"]) .se-main-container .se-section-text :is(p,span:is(.se-fs-,.se-fs-fs11,.se-fs-fs13,.se-fs-fs15,.se-fs-fs16)):not([style*="font-size" i]):style(font-size:max(18px,1em)!important)
+blog.naver.com##.se-main-container .se-section-text p:is(:not([style*="line-height" i]),[style="line-height:1.8;"],[style="line-height: 1.8;"]):style(line-height:var(--mixdog-blog-leading,1.8)!important)
+blog.naver.com##.se-main-container .se-section-text .se-module-text > p.se-text-paragraph:not([style*="line-height" i],:has(br:only-child)) + p.se-text-paragraph:not([style*="line-height" i],[style*="margin" i],:has(br:only-child)):style(margin-block-start:var(--mixdog-blog-paragraph,1.2em)!important)
+blog.naver.com##.se-viewer:not([class*="se-viewer-text-scale-"]) .se-documentTitle .se-title-text .se-fs-:not([style*="font-size" i]):style(font-size:max(1em,var(--mixdog-blog-title,30px))!important;line-height:1.25!important)
+blog.naver.com##.se-viewer:not([class*="se-viewer-text-scale-"]) .se-section-sectionTitle .se-fs-:not([style*="font-size" i]):style(font-size:max(1em,var(--mixdog-blog-heading,22px))!important;line-height:1.35!important)
+m.blog.naver.com##.se-main-container > .se-component > .se-component-content:style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
 
 ! brunch.co.kr
 brunch.co.kr##.wrap_article_footer_banner
 brunch.co.kr##.wrap_page_article
 brunch.co.kr##.slot_feature_today
 brunch.co.kr##.info_cheer
-brunch.co.kr###ArticleView .wrap_item:style(width:auto!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
-brunch.co.kr###ArticleView p.item_type_text:style(font-size:18px!important;line-height:1.8!important)
-brunch.co.kr###ArticleView p.item_type_text span:style(font-size:inherit!important;line-height:inherit!important)
 brunch.co.kr##.wrap_related_article
+brunch.co.kr###ArticleView .wrap_item:style(width:auto!important;max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+brunch.co.kr###ArticleView p.item_type_text:not([style*="font-size" i],[style*="line-height" i]):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
+brunch.co.kr###ArticleView p.item_type_text span:not([style*="font-size" i]):style(font-size:inherit!important)
+brunch.co.kr###ArticleView p.item_type_text:not(:has(br:only-child)) + p.item_type_text:not([style*="margin" i],:has(br:only-child)):style(margin-block-start:var(--mixdog-blog-paragraph,1.2em)!important)
+brunch.co.kr##.wrap_cover .cover_cell > h1.cover_title:not([style*="font-size" i]):style(font-size:max(1em,var(--mixdog-blog-title,30px))!important;line-height:1.25!important)
+brunch.co.kr###ArticleView h3.item_type_text:not([style*="font-size" i],[style*="line-height" i]):style(font-size:max(1em,var(--mixdog-blog-heading,22px))!important;line-height:1.35!important)
 
 ! dict.naver.com
 dict.naver.com##.gnb_mail > .gnb_ico_num
@@ -1042,11 +1056,12 @@ m.blog.naver.com##.virtual-column > div:has([data-click-area="fed.hottopic"])
 m.blog.naver.com##.virtual-column > div:has(button[class^="add_btn__"])
 m.blog.naver.com##div:has(> [class^="card_wrapper__"] button[class^="add_btn__"])
 m.blog.naver.com##.virtual-column > div:has-text(/당신을 위한 추천글|블로그씨의 추천글|내 이웃이 반응한 글|HOT TOPIC/)
-m.blog.naver.com##.se-main-container > .se-component > .se-component-content:style(max-width:640px!important)
 
 ! medium.com
-medium.com##article div:has(> p.pw-post-body-paragraph):style(max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
-medium.com##article .pw-post-body-paragraph:style(font-size:18px!important;line-height:1.8!important)
+medium.com##article div:has(> p.pw-post-body-paragraph):style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+medium.com##article div:has(> p.pw-post-body-paragraph) .speechify-ignore > div:has(button):matches-media((max-width: 479px)):style(margin-inline:0!important)
+medium.com##article p.pw-post-body-paragraph:not([style*="font-size" i],[style*="line-height" i]):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
+medium.com##article p.pw-post-body-paragraph + p.pw-post-body-paragraph:not([style*="margin" i]):style(margin-block-start:var(--mixdog-blog-paragraph,1.2em)!important)
 
 ! namu.wiki
 namu.wiki##.liberty-right-fixed
@@ -1137,7 +1152,8 @@ namu.wiki##li.nav-item:nth-of-type(4)
 namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > div > h1) ~ div:has(a[href^="/Go?q="])
 namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > div > h1) ~ div:has(#_gad_sidebar)
 namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > div > h1):style(flex:1 1 auto!important;min-width:0!important;max-width:none!important)
-namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > h1):style(box-sizing:border-box!important;width:100%!important;max-width:690px!important;margin-left:auto!important;margin-right:auto!important;font-size:18px!important;line-height:1.8!important)
+namu.wiki##:matches-path(/^\/w\//) div:has(> div > div > h1):style(box-sizing:border-box!important;width:100%!important;max-width:calc(var(--mixdog-width) + 40px)!important;margin-inline:auto!important;padding-inline:20px!important;font-size:max(18px,1.125rem,1em)!important;line-height:var(--mixdog-namu-leading,1.8)!important)
+namu.wiki##:root:matches-media((max-width: 699px)):style(--mixdog-namu-leading:1.7!important)
 
 ! psat-bamdori.tistory.com
 psat-bamdori.tistory.com##.jb-blog-information-image.jb-blog-information
@@ -1177,17 +1193,22 @@ section.blog.naver.com##.menu_my_article > a.item:nth-of-type(3)
 section.blog.naver.com###gnb_notice_layer
 
 ! substack.com
-substack.com##.single-post-container > .container:style(max-width:640px!important)
-substack.com##.available-content .body.markup :is(p,li):style(font-size:18px!important;line-height:1.8!important)
+substack.com##.single-post-container > .container:has(article.newsletter-post:not(.video-post,.podcast-post)):style(width:min(var(--mixdog-width),100%)!important;min-width:0!important;margin-inline:auto!important)
+substack.com##article.newsletter-post .available-content > .body.markup > p:not([class],[style*="font-size" i],[style*="line-height" i]),article.newsletter-post .available-content > .body.markup > :is(ul,ol):not([class]) > li:not([style*="font-size" i],[style*="line-height" i]):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
+substack.com##article.newsletter-post .available-content > .body.markup > p:not([class]):has(+ p:not([class])):not([style*="margin" i]):style(margin-block-end:var(--mixdog-blog-paragraph,1.2em)!important)
+substack.com##article.newsletter-post .post-header:not(.inline-post) > h1.post-title:not(.post-title--the-pillar,[style*="font-size" i]):style(font-size:max(1em,calc(var(--mixdog-blog-title,30px)*var(--font_size_headings_multiplier,1)))!important;line-height:1.25!important)
+substack.com##article.newsletter-post .available-content > .body.markup > h2.header-anchor-post:not([style*="font-size" i]):style(font-size:max(1em,calc(var(--mixdog-blog-heading,22px)*var(--font_size_headings_multiplier,1)))!important;line-height:1.35!important)
 
 ! tistory.com
-tistory.com##.tt_article_useless_p_margin:style(max-width:640px!important;margin-left:auto!important;margin-right:auto!important;font-size:18px!important;line-height:1.8!important)
-tistory.com##.tt_article_useless_p_margin :is(p,li,blockquote):style(font-size:18px!important;line-height:1.8!important)
 tistory.com##.tt_article_useless_p_margin img:style(max-width:100%!important;height:auto!important)
 tistory.com##.tt_article_useless_p_margin :is(iframe,video,embed,object,figure):style(max-width:100%!important;box-sizing:border-box!important)
 tistory.com###tt-body-page .related-articles
 tistory.com###tt-body-page .jb-column-sidebar
-tistory.com###tt-body-page .jb-column-content:style(float:none!important;box-sizing:content-box!important;width:auto!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
+tistory.com###tt-body-page .jb-column-content:style(float:none!important;box-sizing:content-box!important;width:auto!important;max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+tistory.com##.tt_article_useless_p_margin:style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+tistory.com###tt-body-page .tt_article_useless_p_margin:not([style*="font-size" i],[style*="line-height" i]):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
+tistory.com###tt-body-page .tt_article_useless_p_margin :is(p,li,blockquote):is([data-ke-size="size14"],[data-ke-size="size16"],[data-ke-size="size18"],:not([data-ke-size])):not([style*="font-size" i],[style*="line-height" i],[style*="font-size" i] *,[data-ke-size]:not([data-ke-size="size14"],[data-ke-size="size16"],[data-ke-size="size18"]) *,:has(:is(img,iframe,video,embed,object,figure))):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
+tistory.com###tt-body-page .tt_article_useless_p_margin > p:not(:has(> :is(br,img,iframe,video,embed,object,figure))) + p:not([style*="margin" i],:has(> :is(br,img,iframe,video,embed,object,figure))):style(margin-top:var(--mixdog-blog-paragraph,1.2em)!important)
 
 ! wikipedia.org
 wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #content > :is(.vector-page-titlebar,.vector-page-toolbar,#bodyContent):style(width:100%!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
