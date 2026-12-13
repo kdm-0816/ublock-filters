@@ -1380,6 +1380,7 @@ m.dcinside.com##.ft-color.tab-basic > .tab-lst
 m.dcinside.com##.cbg_b4b4e1.txtdccon.written_dccon
 m.dcinside.com###light_tipbox
 m.dcinside.com###aivotePumTip
+m.dcinside.com##:is(span.ct, .up-add > span, span.point-red):style(color: inherit !important)
 
 ! m.ppomppu.co.kr
 m.ppomppu.co.kr##.cmAr
@@ -1609,6 +1610,8 @@ coupang.com##img[data-badge-id]:style(filter: grayscale(100%) !important)
 coupang.com##:root:not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
 coupang.com##:is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
 coupang.com##form.search-form:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
+coupang.com##[class*="fw-text-red-"]:matches-media((hover: none) and (pointer: coarse)):style(color: inherit !important)
+coupang.com##html[data-darkreader-scheme="dark"] body :not(input, textarea, select, button):matches-media((hover: none) and (pointer: coarse)):style(color: rgb(245, 245, 245) !important)
 
 ! event.yes24.com
 event.yes24.com##.yesGiftCont
