@@ -2023,8 +2023,7 @@ www.coupang.com##.DeliveryInfo_delivery__c7z4P > div > span:style(filter: graysc
 www.coupang.com##.fw-leading-\[15px\] > span:style(filter: grayscale(100%) !important)
 www.coupang.com##[id^="sdp-ad-banner-position"]
 www.coupang.com##.sdp-ads
-www.coupang.com##:is([class^="PriceArea_priceArea"] .fw-text-red-700.fw-font-bold,[class^="Price_priceValue"],[class^="Coupon_leftBorder"] > strong,.sales-price,[dco-data-parts="PRICING"],.cmg-dco-carousel-product span[style*="color: rgba(203, 20, 0"][style*="font-weight: bold"]):style(filter: grayscale(100%) !important)
-www.coupang.com##.twc-text-red-700:has-text(/^\s*[\d,]+\s*원?\s*$/):style(filter: grayscale(100%) !important)
+www.coupang.com##:is([class*="text-red-"],[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgba(211, 82, 0" i],[style*="color: rgb(203, 20, 0" i],.price-amount,.final-unit-price,.final-price-title,.promotion-badge,.discount-text,.sales-price,.unit-price,span.price,span.unitPrice,[class^="UnitPrice_unitPrice"],[class^="TextBadge_benefit"],.rl-item__unit-price,.recommend-item__price,[class^="Price_priceValue"],[class^="Coupon_leftBorder"] > strong,[dco-data-parts="PRICING"]):style(color: rgb(245, 245, 245) !important)
 www.coupang.com##[class^="ProductRating_productRating"]
 www.coupang.com##.review-atf
 www.coupang.com##.promotion-item-review
