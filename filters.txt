@@ -957,6 +957,8 @@ www.ytn.co.kr##.inner.bdr_bttm.footer_area
 ! ===== 블로그·문서 =====
 
 ! blog.naver.com
+blog.naver.com###mrblogcontents
+blog.naver.com###buddyRecommendLayer
 blog.naver.com##:matches-path(/PostView) #left-area
 blog.naver.com##:matches-path(/PostView) #right-area
 blog.naver.com##:matches-path(/PostView) #postListBottom
