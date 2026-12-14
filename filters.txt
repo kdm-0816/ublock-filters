@@ -1425,7 +1425,9 @@ old.reddit.com##:is(#header-img-a, #header-img)
 old.reddit.com##.listing-chooser
 old.reddit.com###header-bottom-right:style(position: static !important; display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding: 8px 0 0 !important; background: none !important; border-radius: 0 !important; text-align: right !important)
 old.reddit.com###header-bottom-right a:style(text-align: left !important)
-old.reddit.com##body > .side
+old.reddit.com##body > .side:style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin: 12px auto !important; padding: 0 !important; background: none !important; border: 0 !important)
+old.reddit.com##body > .side > :not(.spacer:has(> form#search))
+old.reddit.com##body > .side #search input[name="q"]:style(width: 100% !important; box-sizing: border-box !important)
 old.reddit.com##.footer-parent
 old.reddit.com##.debuginfo
 old.reddit.com##link[title="applied_subreddit_stylesheet"]:remove()
