@@ -1370,7 +1370,7 @@ m.dcinside.com##[href="https://nstatic.dcinside.com/dc/m/useinfo/use.html"]
 m.dcinside.com###callAppBtn
 m.dcinside.com##[href="https://m.dcinside.com/galltotal"]
 m.dcinside.com##div.ft-util > [href]
-m.dcinside.com##section.grid:nth-of-type(6)
+m.dcinside.com##section.grid:nth-of-type(6):not(:has(#pagination_div))
 m.dcinside.com##.swiper-wrapper.menu-scroll-lst
 m.dcinside.com##.blue.lt
 m.dcinside.com##.reco-cicle-lst
