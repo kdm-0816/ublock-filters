@@ -1431,6 +1431,11 @@ old.reddit.com##body > div.content[role="main"]:style(width: 100% !important; bo
 old.reddit.com##body > .side:style(float: none !important; width: 100% !important; box-sizing: border-box !important; max-width: var(--mixdog-width) !important; margin: 12px auto !important; padding: 0 !important; background: none !important; border: 0 !important)
 old.reddit.com##body > .side > :not(.spacer:has(> form#search))
 old.reddit.com##body > .side #search input[name="q"]:style(width: 100% !important; box-sizing: border-box !important)
+old.reddit.com##.thing.link .flat-list.buttons > li:not(.first)
+old.reddit.com##.thing.comment .flat-list.buttons > li:not(.reply-button)
+old.reddit.com##.thing.link .tagline:style(font-size: 0 !important)
+old.reddit.com##.thing.link .tagline > :is(.author, .userattrs, .flair, .flairrichtext)
+old.reddit.com##.thing.link .tagline > *:style(font-size: 13px !important; margin-right: 6px !important)
 old.reddit.com##.footer-parent
 old.reddit.com##.debuginfo
 old.reddit.com##link[title="applied_subreddit_stylesheet"]:remove()
