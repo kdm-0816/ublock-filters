@@ -493,6 +493,11 @@ kormedi.com##.pd-none.post-featured
 ! m.ohmynews.com
 m.ohmynews.com##.list_article
 m.ohmynews.com##.sns_article
+m.ohmynews.com##:is(.shorts-inner-container, .club_project, footer, .gnb_btns_r .club, ol:has(.number.red))
+m.ohmynews.com##main#article:style(padding-inline: 16px !important; box-sizing: border-box !important)
+m.ohmynews.com##main#article > :is(.article_header, .article_body):style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important)
+m.ohmynews.com##main#article > .article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+m.ohmynews.com##.article_body :is(font, blockquote, blockquote *, a):style(color: inherit !important)
 
 ! m.segye.com
 m.segye.com##.viewShare
@@ -501,6 +506,11 @@ m.segye.com##.viewShare
 mobile.newsis.com##.header
 mobile.newsis.com##.newStyle.linkNews
 mobile.newsis.com##.view.listStyle05
+mobile.newsis.com##:is(.headtopBanner, .replyBox, #footer, .navBar)
+mobile.newsis.com##body#newsis > header.header:style(position: static !important)
+mobile.newsis.com##body#newsis > section.content:style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+mobile.newsis.com##section.content :is(.head, .viewCont):style(width: auto !important; padding-inline: 0 !important; margin-inline: 0 !important)
+mobile.newsis.com##section.content :is(.viewCont, .viewCont p, .article):style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! n.news.naver.com
 n.news.naver.com##._OUTSIDE_AREA_INNER._GRID_TEMPLATE_COLUMN_ASIDE.outside_area_inner
@@ -533,6 +543,7 @@ n.news.naver.com###contents:has(article#dic_area):style(padding-inline: 0 !impor
 n.news.naver.com###ct.newsct:has(article#dic_area) .media_end_head_title:style(margin-inline: 0 !important)
 n.news.naver.com##.ct_scroll_wrapper:has(article#dic_area):style(width: 100% !important; max-width: calc(var(--mixdog-width) + 40px) !important; min-width: 0 !important; margin-inline: auto !important; padding-inline: 0 !important)
 n.news.naver.com###contents.newsct_body article#dic_area:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+n.news.naver.com##:is(#contents.newsct_body, #ct.newsct) :is(.promotion, .related_issue, #channelBannerEvent)
 
 ! news.sbs.co.kr
 news.sbs.co.kr##.w_article_side
@@ -544,6 +555,12 @@ news.sbs.co.kr##.w_prom_rolling
 news.sbs.co.kr###endpage_shorts_container
 news.sbs.co.kr##.w_masthead > .w_inner
 news.sbs.co.kr##.w_wing_util
+news.sbs.co.kr###wrap.w_end, #wrap.w_end > :is(.w_head_v2, .w_contents, .w_footer):style(min-width: 0 !important; width: auto !important)
+news.sbs.co.kr##.w_end article.w_article:style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+news.sbs.co.kr##.w_end :is(.w_inner, .w_article_cont, .w_article_left, .article_cont_area, .w_article_title):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+news.sbs.co.kr##.article_cont_area > .main_text:style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important)
+news.sbs.co.kr##.w_end :is(.w_reporter_card, [id^="dablewidget"], .w_article_ad, .article_relation_area, .layer-side-comment, #page-scroll-progress-component)
+news.sbs.co.kr##.main_text > .text_area:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! plus.hankyung.com
 plus.hankyung.com##.reply
@@ -581,6 +598,11 @@ v.daum.net##.btn_engagement > span
 v.daum.net##.daum-ui-49fc1c-comment-widget-container__folded.daum-ui-49fc1c-comment-widget-container__inner
 v.daum.net##.daum-ui-49fc1c-comment-widget-container__inner
 v.daum.net##.btn_subscribe
+v.daum.net##.inner-main:has(#mArticle):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+v.daum.net##.inner-main > .main-content:has(#mArticle):style(float: none !important; width: auto !important; margin: 0 !important; padding: 0 !important)
+v.daum.net###mArticle :is(.head_view, .news_view, .article_view):style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important)
+v.daum.net##:is(#mArticle .ad_wrap, .comment_view, .top_ad)
+v.daum.net###mArticle .article_view section > :is(p, div, h3):style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! view.asiae.co.kr
 view.asiae.co.kr##.article-body__aside__wrap
@@ -637,6 +659,12 @@ www.chosun.com##.arcad-wrapper
 www.chosun.com,biz.chosun.com##.article-header__headline-container:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important; width: auto !important)
 www.chosun.com,biz.chosun.com##article.layout__article-main:style(min-width: 0 !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important; width: auto !important; flex: 1 1 auto !important)
 www.chosun.com,biz.chosun.com##section.article-body > p.article-body__content-text:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important; margin-block: 0 var(--mixdog-news-gap, 1.2em) !important)
+www.chosun.com##.dfpAd
+www.chosun.com##[id^="dablewidget"]
+www.chosun.com###ad_innerView
+www.chosun.com##html > ins[id^="gpt_unit_"]
+www.chosun.com##.article-related-content
+www.chosun.com,biz.chosun.com##.summary-3line-title:style(color: inherit !important)
 
 ! www.donga.com
 www.donga.com##.expression_wrap
@@ -672,15 +700,15 @@ www.donga.com##.news_view img:style(max-width: 100% !important; height: auto !im
 www.donga.com##.news_view iframe:style(max-width: 100% !important)
 www.donga.com##.view_body .inner.inner_aside:style(min-height: 0 !important; column-gap: 0 !important)
 www.donga.com###wrapper.view_page:style(padding-top: 0 !important)
-www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki,old.reddit.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
-www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,n.news.naver.com##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 www.donga.com##.view_body .inner.inner_aside > .main_view:style(grid-column: 1 / -1 !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; width: auto !important)
 www.donga.com##.view_head > .inner:style(display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important; width: auto !important)
 www.donga.com##.view_body > .inner.inner_aside:matches-media((max-width: 699px)):style(padding-inline: 20px !important)
 www.donga.com##.main_view > .news_view:style(width: auto !important; max-width: 100% !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.donga.com##.main_view:not([data-fz="m"], [data-fz="l"], [data-fz="xl"]) > .news_view:style(font-size: max(18px, 1em) !important)
 www.donga.com##.main_view > .news_view > p:not(:last-child):style(margin-block-end: var(--mixdog-news-gap, 1.2em) !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki,old.reddit.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 
 ! www.etnews.com
 www.etnews.com##.topnews
@@ -711,6 +739,7 @@ www.hani.co.kr##html > ins[id^="gpt_unit_"]
 www.hani.co.kr##article[class^="ArticleDetailView_article"]:style(width: auto !important; max-width: none !important)
 www.hani.co.kr##[class^="ArticleDetail_viewWrap"]:style(max-width: var(--mixdog-width) !important; width: auto !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.hani.co.kr##.article-text > p.text:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important; margin-block: 0 var(--mixdog-news-gap, 1.2em) !important)
+www.hani.co.kr##[class^="ArticleDetailView_breadcrumb"] a:style(color: inherit !important)
 
 ! www.hankookilbo.com
 www.hankookilbo.com##.no-print.py-8.text-center.justify-center.flex-col.flex
@@ -743,6 +772,18 @@ www.hankookilbo.com##.gap-8.items-center.flex > .gap-16.items-center.flex > .ite
 www.hankookilbo.com##.transition-all.sm\:px-12.px-8.items-center.flex.inset-0.absolute > div
 www.hankookilbo.com##.translate-y-0.visible.duration-400.transition-all.\*\:text-reverse-grayscale-10.bg-reverse-common-100.shadow-sm.w-full.z-650.top-0.left-0.fixed.header > .w-full > .md\:px-40\!.md\:h-80.px-16\!.items-center.h-64.flex.wrap--v2.wrap
 www.hankookilbo.com##.sm\:py-32.sm\:px-24.pb-28.pt-24.px-16.p-20.rounded-lg.bg-reverse-common-100.h-fit
+www.hankookilbo.com##.rounded-t-lg:has(h1) div:has(> h1):style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: 0 !important; box-sizing: content-box !important)
+www.hankookilbo.com##div:has(> .grid-box #article-section) > div:not(.grid-box):style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: 0 !important)
+www.hankookilbo.com##.grid-box:has(#article-section):style(display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: 0 !important)
+www.hankookilbo.com##.grid-box:has(#article-section) > aside
+www.hankookilbo.com##.wrap > aside.no-print
+www.hankookilbo.com###main-content > div:not(:has(#article-section))
+www.hankookilbo.com###main-content > div > #article-section ~ div
+www.hankookilbo.com###main-content > div > button
+www.hankookilbo.com##.z-550
+www.hankookilbo.com##div.fixed.transition-discrete
+www.hankookilbo.com###article-view-content .no-print.ad
+www.hankookilbo.com###article-view-content > p.editor-p:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! www.hankyung.com
 www.hankyung.com##.aside
@@ -754,6 +795,18 @@ www.hankyung.com##.slick-track
 www.hankyung.com##.section__gnb
 www.hankyung.com##.subscribe-banner-item
 www.hankyung.com##.comments-sector-hk
+www.hankyung.com##:is(html, body, #wrap, .article-contents):style(overflow-x: clip !important)
+www.hankyung.com##.article-contents:has(#articletxt):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.hankyung.com##.article-contents:has(#articletxt) :is(.content, .article, .article-header):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.hankyung.com##.inner > article.article-wrap:has(#articletxt):style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: 0 !important)
+www.hankyung.com###articletxt:style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.hankyung.com###articletxt > .box-cont
+www.hankyung.com###articletxt h2.hk_sub_headline *:style(color: inherit !important)
+www.hankyung.com##:is(.ad-area-wrap, .ad-list-wrap, .ad-txt-list-wrap, .ad-top-fix, [id^="dablewidget"], #gpt-passback)
+www.hankyung.com##html > ins[id^="gpt_unit_"]
+www.hankyung.com##.article-wrap :is(.login-help, .google-preferences-wrap, .utility-wrap, .related-article)
+www.hankyung.com##.subscribe-banner
+www.hankyung.com##.inner > article.article-wrap:has(#articletxt) ~ div[id^="ad0"]
 
 ! www.joongang.co.kr
 www.joongang.co.kr##.ab_related_article
@@ -781,6 +834,9 @@ www.joongang.co.kr###article_body .ab_photo:style(max-width: 100% !important; ma
 www.joongang.co.kr##section.contents > article.article:style(max-width: var(--mixdog-width) !important; width: auto !important; margin-inline: auto !important; box-sizing: content-box !important; float: none !important)
 www.joongang.co.kr###article_body > p:not(.caption, .ab_subtitle):style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.joongang.co.kr###article_body > p:not(.caption, .ab_subtitle, .last_paragraph):style(padding-block-end: var(--mixdog-news-gap, 1.2em) !important)
+www.joongang.co.kr##.article_header .btn_subscribe
+www.joongang.co.kr##.article_header .goto-app-link
+www.joongang.co.kr##.article_header .subhead a:style(color: inherit !important)
 
 ! www.khan.co.kr
 www.khan.co.kr##.article-wrap > .list-wrap
@@ -813,6 +869,8 @@ www.khan.co.kr##.btn-top
 www.khan.co.kr##section.article-wrap:has(> article #articleBody),section.article-wrap > article > section.art_cont:has(#articleBody):style(width: 100% !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important)
 www.khan.co.kr##section.article-wrap > article:style(max-width: var(--mixdog-width) !important; width: auto !important; flex: 1 1 auto !important; min-width: 0 !important; margin-inline: auto !important; box-sizing: content-box !important)
 www.khan.co.kr###articleBody > p.content_text:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important; margin-block-end: var(--mixdog-news-gap, 1.2em) !important)
+www.khan.co.kr##[id^="aceplanet_"]
+www.khan.co.kr###articleBody > div:has(> iframe[src*="PelicanC"])
 
 ! www.kmib.co.kr
 www.kmib.co.kr##.hidden_xs.hidden_sm.hidden_md.lline_lgnor.col_sm12.col_md12.aside
@@ -858,6 +916,11 @@ www.mk.co.kr##.height_logout.fix.menu-container
 www.mk.co.kr##.sizeball.bounce-ball
 www.mk.co.kr##.ai_question
 www.mk.co.kr##.sec_body > .t_stock_sstory
+www.mk.co.kr##.grid-3col > .g-2col:has(.news_cnt_detail_wrap):style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.mk.co.kr##.g-2col:has(.news_cnt_detail_wrap) > .article:style(float: none !important; width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.mk.co.kr##:is(.ai-tabs, .ai-question-wrap, .box_editor_wrap, .ad-slot, .breakout, .adbox_6)
+www.mk.co.kr##.news_ttl_sec .cate :is(a, span):style(color: inherit !important)
+www.mk.co.kr##.sec_body > .news_cnt_detail_wrap:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! www.mt.co.kr
 www.mt.co.kr##.article_aside
@@ -867,6 +930,13 @@ www.mt.co.kr##.artc_profile_swiper
 www.mt.co.kr##.wrap > ul
 www.mt.co.kr##.mtgCommentFrame-main
 www.mt.co.kr##.wrap > p
+www.mt.co.kr##:is(#realtimeRanking, #articleAgree, #articleComment, .mobile_hot, #floatingArea, footer#footer)
+www.mt.co.kr##header#header.article:style(position: static !important)
+www.mt.co.kr##.article-container:has(#articleView):style(display: block !important; float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.mt.co.kr##.article-container :is(#articleMain, #articleBody, #articleTitle, #articleView):style(display: block !important; float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.mt.co.kr###articleView, #articleView p:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.mt.co.kr##li#menu-category.active:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+www.mt.co.kr##.point:style(color: inherit !important)
 
 ! www.munhwa.com
 www.munhwa.com##.t-none.top-banner-area
@@ -876,6 +946,13 @@ www.munhwa.com##.article-side > .theiaStickySidebar
 
 ! www.news1.kr
 www.news1.kr##.gx-0.me-lg-2.ps-lg-4.col-lg-3
+www.news1.kr##:is(.keywords, footer, .safe_area > div:has(.container):not(:has(article)))
+www.news1.kr##main.article-page div.row > div:has(> div > button):not(:has(article)):not(:has(h1))
+www.news1.kr##main.article-page div.row > aside, main.article-page div.position-fixed:not(:has(article))
+www.news1.kr##main.article-page div.row.justify-content-center:has(article):style(display: block !important)
+www.news1.kr##main.article-page article.col-lg-7:style(flex: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.news1.kr###articleBodyContent:style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.news1.kr##:is(.n1-fw6-title-1, .n1-fw6-title-1-1) > span, li.ticker-news-item span[class*="ticker-news"]:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
 
 ! www.newsis.com
 www.newsis.com##.fix
@@ -888,6 +965,11 @@ www.newsis.com###footer
 www.newsis.com###savefrm_943632
 www.newsis.com###savefrm_943631
 www.newsis.com##.view.socialBox
+www.newsis.com##:is(#content > .aside, .viewBottom, .botBox1, .botBox2, .botBox3, .botBox4, #container.subView > div:not(#content), .subMenu, #footer)
+www.newsis.com##:is(#wrap, #container, #content, .articleView, .articleView > .view):style(min-width: 0 !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; float: none !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.newsis.com##.articleView :is(.top, .viewer, article):style(width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.newsis.com##.articleView article:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.newsis.com##.articleView :is(a, span, p, font):style(color: inherit !important)
 
 ! www.ohmynews.com
 www.ohmynews.com##.content_rt
@@ -905,6 +987,11 @@ www.ohmynews.com##.new-subpick.lnb-wrap
 www.ohmynews.com##.snb-wrap > .clearfx
 www.ohmynews.com##.clearfx.logo-box
 www.ohmynews.com##.side_area
+www.ohmynews.com##:is(aside.content_rt, #divLivere, .livere_comment, #ctl00_cphNWS_dvGal, .gallery_area, .side_area, .footer_club, .btn_dark, .btn_top, footer#footer_area, .right-btns .jebo, em.new)
+www.ohmynews.com##main#content_news2025:style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.ohmynews.com##main#content_news2025 > .content_lt:style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
+www.ohmynews.com##.atc_view2025 .at_contents:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.ohmynews.com##:is(.at_contents font, .at_contents blockquote, .at_contents blockquote *, .at_contents a, a#News.gnb.on):style(color: inherit !important)
 
 ! www.sedaily.com
 www.sedaily.com##.right-area.article-side > .theiaStickySidebar
@@ -941,6 +1028,18 @@ www.yna.co.kr##.btn-type413-toggle
 www.yna.co.kr##.subscribe-zone02
 www.yna.co.kr##.btn-scroll-top.btn-type042
 www.yna.co.kr##.style01.active.pop-campaign.popup-type52
+www.yna.co.kr##.container591 > :is(.content90, .content03):has(#articleWrap, .title-article01):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.yna.co.kr##.content03 > .scroll-article-zone01:has(#articleWrap):style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
+www.yna.co.kr###articleWrap .story-news > :is(p, .tit-sub, .comp-box):style(margin-inline: 0 !important; padding-inline: 0 !important)
+www.yna.co.kr###articleWrap .story-news > p:not(.txt-copyright):style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.yna.co.kr###articleWrap aside
+www.yna.co.kr###newsWriterCarousel01
+www.yna.co.kr###articleWrap :is(.keyword-zone, .comment-zone, .related-zone)
+www.yna.co.kr##.ynalounge-content01
+www.yna.co.kr##.aside-top-bnr01
+www.yna.co.kr##:is(.aside-sticky01, .aside-sticky02)
+www.yna.co.kr##aside.bottom-banner
+www.yna.co.kr##html > ins[id^="gpt_unit_"]
 
 ! www.yonhapnewstv.co.kr
 www.yonhapnewstv.co.kr##.cont-item02.article-aside
@@ -953,6 +1052,111 @@ www.ytn.co.kr##.buttons
 www.ytn.co.kr###bottomGisaview
 www.ytn.co.kr##.YTN_CSA_morenews.bx_cate_news
 www.ytn.co.kr##.inner.bdr_bttm.footer_area
+
+! news.kbs.co.kr
+news.kbs.co.kr##body#viewPage, body#viewPage :is(#header, #footer):style(min-width: 0 !important)
+news.kbs.co.kr##.contents-layout:has(#cont_newstext):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+news.kbs.co.kr##.contents-layout > .contents-main:has(#cont_newstext):style(float: none !important; width: auto !important; max-width: none !important)
+news.kbs.co.kr##.contents-main :is(.view-headline, .view-article, .view-reporter):style(padding-inline: 0 !important)
+news.kbs.co.kr##.contents-layout:has(#cont_newstext) > .contents-side
+news.kbs.co.kr##:is(.view-article-like, .view-hot-click, #comment-area, .view-like, .today-hotclick, .most-viewed-news, #reply, .ad-banner, .progress-bar)
+news.kbs.co.kr###cont_newstext:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+
+! imnews.imbc.com
+imnews.imbc.com##:is(#wrap, .wrap_view):style(overflow-x: clip !important)
+imnews.imbc.com##.wrap_view:has(.news_txt):style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+imnews.imbc.com##.wrap_article:has(.news_txt) > article.cont_left:style(float: none !important; width: auto !important; margin: 0 !important; padding: 0 !important)
+imnews.imbc.com##.wrap_article:has(.news_txt) > aside.cont_right
+imnews.imbc.com##.news_cont > :is(.news_txt, .wrap_title, .section_copyright):style(padding-inline: 0 !important; margin-inline: 0 !important)
+imnews.imbc.com##.wrap_title:has(~ .news_cont):style(padding-inline: 0 !important; margin-inline: 0 !important)
+imnews.imbc.com##:is(.wrap_next_news, .wrap_playall, .section_mid, #commentLoc, .ad_dablebelowimoji, #commentBox, .s_ad)
+imnews.imbc.com##[class^="section_bottom_dable"]
+imnews.imbc.com##.news_cont > .news_txt:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+
+! mnews.sbs.co.kr
+mnews.sbs.co.kr##:is(.end_footcont_w, .btn_float_shorts, #sbsi_bottom_sticky_ad, #page-scroll-progress, .layer-side-comment)
+mnews.sbs.co.kr###contentText ~ div:not([class])
+mnews.sbs.co.kr##.end_contents_w > .ec_cont_w:style(padding-inline: max(16px, (100% - var(--mixdog-width)) / 2) !important)
+mnews.sbs.co.kr###contentText:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+
+! m.entertain.naver.com
+m.entertain.naver.com,m.sports.naver.com##[class*="NewsEnd_container"]:has(#comp_news_article):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+m.entertain.naver.com,m.sports.naver.com##[class*="NewsEnd_container"] :is([class*="NewsEnd_main_group"], .article_area, [class*="Main_news_end_main"], [class*="ArticleHead_comp_article_head"], [class*="ArticleContent_comp_article_content"], #comp_news_article):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+m.entertain.naver.com,m.sports.naver.com##[class*="NewsEnd_container"] :is([class*="NewsEnd_aside_group"], [class*="_comp_feed_renderer"], [class*="Disclaimer_disclaimer"], .journalist_card_wrap, [class*="Promotion_article_promotion"], [class*="MainNews_comp_article_main_news"], [class*="ArticleBottomAd"], [class*="ReactionButtonList"], [class*="ArticleOfficeHomeBottomAd"])
+m.entertain.naver.com,m.sports.naver.com###comp_news_article ._article_content:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+
+! webnews --mixdog-width
+www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
+
+! www.pressian.com
+www.pressian.com##:is(#wrap, #header, #header > .header_top, #header .inner, #container, #container > .inner):style(min-width: 0 !important; width: auto !important; max-width: 100% !important)
+www.pressian.com##:is(.view_fix_header, .aside, .comment_wrap, .report_support, .cheering, .btn_subscribe, .adv_p, #footer)
+www.pressian.com##.article_view:style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.pressian.com##.article_view :is(.view_header, .article_body, .section):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.pressian.com##.article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.pressian.com##:is(.article_body *, .view_header *):style(color: inherit !important)
+
+! m.pressian.com
+m.pressian.com##:is(.adv_p, .comment_wrap, .cheering, .arl_015, .btn_tip_off, .btn_support, .reporter_info, #footer, .ad)
+m.pressian.com##.article_view:style(padding-inline: 16px !important; box-sizing: border-box !important)
+m.pressian.com##.article_view > :is(.view_header, .article_body):style(width: auto !important; padding-inline: 0 !important; margin-inline: 0 !important)
+m.pressian.com##.article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+m.pressian.com##:is(.search_area button, li > div.thumb > a > span):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+
+! www.nocutnews.co.kr
+www.nocutnews.co.kr##:is(#pnlRightArea, #divCommonRelated, #pnlIssueBottom, .reply_b, #ifrLogin, .btn_subscribe, .footer, .list_gnb)
+www.nocutnews.co.kr##:is(#pnlWrap, #pnlHeader, #pnlContainer, .con_col2th):style(min-width: 0 !important; width: auto !important; max-width: 100% !important)
+www.nocutnews.co.kr##:is(#pnlViewTop, .con_col2th > .con_l):style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.nocutnews.co.kr##.con_l :is(.content, #pnlViewBox, #pnlContent):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.nocutnews.co.kr###pnlContent:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.nocutnews.co.kr##:is(#pnlViewTop a#lbIssueTop, #divBottomByline *, #pnlContent *):style(color: inherit !important)
+
+! m.nocutnews.co.kr
+m.nocutnews.co.kr##:is(.cmost_n_layer, #divCommonRelated, #pnlIssueBottom, .most_b, .ct2, #pnlSnsView, #ifrLogin, .btn_subscribe, .footer)
+m.nocutnews.co.kr###pnlHeader:style(position: static !important)
+m.nocutnews.co.kr###pnlContent:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+m.nocutnews.co.kr##:is(#divBottomByline *, #pnlContent *):style(color: inherit !important)
+
+! www.edaily.co.kr
+www.edaily.co.kr##:is(#aside_right, #aside_bottom, .special_area, .topSokbo, .quickpace, a.aichat_banner, a.aichat_banner_m, a.btn_aichatwraps_t, .reporter_info .subscription, .n_ranking_news_list, .area_news_vwlist, .newsletters, .vw_point_badge, footer, #footer, #footers)
+www.edaily.co.kr##:is(span:has(> div > iframe), div:has(> iframe)):not(:has(.news_body))
+www.edaily.co.kr##.center1080:has(.article_news):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.edaily.co.kr##section.aside_left:has(.article_news):style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
+www.edaily.co.kr##.news_body:style(width: auto !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.edaily.co.kr##:is(.menu_articlearea *, .menus *, .news_body *, ul.etc_content02 em.color_pharm):style(color: inherit !important)
+
+! m.edaily.co.kr
+m.edaily.co.kr##:is(.aisearchbtn, .aichat_banner, .gnb_v2_ai_search_fixedcontainer, .commnt_sns, iframe.slot01, div:has(> iframe.slot01), footer#footer)
+m.edaily.co.kr##span:has(> div > iframe)
+m.edaily.co.kr##header#header:style(position: static !important)
+m.edaily.co.kr##.newsdetail > .article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+
+! www.asiae.co.kr
+www.asiae.co.kr##:is(.article-body__aside__wrap, aside.article-quick, #ae-chatbot-root, .user_views, .swiper-slide:has(.service-tit), [class*="recommend"], [class*="related"], footer)
+www.asiae.co.kr##header#header:style(position: static !important)
+www.asiae.co.kr##section.article-content:has(#txt_area):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.asiae.co.kr##section.article-content :is(.article-header, .article-body, .article-body__contents, .cont_article):style(display: block !important; float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.asiae.co.kr###txt_area:style(width: auto !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+
+! www.dailian.co.kr
+www.dailian.co.kr##:is(.sidebar2, #sidebarElement, .naverRankingContainer, .sideRankingContainer, .scrollNav, .header2, .itemContainer:has(.smallPhotoListBox), .itemContainer:has(.categoryLabel), #comments, #textarea_comment, #btn_load_more, #sort_by_recent, .navergudock, footer)
+www.dailian.co.kr##:is(div.grid2, div#body.body, div#contentsArea.contents, div#contentsArea > div):has(.news-contents):style(display: block !important; float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
+www.dailian.co.kr##div.news-contents:style(display: block !important; float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
+www.dailian.co.kr##.news-contents .article:style(width: auto !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.dailian.co.kr##:is(.categoryLabel *, div#sort_by_recent, .news-contents .article *):style(color: inherit !important)
+
+! m.dailian.co.kr
+m.dailian.co.kr##:is([id^="adm-banner-"], .appraise, .listContainer, .rankingContainer, .rank, #comments, #btn_load_more, #sort_by_recent, .navergudock, .divtag, footer)
+m.dailian.co.kr##header .headerTop:style(position: static !important)
+m.dailian.co.kr##.news-contents > .article:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+
+! newstapa.org
+newstapa.org##:is(#donate_box, .header-controls a[href*="donate"], footer.footer, section.section.pt-1, .nstp-cmt-title, [id*="nstp-cmt"])
+newstapa.org##header.header:style(position: static !important)
+newstapa.org##:is(div.section-header.archives-header div.category-container a, div.section-header.archives-header h6.orange, div.ce-paragraph.cdx-block a):style(color: inherit !important)
+newstapa.org##.ce-paragraph:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! ===== 블로그·문서 =====
 
@@ -1267,7 +1471,16 @@ arca.live##div.row:nth-of-type(25)
 arca.live##div.row:nth-of-type(4)
 arca.live##div.avatar
 arca.live##.channel-icon-link
-arca.live##.badge:style(filter: grayscale(100%) !important)
+arca.live##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+arca.live##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+arca.live##:is(.board-article-list > .ad, .included-article-list > .ad, ul.nav-control)
+arca.live##.content-wrapper:style(grid-template-columns: minmax(0, 960px) !important; justify-content: center !important)
+arca.live##.article-body > .article-content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
+arca.live##.article-content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
+arca.live##.badge:style(color: inherit !important; background: transparent !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+arca.live##:is(.article-info .body, .alert, .alert a, .article-content :is(span, font, p, div)[style*="color" i], .article-content font[color]):style(color: inherit !important)
+arca.live##:is(.alert, .pagination .page-item.active > .page-link, .btns-board .btn-danger):style(background: transparent !important; color: inherit !important; border-color: rgba(128, 128, 128, 0.5) !important)
+arca.live##.pagination .page-item.active > .page-link:style(font-weight: bold !important)
 
 ! bbs.ruliweb.com
 bbs.ruliweb.com##.side_wrapper
@@ -1295,8 +1508,6 @@ cafe.naver.com##.box_left > .button_comment
 cafe.naver.com##.se-section-align-.se-l-default.se-section-image.se-section > .se-module-image.se-module > .__se_link.__se_image_link.se-module-image-link
 
 ! dcinside.com
-dcinside.com,reddit.com##:root:not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:style(filter: grayscale(100%) !important)
-dcinside.com,reddit.com##:is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):style(filter: grayscale(100%) !important)
 
 ! gall.dcinside.com
 gall.dcinside.com###kakao_search
@@ -1345,6 +1556,30 @@ gall.dcinside.com##.visit_bookmark
 gall.dcinside.com##.dclogo
 gall.dcinside.com##.cmt_list > li.dory
 gall.dcinside.com##.gall_list tbody tr:has(.icon_ad)
+gall.dcinside.com##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+gall.dcinside.com###top.dcwrap:style(min-width: 0 !important)
+gall.dcinside.com##.dcwrap > .wrap_inner:style(width: auto !important; margin-inline: 0 !important)
+gall.dcinside.com##.wrap_inner > div[style*="position:absolute"]
+gall.dcinside.com##:is(.ad_bottom_list, .con_banner, .view_ad_wrap, .cmt_list > li.power_link, [id^="criteo-"], .gallview_contents > div:has(> [id^="criteo-"]))
+gall.dcinside.com##section.right_content
+gall.dcinside.com##:is(main#container, #bottom_listwrap):style(width: auto !important; max-width: 840px !important; margin-inline: auto !important; float: none !important)
+gall.dcinside.com##:is(.left_content, #bottom_listwrap > .left_content):style(float: none !important; width: auto !important)
+gall.dcinside.com##.writing_view_box:style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
+gall.dcinside.com##.writing_view_box > .write_div:style(width: auto !important; font-size: inherit !important; line-height: inherit !important)
+gall.dcinside.com##.writing_view_box :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
+gall.dcinside.com##.cmt_list .usertxt:style(font-size: 15px !important; line-height: 1.6 !important)
+gall.dcinside.com##.writer_nikcon
+gall.dcinside.com##:is(.stickyunit_rail, .title_device, .imgwrap > .num, .imgwrap > .sunseon, img.gallercon, img.icon_event)
+gall.dcinside.com##.cmt_txtbox p.usertxt::before:style(filter: grayscale(100%) !important)
+gall.dcinside.com##:is(.font_red, .font_blue, .page_head h2, .page_head h2 a, .select_area, #search_type_txt, .comment_sort label, .og-lnk, .bottom_paging_box em, .refresherUserData, .gall_tit a, .reply_num, .write_div :is(a, font[color], [style*="color" i])):style(color: inherit !important)
+gall.dcinside.com##.write_div a:style(text-decoration: underline !important)
+gall.dcinside.com##html:has(#css-darkmode) :is(body, .write_div, .page_head h2):style(color: rgb(204, 204, 204) !important)
+gall.dcinside.com##html:has(#css-darkmode) .write_div *:style(color: inherit !important)
+gall.dcinside.com##:is(.btn_blue, .btn_white, .btn_write, .array_tab > button, .cmtup, .btn_file_dw):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##.array_tab > button.on:style(font-weight: bold !important; border-color: currentColor !important)
+gall.dcinside.com##:is(.top_search, .bottom_search, .select_box.bottom_array, .select_area > .inner, .btn_top_loginout):style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important)
+gall.dcinside.com##:is(table.gall_list, table.gall_list th, .comment_box, .cmt_write_box, .imgwrap > .num):style(border-color: rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##:is(.sp_img, .icon_img, .checkmark):style(filter: grayscale(100%) !important)
 
 ! m.cafe.naver.com
 m.cafe.naver.com##.type_mini.subscribe_layer_wrap
@@ -1384,6 +1619,17 @@ m.dcinside.com##.cbg_b4b4e1.txtdccon.written_dccon
 m.dcinside.com###light_tipbox
 m.dcinside.com###aivotePumTip
 m.dcinside.com##:is(span.ct, .up-add > span, span.point-red):style(color: inherit !important)
+m.dcinside.com###fab
+m.dcinside.com##:is(.adv-group, .adv-groupin, .adv-inner, li.comment.ad, .dori-box, .all-comment-lst > li:has(.dori-box), ins.kakao_ad_area, .sp-new)
+m.dcinside.com##nav.nav
+m.dcinside.com##:is(.footer, .footer .ft-top, .footer .ft-btm):style(background: transparent !important)
+m.dcinside.com##.footer :is(a, p):style(color: inherit !important)
+m.dcinside.com##:is(.btn-write, a.btn-comment-write, .footer .ft-bts a):style(border-color: rgba(128, 128, 128, 0.5) !important)
+m.dcinside.com##button.btn-comment-write:style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(255, 255, 255) !important)
+m.dcinside.com##:is(.sp-nick, .sp-app, img.icon_event)
+m.dcinside.com##li.comment-add::before:style(filter: grayscale(100%) !important)
+m.dcinside.com##:is(.btn-write, .tab-basic li.on > a, #pagination_div strong, .btn-comment-write, .og-url, .thum-txtin a):style(color: inherit !important)
+m.dcinside.com##.thum-txtin a:style(text-decoration: underline !important)
 
 ! m.ppomppu.co.kr
 m.ppomppu.co.kr##.cmAr
@@ -1464,11 +1710,15 @@ old.reddit.com##.expando :is(iframe, video):style(max-width: 100% !important)
 ! reddit.com
 reddit.com##style#community-styles-style-element:remove()
 reddit.com##games-section-badge-wrapper:style(filter: grayscale(100%) !important)
+reddit.com##:root:not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:style(filter: grayscale(100%) !important)
+reddit.com##:is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):style(filter: grayscale(100%) !important)
 
 ! www.dcinside.com
 www.dcinside.com##.p_1.typet_list > li > .main_log
 www.dcinside.com##.clear.main_content
 www.dcinside.com##.dc_all
+www.dcinside.com##:is(.gnb_bar, .visit_bookmark)
+www.dcinside.com##.top_search:style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important)
 
 ! www.dogdrip.net
 www.dogdrip.net##.grayWS_default.grayWidgetStyle
@@ -1476,6 +1726,18 @@ www.dogdrip.net##.dogcon-double-container
 www.dogdrip.net##.dogcon-clickable.dogcon-display
 www.dogdrip.net##.navbar-left.eq
 www.dogdrip.net##div.article-wrapper.ed > .padding-horizontal-small\@s.board-header.ed
+www.dogdrip.net##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+www.dogdrip.net##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.dogdrip.net##:is(.ddnad, .clayerbox-left, .clayerbox-right, .recent_wrap, ul.list > li.popular-item, ul.list > li:has(#npl-list, a[href*="ader.naver.com"]), img.xe_point_level_icon)
+www.dogdrip.net##.rhymix_content[class*="document_"]:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
+www.dogdrip.net##.rhymix_content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
+www.dogdrip.net##:is(.board-list, .article-wrapper) :is(a, span, h4, h5, h6, i, p, font, div[style*="color" i]):style(color: inherit !important)
+www.dogdrip.net###navbar:style(background-color: rgb(85, 85, 85) !important)
+www.dogdrip.net###navbar a.toggle-login:style(background: transparent !important; color: rgb(255, 255, 255) !important; border: 1px solid rgba(255, 255, 255, 0.6) !important)
+www.dogdrip.net##.button-scroll-tool-box
+www.dogdrip.net##.footer a:style(color: inherit !important)
+www.dogdrip.net##:is(.label-primary, .wgtRv .button, .pagination li.active > a, .footer .button-primary):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.dogdrip.net##.article-head .title-toolbar:style(border-color: rgba(128, 128, 128, 0.5) !important)
 
 ! www.fmkorea.com
 www.fmkorea.com###header
@@ -1488,10 +1750,23 @@ www.fmkorea.com##.fm_vote
 www.fmkorea.com##.member_plate.member_9677205838
 www.fmkorea.com##.member_plate.member_6996014742
 www.fmkorea.com##.fdb_lst_wrp
+www.fmkorea.com##:is(#banner3, #sidebar, aside.content_widget)
+www.fmkorea.com###content:style(float: none !important; margin-inline: auto !important)
 
 ! www.instiz.net
 www.instiz.net###board_realchart_body > .swiper-slide-active.swiper-slide
 www.instiz.net##.howabout_wrap
+www.instiz.net##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+www.instiz.net##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.instiz.net##:is(div.content:has(> .dp_wrap), #ingreen, #mboard tr:has(> td.no_mouseover), nav#glass_tabbar, .foot, .hot_up, .hot_under, #menufoot, [id^="sense"], .nam_slot, .powerlink_ch3)
+www.instiz.net##.memo_content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
+www.instiz.net##.memo_content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
+www.instiz.net##:is(#hide_menu_logo, td.cmt_td > :is(img, .lv), #bottom_app_setup, [id^="div-"]:has(> [id^="google_ads_iframe"]), tr:has(> td.view_top > [id^="div-"]))
+www.instiz.net###topfixed:style(position: absolute !important)
+www.instiz.net###menu_header_cover:style(background-color: rgb(85, 85, 85) !important)
+www.instiz.net##.login_top_join:style(background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.6) !important)
+www.instiz.net##:is(.cmt, .cmt2, .indexing1 a, .texthead, .texthead_notice, .memo_content :is(span, font, p, div)[style*="color" i], .memo_content font[color]):style(color: inherit !important)
+www.instiz.net##:is(.highmenu, .topbtn1):style(border-color: currentColor !important)
 
 ! www.ppomppu.co.kr
 www.ppomppu.co.kr##.post_cov_guest
@@ -1539,7 +1814,6 @@ www.reddit.com##shreddit-ad-post
 ! www.teamblind.com
 www.teamblind.com##.aside
 www.teamblind.com##.rcmd_btm.rcmd_tp
-www.teamblind.com##div.comment_area.wrap-comment:nth-of-type(23)
 www.teamblind.com##.rcmd_btm.rcmd_board
 www.teamblind.com##footer
 www.teamblind.com##.coupang_gnb.swiper-slide
@@ -1547,10 +1821,7 @@ www.teamblind.com##.tag-actions
 www.teamblind.com##.btn_hub
 www.teamblind.com##.fnc_ux
 www.teamblind.com##.article_info > div
-www.teamblind.com##div.comment_area.wrap-comment:nth-of-type(8)
-www.teamblind.com##div.comment_area.wrap-comment:nth-of-type(5)
 www.teamblind.com##.coupangad-header
-www.teamblind.com##div.comment_area.wrap-comment:nth-of-type(99)
 www.teamblind.com##.mask
 www.teamblind.com##.wrapped > h1
 www.teamblind.com##.article-view-head > h1
@@ -1558,6 +1829,21 @@ www.teamblind.com##.btn_signin
 www.teamblind.com##.lst-rcmd
 www.teamblind.com##.share
 www.teamblind.com##.actions
+www.teamblind.com##:is(.progtop-band, .brandad, .brand-side, .article-list-ad, .article-list-pre:has(a[href*="coupang.com"]), .category-label.hot, .ad_coupang_rwd, .ad_md, .ad_banner, .coupang_ad, .wrap-comment.comment_area:not([id]))
+www.teamblind.com##.sticky-head:style(position: static !important)
+www.teamblind.com##:is(.go_topic, .go_topic span, button.follow, p.name a.point, em.op):style(color: inherit !important)
+
+! fmkorea.com
+fmkorea.com##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+fmkorea.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+fmkorea.com##:is(.ad_wrapper, .fmad_wrapper, .fm-recent-visited, .keyword_rank_ticker_wrapper, .fm_read_vote_sq, .top_hotdeal, .m_top_hotdeal, .rd_nav_side, .m_rd_nav_side, img.level, .bd_lst > li.notice.pop1, [class*="_list728_ad"], iframe.read_mobile_bottom_ad, a.icon-hit)
+fmkorea.com##.rd_body:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
+fmkorea.com##.rd_body .xe_content:style(font-size: inherit !important; line-height: inherit !important)
+fmkorea.com##.rd_body :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
+fmkorea.com##:is(.bd :is(a, span, td, h3, b, strong, em, font, p, .xe_content, div[style*="color" i]), footer a):style(color: inherit !important)
+
+! m.fmkorea.com
+m.fmkorea.com##:is(.hd, footer > ul.ft):style(background-color: rgb(85, 85, 85) !important)
 
 ! ===== 쇼핑 =====
 
@@ -1584,6 +1870,40 @@ aladin.co.kr##input[name="SearchWord"]:style(background-image: none !important)
 ! brand.naver.com
 brand.naver.com##.Bn28UMOjDF
 brand.naver.com##._nlog_impression_element._nlog_click.ycCzQPwKU0
+brand.naver.com##div.vcontainer_item:has([data-shp-area="sprvsub.topreviewmore"])
+brand.naver.com##div.vcontainer_item:has([data-shp-area^="banner."])
+brand.naver.com##div.vcontainer_item:has([data-shp-area^="ait_cs."])
+brand.naver.com##div.vcontainer_item:has([data-shp-area^="live."])
+brand.naver.com##div.vcontainer_item:has-text(/^\s*(같이 둘러볼|함께 찾는|관련 숏클립)/)
+brand.naver.com###RECOMMEND
+brand.naver.com##li:has(> [data-shp-area="tab.select"]):has-text(/^추천$/)
+brand.naver.com##[data-shp-area="topi.hook"]
+brand.naver.com##.QIlniRPf0o
+brand.naver.com##div:has(> div > [data-shp-area="sprvsub.rvmore"])
+brand.naver.com##.ZsPUWVTk13
+brand.naver.com##div:not(#product-main-price-area, #product-main-price-area *):has(> div > div > [data-shp-area^="bnf."])
+brand.naver.com##div:has(> [data-shp-area="bnf.mypriceopen"])
+brand.naver.com##div:has(> [data-shp-area="bnf.mycpget"])
+brand.naver.com##span:has(> div > [data-shp-area="storh.subinfo"])
+brand.naver.com##:matches-path(/products/) div:has(> [data-shp-area="navi.more"])
+brand.naver.com##div:has(+ div > [data-shp-area="shi.nmdirecthome"])
+brand.naver.com##[data-shp-area="shi.nmdirecthome"] ~ span
+brand.naver.com##ul:has(> li > div > [data-shp-area="shi.gradeinfo"])
+brand.naver.com##div:has(> [data-shp-area="shi.grade"])
+brand.naver.com##div:has(> strong + div > div > [data-shp-area="sprvrpre.info"])
+brand.naver.com##.ukUOfezF6O
+brand.naver.com##[class*="_footer_footer_"]
+brand.naver.com##:is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
+brand.naver.com##.se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
+brand.naver.com##[class*="_product_review_score_badge_"]
+brand.naver.com##div[id^="price_"] :is(del,span:has(> span.blind:only-child))
+brand.naver.com##[data-shp-area="sprvrpre.review"] strong:has(> span.blind)
+brand.naver.com##div:has(> [data-shp-area="shi.news"])
+brand.naver.com##div:has(> [data-shp-area="shi.cpget"])
+brand.naver.com##div:has(> [data-shp-area="sprvsizestat.sizeselect"]) > div
+brand.naver.com##div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
+brand.naver.com##:is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+brand.naver.com##:is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
 
 ! cart.coupang.com
 cart.coupang.com##.twc-border-rds-bluegray-200.twc-border-t.twc-pt-5.twc-mb-\[70px\].twc-mt-\[70px\].twc-relative.cart-recommendation-widget
@@ -1685,6 +2005,16 @@ product.kyobobook.co.kr##.service_mall_box
 product.kyobobook.co.kr##.prod_detail_recommend
 product.kyobobook.co.kr##div.round_gray_box:nth-of-type(3)
 product.kyobobook.co.kr##.footer_v2.footer_wrapper
+product.kyobobook.co.kr##:is(html, body, body > div.relative.mx-auto, #top-nav):style(min-width: 0 !important; max-width: 100% !important; width: 100% !important; overflow-x: clip !important)
+product.kyobobook.co.kr##:is(#klover-review-info, #recommendEvent, #floating_wrapper, footer, .footer_wrapper)
+product.kyobobook.co.kr##section:not(body > section):has(> div > :is(h2, h3):has-text(/AI 연관 추천|기분 좋은 발견/))
+product.kyobobook.co.kr###price-info span:has-text(/^\d{1,2}%$/)
+product.kyobobook.co.kr##div:has(> a:has-text(/올해의 책|최신작/))
+product.kyobobook.co.kr##div.z-nav:has-text(/Picks에이전트/)
+product.kyobobook.co.kr##:is(#price-info *, #OrderEstimatedDate *, ul.flex li.active *, span.fz-12, a.text-green-800, button#basket, button#direct, nav li.active *, nav div.flex.flex-col *):style(color: inherit !important)
+product.kyobobook.co.kr##button#buy.flex:style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+product.kyobobook.co.kr##div.z-floating button:has-text(/구매하기/):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+product.kyobobook.co.kr##ul.mt-6 span.rounded-full:style(background-color: rgba(128, 128, 128, 0.5) !important)
 
 ! read.amazon.co.jp
 read.amazon.co.jp##.in-toolbar.ios.kindle-app-banner
@@ -1694,8 +2024,6 @@ search.shopping.naver.com##._footer_footer_area_sGI8C
 search.shopping.naver.com##.brandStorePromotionBanner_banner__PlDMt
 search.shopping.naver.com##._nlog_impression_element._nlog_click._gnbContent_link_search_p7UXH
 search.shopping.naver.com##li.composite_card_container:has(a[data-shp-contents-grp="ad"])
-search.shopping.naver.com##[id^="basic_product_card_information_"] :is([class^="reviewStat_star__"],[class^="priceTag_discount_ratio__"],[class^="priceTag_lowest_price_badge__"],[class^="deliveryBadge_delivery_badge__"],[class^="mallBadge_mall_badge__"]):style(filter: grayscale(100%) !important)
-search.shopping.naver.com##[class*="asideSection"] span[class^="_image_type_"]:style(filter: grayscale(100%) !important)
 
 ! shopping.naver.com
 shopping.naver.com##._footer_footer_area_sGI8C
@@ -1721,6 +2049,27 @@ shopping.naver.com###\34 -AI_AGENT_CONVERSATION_SUGGESTION > .contentModuleWrapp
 shopping.naver.com##._appStarterBanner_app_starter_banner_157XZ
 shopping.naver.com###\34 -TODAY_EVENT > .contentModuleWrapper_common_content_size__4vdwf
 shopping.naver.com###\35 -AI_AGENT_CONVERSATION_SUGGESTION > .contentModuleWrapper_common_content_size__4vdwf
+shopping.naver.com##li.full_width_composite_card_container
+shopping.naver.com##li.composite_card_container:has(a[data-shp-contents-grp="prom"])
+shopping.naver.com##[class*="mallBadge_mall_badge__"]
+shopping.naver.com##[class*="priceTag_original_price__"]
+shopping.naver.com##[class*="priceTag_discount_ratio__"]
+shopping.naver.com##[class*="priceTag_lowest_price_badge__"]
+shopping.naver.com##[class*="priceTag_max_discounted_price_area__"]
+shopping.naver.com##[class*="productCardPrice_wrap_coupon__"]
+shopping.naver.com##[class*="productCardTitle_wrap_product_type__"]
+shopping.naver.com##[class*="accumulatedPoint_accumulated_point__"]
+shopping.naver.com##[class*="promotionTag_promotion_tag__"]
+shopping.naver.com##[class*="reviewStat_review_stat__"]
+shopping.naver.com##[class*="advertisementTooltipButton_"]
+shopping.naver.com##label span[class*="_hit_"]
+shopping.naver.com##[class*="_bubble_nudge_"]
+shopping.naver.com##[class*="aiAgentFloatingButton_"]
+shopping.naver.com##[class*="_footer_footer_"] > :not([class*="_footer_top_button_"])
+shopping.naver.com##:is([class*="priceTag_price_tag__"],[class*="_current_active_"],[class*="_image_type_"],[class*="_dockBar_active_"],[class*="_main_product_filter_item_mobile_"]) *:style(color: inherit !important)
+shopping.naver.com##:is([class*="_current_active_"],[class*="_dockBar_active_"]):style(color: inherit !important)
+shopping.naver.com##:is([class*="arrivalGuaranteeIcon_badge__"],[class*="_gnbContent_title_"],svg[class*="_naverShoppingLogo_"],svg[class*="_searchInput_icon_"],[class*="_searchInput_button_ai_"],svg[class*="addressBox_map_icon__"],svg[class*="_dockBar_active_icon_"],label [class*="_image_area_"],label > img[class*="_image_"],[class*="_main_product_filter_item_mobile_"] :is(img,[class*="_wrap_image_type_"])):style(filter: grayscale(100%) !important)
+shopping.naver.com##:is([class*="_gnbSearch_inner_"],[class*="_searchInput_input_wrap_"]):style(border-color: rgba(128, 128, 128, 0.5) !important)
 
 ! smartstore.naver.com
 smartstore.naver.com##div.vcontainer_item > div > .mioadDTzyT.AGTCj12Ljz
@@ -1730,6 +2079,39 @@ smartstore.naver.com##div.vcontainer_item:nth-of-type(3) > .z5iwQFcTgk.AGTCj12Lj
 smartstore.naver.com##._nlog_impression_element._nlog_click.linkAnchor.BOdntSNsxn
 smartstore.naver.com##.Lo8QFwLCqp
 smartstore.naver.com##.cnTFERFqVk
+smartstore.naver.com##div.vcontainer_item:has([data-shp-area="sprvsub.topreviewmore"])
+smartstore.naver.com##div.vcontainer_item:has([data-shp-area^="banner."])
+smartstore.naver.com##div.vcontainer_item:has([data-shp-area^="ait_cs."])
+smartstore.naver.com##div.vcontainer_item:has([data-shp-area^="live."])
+smartstore.naver.com##div.vcontainer_item:has-text(/^\s*(같이 둘러볼|함께 찾는|관련 숏클립)/)
+smartstore.naver.com###RECOMMEND
+smartstore.naver.com##li:has(> [data-shp-area="tab.select"]):has-text(/^추천$/)
+smartstore.naver.com##[data-shp-area="topi.hook"]
+smartstore.naver.com##.QIlniRPf0o
+smartstore.naver.com##div:has(> div > [data-shp-area="sprvsub.rvmore"])
+smartstore.naver.com##div:not(#product-main-price-area, #product-main-price-area *):has(> div > div > [data-shp-area^="bnf."])
+smartstore.naver.com##div:has(> [data-shp-area="bnf.mypriceopen"])
+smartstore.naver.com##div:has(> [data-shp-area="bnf.mycpget"])
+smartstore.naver.com##span:has(> div > [data-shp-area="storh.subinfo"])
+smartstore.naver.com##:matches-path(/products/) div:has(> [data-shp-area="navi.more"])
+smartstore.naver.com##div:has(+ div > [data-shp-area="shi.nmdirecthome"])
+smartstore.naver.com##[data-shp-area="shi.nmdirecthome"] ~ span
+smartstore.naver.com##ul:has(> li > div > [data-shp-area="shi.gradeinfo"])
+smartstore.naver.com##div:has(> [data-shp-area="shi.grade"])
+smartstore.naver.com##div:has(> strong + div > div > [data-shp-area="sprvrpre.info"])
+smartstore.naver.com##.ukUOfezF6O
+smartstore.naver.com##[class*="_footer_footer_"]
+smartstore.naver.com##:is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
+smartstore.naver.com##.se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
+smartstore.naver.com##[class*="_product_review_score_badge_"]
+smartstore.naver.com##div[id^="price_"] :is(del,span:has(> span.blind:only-child))
+smartstore.naver.com##[data-shp-area="sprvrpre.review"] strong:has(> span.blind)
+smartstore.naver.com##div:has(> [data-shp-area="shi.news"])
+smartstore.naver.com##div:has(> [data-shp-area="shi.cpget"])
+smartstore.naver.com##div:has(> [data-shp-area="sprvsizestat.sizeselect"]) > div
+smartstore.naver.com##div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
+smartstore.naver.com##:is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+smartstore.naver.com##:is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
 
 ! ssl.yes24.com
 ssl.yes24.com###yesFixCorner
@@ -1752,6 +2134,10 @@ wish-web.coupang.com###wa-search-form > .fw-flex-1.fw-relative.header-searchForm
 wish-web.coupang.com##.s1024\:fw-flex.fw-justify-between.fw-items-center.fw-hidden.fw-mt-\[8px\]
 
 ! www.aladin.co.kr
+www.aladin.co.kr##:is(.star_score, .HL_star, .pdp_starwarp, .Ere_btn_cp, .pdp_coupon_btn, .pdp_alarm_box, .title-porm4, #divBanner124, #divGoodsEventBottomLayerWrap, #freeInterest, .header_textani, span.new, span.choice_label, .gift_balloon)
+www.aladin.co.kr##.ss_book_list span.ss_p:has-text(/%/)
+www.aladin.co.kr##:is(span.ss_p, span.ss_p2, span.ss_p2 em, span.ss_ht1, span.ss_ht1 a, span.b_price, .samnung_pink, .pdp_pink, div.pdp_used, div.pdp_used *, .pdp_blue_s, .pdp_black, .search_left_btn, .numon, .search_numlist_on, #btn_present_v1 a, div#btn_savebasket a, .headerbottom a, .headertop a, #wa_product_top1_wa_Top_Ranking_pnlRanking *):style(color: inherit !important)
+www.aladin.co.kr##:is(.button_search_cart_new a, .Ere_btn_cart, .Ere_btn_cart a, div.Ere_btn_buy, div.Ere_btn_buyitnow, div.Ere_btn_buy a, div.Ere_btn_buyitnow a, #btnAddBasket a, .used_btn_alarm2, .headertop):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 ! 상위 호스트와 같은 .banner_box, .headerbottom, .roof_bnwrap_new, .left_bn 유지: 예외에 따라 필요.
 www.aladin.co.kr##.banner_box
 www.aladin.co.kr##.roof_bnwrap_new
@@ -2051,6 +2437,11 @@ www.daisomall.co.kr##.label-text
 www.gmarket.co.kr##.module-exp-spm-c.box__component-bigs-filter.box__component-filter.box__component
 www.gmarket.co.kr##.box__guidance
 www.gmarket.co.kr##.link__service
+www.gmarket.co.kr##:is(#region__content-status-information, .box__component-related-keyword, .text__hooking-message, .box__component-itemcard--superdeal, #footer, .box__footer)
+www.gmarket.co.kr##.section__module-wrap:has(:is(.text__title, h2, h3):has-text(/오늘의 상품|먼저 둘러보세요|인기있는 브랜드|추천|광고|파워클릭|플러스상품/))
+www.gmarket.co.kr##:is(.box__price-original, .box__discount, .box__information-score, .list-item--score, .box__item-tag, .box__badge)
+www.gmarket.co.kr##:is(ul.list__depth li.list-item.list-item--tag a.link, .list-item__tag *, .box__information-major *, .box__tab-area *):style(color: inherit !important)
+www.gmarket.co.kr##:is(.box__component-service-tab :is(a, button, li), .box__component-pagination :is(a, span, button), #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border-color: rgba(128, 128, 128, 0.5) !important)
 
 ! www.kyobobook.co.kr
 www.kyobobook.co.kr##.min-h-\[calc\(100vh-80px\)\]
@@ -2094,6 +2485,131 @@ www.yes24.com###buyNCateGoodsWrap
 www.yes24.com##.star.rating:style(filter: grayscale(100%) !important)
 www.yes24.com##.iconC:style(filter: grayscale(100%) !important)
 www.yes24.com##.ico_present:style(filter: grayscale(100%) !important)
+www.yes24.com##:is(#yesWrap, #yesHeaderArea, #yHeaderWrap):style(min-width: 0 !important; max-width: 100% !important; width: auto !important)
+www.yes24.com##:is(#upperBnWrap, dl.globalYesInfoDl, .yesServLi a.promotion, .gSticker, #yesEventLiWrap, #trendSearchWordWrap, #spanGdRating, .gd_ratingArea, .info_present, .txt_sale, #toolBtn)
+www.yes24.com##:is(.relG_num, .info_used *, .gd_feature, .gd_feature *, .yesCornerLi a, .rnk_chg, .txC_blue, .txC_red, .goods_feature, .lnk_id, span.review_more, div.btn_halfMore a, div.btn_halfMore em.txt, div.txt_word strong, span.moreBrandBtn span.txt, a.sort_gb.on, span.iconC.youthPass *, tr.accentRow td, tr.accentRow span.nor_price, tr.accentRow em.yes_m, span#total_order_scrollbar, span#total_order_scrollbar *, span#total_order_price_scrollbar, div.infoWrap_mdBox .contCopy, div.infoWrap_privew li.txC_blue, div.infoWrap_txt a.lnk_gd, p.gd_reviewTot *, #infoset_deli *):style(color: inherit !important)
+www.yes24.com##:is(a.btnC.btn_blue .bWrap, a.btnC.btn_sBlue .bWrap, a.btnC.btn_green .bWrap, button#commentBtn .bWrap, span.iconC.ico_deliShot, #quickCateBtn, .barGraph):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! msearch.shopping.naver.com
+msearch.shopping.naver.com##[class*="relatedQueries_related_"]
+msearch.shopping.naver.com##[class*="shoppingLiveShortClip_shopping_live_short_clip__"]
+msearch.shopping.naver.com##[class*="recommendThemes_theme_filter__"]
+msearch.shopping.naver.com##[class*="searchTab_tooltip__"]
+msearch.shopping.naver.com##[class*="searchTab_icon_beta__"]
+msearch.shopping.naver.com##[class*="brandAdFlick_"]
+msearch.shopping.naver.com##[class*="adProduct_list_item__"]
+msearch.shopping.naver.com##[class*="superSavingProduct_list_item__"]
+msearch.shopping.naver.com##[class*="brandStore_brand_store__"]
+msearch.shopping.naver.com##[class*="membershipBanner_"]
+msearch.shopping.naver.com##[class*="product_brand_store__"]
+msearch.shopping.naver.com##[class*="product_thumb_badge__"]
+msearch.shopping.naver.com##del[class*="product_org_price__"]
+msearch.shopping.naver.com##[class*="product_rate__"]
+msearch.shopping.naver.com##[class*="product_discount_price_info__"]
+msearch.shopping.naver.com##[class*="product_info_count__"]
+msearch.shopping.naver.com##:is([class*="product_icon_public__"],[class*="product_icon_talk__"],[class*="product_icon_npay__"])
+msearch.shopping.naver.com##[class*="expandList_info_sub_list__"] > dl:has-text(/^(포인트|배송혜택)/)
+msearch.shopping.naver.com##:is([class*="product_seller__"],[class*="product_price_delivery_fee__"],[class*="expandList_info__"],[class*="product_fast_delivery__"],[class*="expandList_point__"],[class*="fastDeliveryFilter_text__"],[class*="paginator_active__"]):style(color: inherit !important)
+msearch.shopping.naver.com##:is([class*="product_seller__"],[class*="product_price_delivery_fee__"]) *:style(color: inherit !important)
+msearch.shopping.naver.com##:is([class*="fastDeliveryFilter_icon__"],svg[class*="fastDeliveryFilter_svg_"],svg[class*="nDeliveryInfo_svg_"],svg[class*="subFilter_svg_"]):style(filter: grayscale(100%) !important)
+
+! www.musinsa.com
+www.musinsa.com##:is(aside[class*="_encourage-renewal_"], aside#commonLayoutFab, #top-event-banner, [class^="TopEventBanner__"], [class^="PurchaseNudging__"], [class^="ReviewKingBannerNotice__"], [class^="StoreBanner__"], a[class^="DisplayCampaign__"], [class^="UIRelationKeyword_"], [class^="Benefits__"])
+www.musinsa.com##:is([class*="_footer-data_"], [class^="footer_footer-data__"], footer)
+www.musinsa.com##[class*="GoodsItem-"][class*="__Po-"]
+www.musinsa.com##[class*="GoodsItem-"][class*="__Zo-"]
+www.musinsa.com##[class^="Price__DiscountWrap-"]
+www.musinsa.com##[class^="Price__RadarLabelWrap-"]
+www.musinsa.com##[class^="Price__PriceTitle-"] > span:has-text(/^\d{1,2}%$/)
+www.musinsa.com##[class^="Price__PriceTotal-"] span:has-text(/^\d{1,2}%$/)
+www.musinsa.com##[class*="GoodsItem-"] span:has-text(/^\d{1,2}%$|^쿠폰$|^결산 빅세일$|^최저가|^타임특가$/)
+www.musinsa.com##[class*="GoodsItem-"] span:has-text(/^\d[\d,]*$/):upward(1):has(svg)
+www.musinsa.com##[class^="TitleWrap__Wrap-"] span:has-text(/결산 빅세일|최저가|타임특가/)
+www.musinsa.com##[class^="FixedArea__"] div:has(> span:has-text(/결산 빅세일/))
+www.musinsa.com##[class^="TotalWrap__Inner-"] div:has(> span:has-text(/결산 빅세일/))
+www.musinsa.com##div.flex.flex-col.items-stretch:has-text(/첫 구매.*쿠폰/)
+www.musinsa.com##[class^="TotalWrap__Inner-"] a:has-text(/쿠폰/)
+www.musinsa.com##[class*="GoodsItem-"] :is(span, a, p, div):style(color: inherit !important)
+www.musinsa.com##:is([class^="Price__"], [class^="TitleInfoArea__"]) :is(span, a, p, div):style(color: inherit !important)
+www.musinsa.com##span.cursor-pointer.relative span[class*="bg-"]:style(background-color: rgba(128, 128, 128, 0.5) !important)
+www.musinsa.com##[class^="TitleWrap__Wrap-"] [class*="bg-"]:style(background-color: transparent !important)
+www.musinsa.com##svg[class*="star"], svg[class*="heart"], svg[class*="like"]:style(filter: grayscale(100%) !important)
+
+! search.11st.co.kr
+search.11st.co.kr##:is(div.search_section_inner, nav.c-pagination-slider):style(overflow-x: clip !important)
+search.11st.co.kr##:is(.c-gnb-ranking, .c-app, .c-related-keyword, .c_shopping_keyword_popular, .l-grid:has(.c-related-keywords__list), #footer, .b_wing, footer, .l_footer, .c-footer)
+search.11st.co.kr##li:has(a[href*="adoffice.11st.co.kr"])
+search.11st.co.kr##div.l-grid:has(> div > div > .c-headline:has-text(/많이 찾는 상품|오늘의 인기상품|리뷰 4점 이상|추천/))
+search.11st.co.kr##:is(.c_prd_price dl.rate, .c_prd_price del, .c-card-item__rate, .c-card-item__price-del, .c_prd_meta .review, .c_prd_meta .star, .c-card-item__badge, .c-card-item__lowest, .c-card-item__label, .c-flag-box, .c-brief-flag, .c_prd_flag)
+search.11st.co.kr##:is(.c_prd_price, .c-card-item__price-info, .c-card-item__delivery, .c_search_tab_link, .c-p-headline, .c-tab__list) *:style(color: inherit !important)
+search.11st.co.kr##.c-card-item__thumb :is(div, span)[class*="c-card-item__"]:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+
+! www.11st.co.kr
+www.11st.co.kr##:is(.b_header_util, #dealGnb, .c-app, .c-util-tooltip, #review-atf-container, #prdReviewStar, .c_seller_grade, #recommend_viewedTogether, #recommend_viewedTogether + div, [id^="recommend_"], footer, #footer, .l_footer)
+www.11st.co.kr##:is(.c_prd_price dl.rate, .c_prd_price del, .c-card-item__rate, .c_product_info_deal, .flag_text)
+www.11st.co.kr##:is(.c_prd_price, .c_product_process, .c_product_title, .c-card-item__price-info, .c_product_box_btn, #normalPriceArea .price_num, #botDoubleBtnArea, dl.b_product_info_benefits, ul.price_add) *:style(color: inherit !important)
+www.11st.co.kr##:is(#normalPriceArea .price_num, #botDoubleBtnArea button):style(color: inherit !important)
+www.11st.co.kr##:is(#tabMenuDetail1, #divOrderBtnArea a, .c_product_buy_btn a, .c_product_box_btn button, #botDoubleBtnArea button):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! m.11st.co.kr
+m.11st.co.kr##:is(#banner-gnb, .c-webtoapp, .c-ad-banner, a.c-ad-benefit, .c-reward-info, .c-price-info__lowprice, .c-footer__app-download, footer.c-footer, .c-product-info__rating, .c-price-info__rate, .c-card-item__rate)
+m.11st.co.kr##:is(.c-delivery-info__action, .c-price-info, .c-flex, .c-product-box__price-info, .c-highlight-price, .c-card-review__sumup, .c-tab__list) *:style(color: inherit !important)
+m.11st.co.kr##:is(a#tab-btf-0.c-tab__link, button.c-button, button[class*="c-btn"]):style(color: inherit !important)
+m.11st.co.kr##:is(.c-include-fixed button, ul.c-compare-list span[class*="c-button"], ul.c-graph span.c-graph__data):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! item.gmarket.co.kr
+item.gmarket.co.kr##:is(.price_original, .box__payment-discount, .box__membership-reward, #coreGiftToolTip, .box__rating-information, .box__item-score, .button__coupon, .box__price button, #footer, .box__footer)
+item.gmarket.co.kr##:is(.box__price, .box__vip-notice, .box__item-information, .vip-detailinfo, .location-navi, .shoptit, #box__schedule-contents, .box__txt-information, .vip-detailinfo_banner, .vip-detailarea, .vip-detailarea_productinfo) *:style(color: inherit !important)
+item.gmarket.co.kr##:is(#coreInsOrderBtn, #wingInsOrderBtn, div#vip-tab_detail div.vip-detailinfo, .box__detail-view button, .box__graph > span, #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! m.gmarket.co.kr
+m.gmarket.co.kr##:is(#bottom-navigation, #footer, .box__footer, .box__banner-plcc, .text__price-signal, .text__price-sale, .box__signal-notice, .box__view-together, .box__labels, .box__highlight, .box__component-guidance, .box__component-catalogue, .text__hooking-message, #GtmCouponDownload, .button__coupon, .box__payment-discount, .box__membership-reward, .box__rating-information, .button__gift-tooltip, button[class*="gift"])
+m.gmarket.co.kr##.box__module-wrap:has-text(/^연관/)
+m.gmarket.co.kr##.box__module-wrap:has(:is(.text__title, span, h2, h3):has-text(/이 상품을 추천|오늘의 상품|인기 상품|판매인기|먼저 둘러보세요|광고/))
+m.gmarket.co.kr##:is(.box__goods-score, .box__goods-rating, .box__price-original, .box__discount, .box__badge, .box__price-wrap .text__percent, .box__price-sale > .text__percent, .box__price-seller .text__percent)
+m.gmarket.co.kr##:is(.box__price-wrap, .box__price-seller, .box__goods-price, .box__itemcard-info, .box__official-store, .box__information, .box__buybox, .box__cart-gauge, .box__module-tabs, .box__notice-complaint, ul.list__mini-filter) *:style(color: inherit !important)
+m.gmarket.co.kr##:is(#GtmMoreDetail, .box__buy-button button, .box__notice-complaint, .list__category-tab button, #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! m.yes24.com
+m.yes24.com##:is(#schInsideWrap, #schInsideBn, #gdEveBnGWrap, #gdEveGoodsWrap, #gdNomiGTopWrap, #gdRetailGWrap, #GoodsTag, #GoodsSpecialComponent, #MDAdvice, #promotionBannerArea, #gdBuyBenefit, .gdBasicSet.gdBadge, .gdBasicSet.gdBest, .gdBasicSet.gdRating, .info_present, .txt_sale, #toolBtn, #toolBar, footer)
+m.yes24.com##:is(.gd_feature, .gd_feature *, .info_used *, em#price.yes_b.product-price, dl#deliveryArea dt, a.btn_c em, li.tabOn em.mnu_txt, strong.txC_dBlue, div.rating_graph span.per, a.btn.btn_act01 em.txt, .txC_red, .txC_blue):style(color: inherit !important)
+m.yes24.com##:is(div#barBtnWrap a.btn.btn_act, dl#deliveryArea, .bar01 span, #chkOrderOneComment):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! search.kyobobook.co.kr
+search.kyobobook.co.kr##:is(html, body, #mainDiv, header#welcome_header_wrap, .container_wrapper, .contents_wrap):style(min-width: 0 !important; max-width: 100% !important; width: 100% !important; overflow-x: clip !important)
+search.kyobobook.co.kr##:is(#hotKeywordList, .hot_keyword_item, .prod_badge, .prod_gift_info, .prod_coupon_info, .review_summary_wrap, .prod_price .percent, .survey_area, #etc_result_area, .bubble_speech_wrap, #floating_wrapper, .docker_wrapper, footer, .footer_wrapper)
+search.kyobobook.co.kr##:is(button.btn_sm.btn_line_primary, button.btn_sm.btn_line_primary span.text, div.prod_btn_wrap a.btn_sm.btn_line_primary, div.prod_btn_wrap a.btn_sm.btn_line_primary span.text, span.badge_sm.badge_pill, .fc_green, .title_heading *):style(color: inherit !important)
+search.kyobobook.co.kr##:is(li.prod_item div.prod_btn_wrap a.btn_sm.btn_primary, ul.service_mall_list li.service_mall_item.tab):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! www.ypbooks.co.kr
+www.ypbooks.co.kr##:is(.section--promotion, .list-tag, footer, #footer)
+www.ypbooks.co.kr##.book__info span:has-text(/^\d{1,2}%$/)
+www.ypbooks.co.kr##:is(.book-info__list-item button, ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, .point_culture *, .title .sub-title, .text_warning):style(color: inherit !important)
+www.ypbooks.co.kr##:is(ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, button.btn.btn--fill-red):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+
+! m.ypbooks.co.kr
+m.ypbooks.co.kr##:is(.circle_floating_area, #bottom_nav, .book__control .book__rating, footer, #footer)
+m.ypbooks.co.kr##.book__info.price *:has-text(/^\d{1,2}%$/)
+m.ypbooks.co.kr##:is(.guide_messag button, .result-filter-box__inner *):style(color: inherit !important)
+m.ypbooks.co.kr##:is(ul.control-category :is(li, a, button), div.area > div.dot2):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+
+! m.bunjang.co.kr
+m.bunjang.co.kr##:is([class*="_top-banner"], [class*="_naverShoppingAdList_"], a[href*="/related"], footer)
+m.bunjang.co.kr##section:not(:has(h1)):has(> div > :is(h2, h3, span):has-text(/이 상품과 비슷해요|기능검수 받고 가장 안전하게/))
+m.bunjang.co.kr##:is([class*="_indicator-button"], [class*="_actions_"] button, [class*="_shopProfileSection_"] button, header a[href="/products/new"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.bunjang.co.kr##:is(button, a, div[class*="Box_"]):has-text(/^(구매하기|가격제안|팔로우|추가|판매하기)$/):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.bunjang.co.kr##div[class*="Box_"] :is(span, p, button, a):has-text(/^(구매하기|가격제안)$/):style(color: inherit !important)
+
+! web.joongna.com
+web.joongna.com##body:style(position: static !important; overflow: auto !important)
+web.joongna.com##div.fixed.w-full.h-full:has-text(/중고나라 공식 앱/)
+web.joongna.com##button:has-text(/앱에서 더 쉽고 빠르게/)
+web.joongna.com##div[class*="fixed"]:has-text(/키워드 알림|결제 혜택/)
+web.joongna.com##aside:has-text(/최근 본 상품/)
+web.joongna.com##a:has-text(/셀러 회원 신청/)
+web.joongna.com##footer
+web.joongna.com##:is(article, main) :is(span, p, div, button):has-text(/셀프검수|결제 혜택|안심결제 이력|중고, 구성품/):style(color: inherit !important)
+web.joongna.com##:is(div.outline-none.flex.flex-col > div.outline-none.gap-1 > div, div.outline-none.flex.flex-col > button.transition-all):style(background-color: rgba(128, 128, 128, 0.3) !important; color: inherit !important)
 
 ! ===== 동영상 =====
 
