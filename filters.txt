@@ -1058,6 +1058,7 @@ m.blog.naver.com##.virtual-column > div:has([data-click-area="fed.hottopic"])
 m.blog.naver.com##.virtual-column > div:has(button[class^="add_btn__"])
 m.blog.naver.com##div:has(> [class^="card_wrapper__"] button[class^="add_btn__"])
 m.blog.naver.com##.virtual-column > div:has-text(/당신을 위한 추천글|블로그씨의 추천글|내 이웃이 반응한 글|HOT TOPIC/)
+m.blog.naver.com##ul[class*="masonry-infinite-grid"] > div > div:has([data-click-area^="fed.rp"], [data-click-area="fed.banner"], [data-click-area^="fed.trk"], [data-click-area="fed.hottopic"], [data-click-area^="fed.age"], [class^="buddy_recommend_horizontal_block__"])
 
 ! medium.com
 medium.com##article div:has(> p.pw-post-body-paragraph):style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
