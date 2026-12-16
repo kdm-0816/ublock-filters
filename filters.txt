@@ -1585,32 +1585,25 @@ gall.dcinside.com##.visit_bookmark
 gall.dcinside.com##.dclogo
 gall.dcinside.com##.cmt_list > li.dory
 gall.dcinside.com##.gall_list tbody tr:has(.icon_ad)
-gall.dcinside.com##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-gall.dcinside.com###top.dcwrap:style(min-width: 0 !important)
-gall.dcinside.com##.dcwrap > .wrap_inner:style(width: auto !important; margin-inline: 0 !important)
 gall.dcinside.com##.wrap_inner > div[style*="position:absolute"]
 gall.dcinside.com##:is(.ad_bottom_list, .con_banner, .view_ad_wrap, .cmt_list > li.power_link, [id^="criteo-"], .gallview_contents > div:has(> [id^="criteo-"]))
 gall.dcinside.com##section.right_content
-gall.dcinside.com##:is(main#container, #bottom_listwrap):style(width: auto !important; max-width: 840px !important; margin-inline: auto !important; float: none !important)
-gall.dcinside.com##:is(.left_content, #bottom_listwrap > .left_content):style(float: none !important; width: auto !important)
-gall.dcinside.com##.writing_view_box:style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
-gall.dcinside.com##.writing_view_box > .write_div:style(width: auto !important; font-size: inherit !important; line-height: inherit !important)
+gall.dcinside.com##:is(main#container > .left_content, #bottom_listwrap > .left_content, .gallview_contents .writing_view_box):style(float: none !important; margin-inline: auto !important)
 gall.dcinside.com##.writing_view_box :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
 gall.dcinside.com##.cmt_list .usertxt:style(font-size: 15px !important; line-height: 1.6 !important)
-gall.dcinside.com##.writer_nikcon
-gall.dcinside.com##:is(.stickyunit_rail, .title_device, .imgwrap > .num, .imgwrap > .sunseon, img.gallercon, img.icon_event)
+gall.dcinside.com##:is(.stickyunit_rail, .title_device, .imgwrap > .num, .imgwrap > .sunseon, img.icon_event)
 gall.dcinside.com##.cmt_txtbox p.usertxt::before:style(filter: grayscale(100%) !important)
-gall.dcinside.com##:is(.font_red, .font_blue, .page_head h2, .page_head h2 a, .select_area, #search_type_txt, .comment_sort label, .og-lnk, .bottom_paging_box em, .refresherUserData, .gall_tit a, .reply_num, .write_div :is(a, font[color], [style*="color" i])):style(color: inherit !important)
+gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.font_red, .font_blue, .page_head h2, .page_head h2 a, .select_area, #search_type_txt, .comment_sort label, .og-lnk, .bottom_paging_box em, .refresherUserData, .gall_tit a, .reply_num, .write_div :is(a, font[color], [style*="color" i])):style(color: inherit !important)
 gall.dcinside.com##.write_div a:style(text-decoration: underline !important)
-gall.dcinside.com##html:has(#css-darkmode) :is(body, .write_div, .page_head h2):style(color: rgb(204, 204, 204) !important)
 gall.dcinside.com##html:has(#css-darkmode) .write_div *:style(color: inherit !important)
-gall.dcinside.com##:is(.btn_blue, .btn_white, .btn_write, .array_tab > button, .cmtup, .btn_file_dw):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
-gall.dcinside.com##.array_tab > button.on:style(font-weight: bold !important; border-color: currentColor !important)
-gall.dcinside.com##:is(.top_search, .bottom_search, .btn_top_loginout):style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(245, 245, 245) !important)
-gall.dcinside.com##:is(.select_box.bottom_array, .select_area > .inner):style(background-color: rgba(128, 128, 128, 0.2) !important; border-color: rgba(128, 128, 128, 0.5) !important)
-gall.dcinside.com##:is(table.gall_list, table.gall_list th, .comment_box, .cmt_write_box, .imgwrap > .num):style(border-color: rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.btn_blue, .btn_white, .btn_write, .array_tab > button, .cmtup, .btn_file_dw):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##:root:not(:has(#css-darkmode)) .array_tab > button.on:style(font-weight: bold !important; border-color: currentColor !important)
+gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.top_search, .bottom_search, .btn_top_loginout):style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(245, 245, 245) !important)
+gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.select_box.bottom_array, .select_area > .inner):style(background-color: rgba(128, 128, 128, 0.2) !important; border-color: rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(table.gall_list, table.gall_list th, .comment_box, .cmt_write_box, .imgwrap > .num):style(border-color: rgba(128, 128, 128, 0.5) !important)
 gall.dcinside.com##:is(.sp_img, .icon_img, .checkmark):style(filter: grayscale(100%) !important)
-gall.dcinside.com##.gall_writer :is(.nickname, .ip, .writer_nikcon, .refresher-user-badges)
+gall.dcinside.com##.gall_writer .nickname > em
+gall.dcinside.com##.gall_writer[data-uid]:not([data-uid=""]) .ip
 
 ! m.cafe.naver.com
 m.cafe.naver.com##.type_mini.subscribe_layer_wrap
@@ -1657,11 +1650,11 @@ m.dcinside.com##:is(.footer, .footer .ft-top, .footer .ft-btm):style(background:
 m.dcinside.com##.footer :is(a, p):style(color: inherit !important)
 m.dcinside.com##:is(.btn-write, a.btn-comment-write, .footer .ft-bts a):style(border-color: rgba(128, 128, 128, 0.5) !important)
 m.dcinside.com##button.btn-comment-write:style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(255, 255, 255) !important)
-m.dcinside.com##:is(.sp-nick, .sp-app, img.icon_event)
+m.dcinside.com##:is(.sp-app, img.icon_event)
 m.dcinside.com##li.comment-add::before:style(filter: grayscale(100%) !important)
 m.dcinside.com##:is(.btn-write, .tab-basic li.on > a, #pagination_div strong, a.btn-comment-write, .og-url, .thum-txtin a):style(color: inherit !important)
 m.dcinside.com##.thum-txtin a:style(text-decoration: underline !important)
-m.dcinside.com##:is(ul.ginfo > li.list-nick, ul.ginfo2 > li:first-child, .ginfo-area button.nick, .ginfo-area a.nick, .ginfo-area span.ip)
+m.dcinside.com##:is(li.list-nick > span:not(.sp-nick), .ginfo-area button.nick)
 
 ! m.ppomppu.co.kr
 m.ppomppu.co.kr##.cmAr
