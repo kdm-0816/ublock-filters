@@ -1499,6 +1499,20 @@ bbs.ruliweb.com##.aside_best
 bbs.ruliweb.com##.family_text
 bbs.ruliweb.com,m.ruliweb.com##:is(div.nick, strong.nick, a.nick, span.p_nick, span.writer, .user_inner_wrapper :is(p.nick_info, span.ip))
 bbs.ruliweb.com##td.writer:style(visibility: hidden !important)
+bbs.ruliweb.com,m.ruliweb.com##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
+bbs.ruliweb.com,m.ruliweb.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(#board_top, #list_read_bottom, #right_best, #mAside, #fixed_ad, .member_reward_wrapper, .ranking_change)
+bbs.ruliweb.com,m.ruliweb.com##tr.comment_element:has(.user_inner_wrapper:has-text(/^파워링크 광고$/))
+bbs.ruliweb.com,m.ruliweb.com##.view_content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
+bbs.ruliweb.com,m.ruliweb.com##.view_content :is(img, video):style(max-width: 100% !important; height: auto !important)
+bbs.ruliweb.com,m.ruliweb.com##.view_content iframe:style(max-width: 100% !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(.board_main, #cmt, #board_list, #bbs_info, #footer, #best, #best_list) :is(a, span, strong, em, b, font, td, p, button, h4, li, div[style*="color" i]):not(.view_content *, .text_wrapper .text, .text_wrapper .text *):style(color: inherit !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(.btn_ruli_dark, .btn_write, .btn_viewcert, .comment_count_wrapper button, .comment_btn_wrapper button, .depth2_wrapper a, .board_top .btn_wrapper :is(a, ul, div), span.icon_writer, .paging_wrapper .active, .gnb_native_wrapper .menu_item, .header_search_wrapper button):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(.comment_count_wrapper, .comment_btn_wrapper, .depth2_wrapper, .board_top .btn_wrapper, .family_menu, tr.table_body.best.inside) *:style(background-color: transparent !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(.hashtag_header, .head_btn_wrapper, .widget, .gnb_native_wrapper, .like_wrapper, .send_wrapper, .board_tab, #main_top, .main_aside) *:style(color: inherit !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(.gnb_native_wrapper, .board_tab, .native_visited_game_board_box, .sub_title_wrapper, .login_wrapper) *:style(background-color: transparent !important)
+bbs.ruliweb.com,m.ruliweb.com##td.comment .text_wrapper span.icon_best:style(background-color: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(.exp_bar, #push_bar, #m_search_hot_list_and_userboard_total_article)
 bbs.ruliweb.com##body:style(min-width: 0 !important)
 bbs.ruliweb.com##:is(.max_width_outer, .max_width_inner):style(min-width: 0 !important; width: auto !important; max-width: 100% !important)
 bbs.ruliweb.com##:is(nav.menu .family, #best_list > div.flex > div.right)
@@ -1835,7 +1849,7 @@ www.reddit.com##[slot="credit-bar"] .avatar
 www.reddit.com##.credit-bar-avatar-link
 www.reddit.com##shreddit-comments-page-ad
 www.reddit.com##shreddit-ad-post
-www.reddit.com##:is(a.author-name, div.author-username, a[href^="/user/"]:not(.advertiser-name))
+www.reddit.com##:is(a.author-name, div.author-username, .author-name-meta, faceplate-tracker:is([noun="comment_author"], [noun="user"]) a)
 
 ! www.teamblind.com
 www.teamblind.com##.aside
@@ -1873,20 +1887,6 @@ fmkorea.com##:is(.bd :is(a, span, td, h3, b, strong, em, font, p, .xe_content, d
 
 ! m.fmkorea.com
 m.fmkorea.com##:is(.hd, footer > ul.ft):style(background-color: rgb(85, 85, 85) !important)
-
-! ruliweb.com
-ruliweb.com##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-ruliweb.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
-ruliweb.com##:is(#board_top, #list_read_bottom, #right_best, #mAside, #fixed_ad, .member_reward_wrapper, .ranking_change)
-ruliweb.com##tr.comment_element:has(.user_inner_wrapper:has-text(/^파워링크 광고$/))
-ruliweb.com##.view_content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
-ruliweb.com##.view_content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
-ruliweb.com##:is(.board_main, #cmt, #board_list, #bbs_info, #footer, #best, #best_list) :is(a, span, strong, em, b, font, td, p, button, h4, li, div[style*="color" i]):style(color: inherit !important)
-ruliweb.com##:is(.btn_ruli_dark, .btn_write, .btn_viewcert, .comment_count_wrapper button, .comment_btn_wrapper button, .depth2_wrapper a, .board_top .btn_wrapper :is(a, ul, div), span.icon_writer, .paging_wrapper .active, .gnb_native_wrapper .menu_item, .header_search_wrapper button):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
-ruliweb.com##:is(.comment_count_wrapper, .comment_btn_wrapper, .depth2_wrapper, .board_top .btn_wrapper, .family_menu, tr.table_body.best.inside) *:style(background-color: transparent !important)
-ruliweb.com##:is(.hashtag_header, .head_btn_wrapper, .widget, .gnb_native_wrapper, .like_wrapper, .send_wrapper, .board_tab, td.comment .text_wrapper, #main_top, .main_aside) *:style(color: inherit !important)
-ruliweb.com##:is(td.comment .text_wrapper, .gnb_native_wrapper, .board_tab, .native_visited_game_board_box, .sub_title_wrapper, .login_wrapper) *:style(background-color: transparent !important)
-ruliweb.com##:is(.exp_bar, #push_bar, #m_search_hot_list_and_userboard_total_article)
 
 ! ===== 쇼핑 =====
 
