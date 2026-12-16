@@ -10,6 +10,9 @@
 ! 전체 사이트
 ##[class^="RankMark_rank"]
 
+! 빈 검색창 추천 목록
+##:is([role="search"],form:has(input[type="search"])):has(:is(input,textarea):placeholder-shown) [role="listbox"]
+
 ! ===== 네트워크 =====
 
 ! ac-p1.namu.la
@@ -1903,6 +1906,9 @@ dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogd
 dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:is(.write_div,.thum-txtin,.usertxt,.comment-item .message,.text_wrapper .text,.comment-content,.contents-txt,.cmt-txt,.comment_han,.re_txt,.text_comment,.cmt,.cmt2,.comment_content,.se-text-paragraph,.title_subject,.gall_tit,.list_title,.subject_inner_text):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i])):style(filter: grayscale(100%) !important)
 reddit.com##:is(h1,h2,h3,h4,h5,h6,p,span,strong,b,em,i,blockquote,li):not(:has(img:not([src*="emoji" i],[src*="emoticon" i],[class*="emoji" i]),video,iframe,canvas,picture,object,embed,shreddit-player,shreddit-player-2)):style(filter: grayscale(100%) !important)
 
+! 빈 검색창 추천 문구
+reddit.com##input[name="q"]::placeholder:style(opacity: 0 !important)
+
 ! ===== 쇼핑 =====
 
 ! aladin.co.kr
@@ -2683,6 +2689,12 @@ web.joongna.com##:is(div.outline-none.flex.flex-col > div.outline-none.gap-1 > d
 web.joongna.com##:is([class*="text-jnGreen"], [class*="text-green"]):style(color: inherit !important)
 web.joongna.com##:is([class*="bg-jnGreen"], [class*="bg-green"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important)
 
+! 빈 검색창 추천 문구
+www.yes24.com##input#query::placeholder:style(opacity: 0 !important)
+
+! 빈 검색창 추천 목록
+www.yes24.com###keywordAd
+
 ! ===== 동영상 =====
 
 ! m.youtube.com
@@ -3396,3 +3408,14 @@ zdnet.co.kr##header
 ! 비활성 규칙
 ! claude.ai##.max-w-2xl.max-md\:pt-4.gap-7.items-center.flex-col.w-full.flex.mx-auto > .justify-center.flex.w-full
 ! claude.ai##.duration-300.transition-opacity
+
+! 빈 검색창 추천 문구
+naver.com,google.com,google.co.kr,duckduckgo.com,startpage.com,chosun.com,donga.com,hani.co.kr,joongang.co.kr,khan.co.kr,newsis.com,mk.co.kr,ytn.co.kr,yna.co.kr,hankyung.com,bbc.com,ohmynews.com,news1.kr,edaily.co.kr,seoul.co.kr,hankookilbo.com,kmib.co.kr,sedaily.com,mt.co.kr,munhwa.com,daum.net,yonhapnewstv.co.kr,segye.com,etnews.com,asiae.co.kr,sbs.co.kr,kormedi.com,kbs.co.kr,imbc.com,pressian.com,nocutnews.co.kr,dailian.co.kr,newstapa.org,brunch.co.kr,tistory.com,medium.com,wordpress.com,substack.com,namu.wiki,dictionary.cambridge.org,reddit.com,dcinside.com,arca.live,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,linkareer.com,coupang.com,gmarket.co.kr,aladin.co.kr,amazon.co.jp,amazon.com,yes24.com,kyobobook.co.kr,daisomall.co.kr,musinsa.com,11st.co.kr,ypbooks.co.kr,bunjang.co.kr,joongna.com,youtube.com,netflix.com,wavve.com,coupangplay.com,x.com,twitter.com,steampowered.com##:is(input[type="search"],[role="searchbox"],[role="search"] input,[role="search"] textarea,input[aria-label="검색"],input[aria-label="Search"],textarea[aria-label="검색"],textarea[aria-label="Search"])::placeholder:style(opacity: 0 !important)
+
+! 빈 검색창 추천 목록
+naver.com##:is(#sb-kh-recomm-header,#sb-kh-recomm-list,#sb-kh-recomm-toggle-wrapper)
+
+! store.steampowered.com
+store.steampowered.com##.home_page_body_ctn :is(#home_maincap_v7, #module_discounts_and_events, #gift_card_banner_mobile)
+store.steampowered.com##.home_page_body_ctn :is(#module_recommender, #module_deep_dive, #module_community_recommendations, .recommended_creators_ctn)
+store.steampowered.com##.home_page_body_ctn .home_ctn > :is(#content_more, #content_loading, #content_login)
