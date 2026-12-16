@@ -954,6 +954,8 @@ www.news1.kr##main.article-page div.row.justify-content-center:has(article):styl
 www.news1.kr##main.article-page article.col-lg-7:style(flex: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.news1.kr###articleBodyContent:style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.news1.kr##:is(.n1-fw6-title-1, .n1-fw6-title-1-1) > span, li.ticker-news-item span[class*="ticker-news"]:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+www.news1.kr##:is(.text-info, .header-title *, .header-title2 *, .fixed-height-110 *):style(color: inherit !important)
+www.news1.kr##.ticker-news-link > span:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! www.newsis.com
 www.newsis.com##.fix
@@ -973,6 +975,7 @@ www.newsis.com##.articleView > .view:style(width: auto !important; max-width: no
 www.newsis.com##.articleView :is(.top, .viewer, article):style(width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.newsis.com##.articleView article:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.newsis.com##.articleView :is(a, span, p, font):style(color: inherit !important)
+www.newsis.com##.visual-news-banner
 
 ! www.ohmynews.com
 www.ohmynews.com##.content_rt
@@ -995,6 +998,8 @@ www.ohmynews.com##main#content_news2025:style(display: block !important; width: 
 www.ohmynews.com##main#content_news2025 > .content_lt:style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
 www.ohmynews.com##.atc_view2025 .at_contents:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.ohmynews.com##:is(.at_contents font, .at_contents blockquote, .at_contents blockquote *, .at_contents a, a#News.gnb.on):style(color: inherit !important)
+www.ohmynews.com##:is(.slick-slide span.num, span.source, .subs-btn, .subs-btn *, .link_tree *):style(color: inherit !important)
+www.ohmynews.com##:is(span.name01, p.btn_list):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! www.sedaily.com
 www.sedaily.com##.right-area.article-side > .theiaStickySidebar
@@ -1100,6 +1105,7 @@ www.pressian.com##.article_view:style(float: none !important; width: auto !impor
 www.pressian.com##.article_view :is(.view_header, .article_body, .section):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.pressian.com##.article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.pressian.com##:is(.article_body *, .view_header *):style(color: inherit !important)
+www.pressian.com##:is(p.cate, div.cate, .editor_view .top h2):style(color: inherit !important)
 
 ! m.pressian.com
 m.pressian.com##:is(.adv_p, .comment_wrap, .cheering, .arl_015, .btn_tip_off, .btn_support, .reporter_info, #footer, .ad)
@@ -1115,6 +1121,7 @@ www.nocutnews.co.kr##:is(#pnlViewTop, .con_col2th > .con_l):style(float: none !i
 www.nocutnews.co.kr##.con_l :is(.content, #pnlViewBox, #pnlContent):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.nocutnews.co.kr###pnlContent:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.nocutnews.co.kr##:is(#pnlViewTop a#lbIssueTop, #divBottomByline *, #pnlContent *):style(color: inherit !important)
+www.nocutnews.co.kr##:is(a#lbIssueTop, .now_b h3 a, .r_reporter_b a.name):style(color: inherit !important)
 
 ! m.nocutnews.co.kr
 m.nocutnews.co.kr##:is(.cmost_n_layer, #divCommonRelated, #pnlIssueBottom, .most_b, .ct2, #pnlSnsView, #ifrLogin, .btn_subscribe, .footer)
@@ -1129,6 +1136,9 @@ www.edaily.co.kr##.center1080:has(.article_news):style(display: block !important
 www.edaily.co.kr##section.aside_left:has(.article_news):style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
 www.edaily.co.kr##.news_body:style(width: auto !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.edaily.co.kr##:is(.menu_articlearea *, .menus *, .news_body *, ul.etc_content02 em.color_pharm):style(color: inherit !important)
+www.edaily.co.kr##:is(a[class^="btn_aichat"], a[class^="aichat_banner"])
+www.edaily.co.kr##:is(ul > li > a > em, .series_in .box_tit a, .series_in .up_icon, .issue_focus_inner .area_btn_more *):style(color: inherit !important)
+www.edaily.co.kr##:is(.issue_focus_inner *, .opinion dt[class^="box_"]):style(background: transparent !important; color: inherit !important)
 
 ! m.edaily.co.kr
 m.edaily.co.kr##:is(.aisearchbtn, .aichat_banner, .gnb_v2_ai_search_fixedcontainer, .commnt_sns, iframe.slot01, div:has(> iframe.slot01), footer#footer)
@@ -1142,6 +1152,7 @@ www.asiae.co.kr##header#header:style(position: static !important)
 www.asiae.co.kr##section.article-content:has(#txt_area):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.asiae.co.kr##section.article-content :is(.article-header, .article-body, .article-body__contents, .cont_article):style(display: block !important; float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.asiae.co.kr###txt_area:style(width: auto !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.asiae.co.kr##:is(.rate_up, .rate_up *, .rate_down, .rate_down *, .txt_box .sm_t span, .main-editorial-list a.category):style(color: inherit !important)
 
 ! www.dailian.co.kr
 www.dailian.co.kr##:is(.sidebar2, #sidebarElement, .naverRankingContainer, .sideRankingContainer, .scrollNav, .header2, #comments, #textarea_comment, #btn_load_more, #sort_by_recent, .navergudock, footer)
@@ -1151,6 +1162,8 @@ www.dailian.co.kr##:is(div.grid2, div#body.body, div#contentsArea.contents, div#
 www.dailian.co.kr##div.news-contents:style(display: block !important; float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.dailian.co.kr##.news-contents .article:style(width: auto !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.dailian.co.kr##:is(.categoryLabel *, div#sort_by_recent, .news-contents .article *):style(color: inherit !important)
+www.dailian.co.kr##.itemTitle *:style(color: inherit !important)
+www.dailian.co.kr##.itemContainer.roundBorderContainer > div.flex:style(background-color: transparent !important)
 
 ! m.dailian.co.kr
 m.dailian.co.kr##:is([id^="adm-banner-"], .appraise, .rankingContainer, .rank, #comments, #btn_load_more, #sort_by_recent, .navergudock, .divtag, footer)
@@ -1163,6 +1176,8 @@ newstapa.org##:is(#donate_box, .header-controls a[href*="donate"], footer.footer
 newstapa.org##header.header:style(position: static !important)
 newstapa.org##:is(div.section-header.archives-header div.category-container a, div.section-header.archives-header h6.orange, div.ce-paragraph.cdx-block a):style(color: inherit !important)
 newstapa.org##.ce-paragraph:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+newstapa.org##h6.orange:style(color: inherit !important)
+newstapa.org##:is(.main-title-new, .main-donation-wrap, .main-donation-wrap *, #stb_form_submit_button, button[id^="slick-slide-control"]):style(background: transparent !important; color: inherit !important)
 
 ! ===== 블로그·문서 =====
 
@@ -2177,6 +2192,7 @@ www.aladin.co.kr##:is(.star_score, .HL_star, .pdp_starwarp, .Ere_btn_cp, .pdp_co
 www.aladin.co.kr##.ss_book_list span.ss_p:has-text(/%/)
 www.aladin.co.kr##:is(span.ss_p, span.ss_p2, span.ss_p2 em, span.ss_ht1, span.ss_ht1 a, span.b_price, div.mb_ytz_delivery, .samnung_pink, .pdp_pink, div.pdp_used, div.pdp_used *, .pdp_blue_s, .pdp_black, .search_left_btn, .numon, .search_numlist_on, #btn_present_v1 a, div#btn_savebasket a, .headerbottom a, .headertop a, #wa_product_top1_wa_Top_Ranking_pnlRanking *):style(color: inherit !important)
 www.aladin.co.kr##:is(.button_search_cart_new a, .Ere_btn_cart, .Ere_btn_cart a, div.Ere_btn_buy, div.Ere_btn_buyitnow, div.Ere_btn_buy a, div.Ere_btn_buyitnow a, #btnAddBasket a, .used_btn_alarm2, .headertop):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+www.aladin.co.kr##.pdp_used *:style(color: inherit !important)
 ! 상위 호스트와 같은 .banner_box, .headerbottom, .roof_bnwrap_new, .left_bn 유지: 예외에 따라 필요.
 www.aladin.co.kr##.banner_box
 www.aladin.co.kr##.roof_bnwrap_new
@@ -2528,6 +2544,8 @@ www.yes24.com##:is(#yesWrap, #yesHeaderArea, #yHeaderWrap):style(min-width: 0 !i
 www.yes24.com##:is(#upperBnWrap, dl.globalYesInfoDl, .yesServLi a.promotion, .gSticker, #yesEventLiWrap, #trendSearchWordWrap, #spanGdRating, .gd_ratingArea, .info_present, .txt_sale, #toolBtn)
 www.yes24.com##:is(.relG_num, .info_used *, .gd_feature, .gd_feature *, .yesCornerLi a, .rnk_chg, .txC_blue, .txC_red, .goods_feature, .lnk_id, span.review_more, div.btn_halfMore a, div.btn_halfMore em.txt, div.txt_word strong, span.moreBrandBtn span.txt, a.sort_gb.on, span.iconC.youthPass *, tr.accentRow td, tr.accentRow span.nor_price, tr.accentRow em.yes_m, span#total_order_scrollbar, span#total_order_scrollbar *, span#total_order_price_scrollbar, div.infoWrap_mdBox .contCopy, div.infoWrap_privew li.txC_blue, div.infoWrap_txt a.lnk_gd, p.gd_reviewTot *, #infoset_deli *):style(color: inherit !important)
 www.yes24.com##:is(a.btnC.btn_blue .bWrap, a.btnC.btn_sBlue .bWrap, a.btnC.btn_green .bWrap, button#commentBtn .bWrap, span.iconC.ico_deliShot, #quickCateBtn, .barGraph):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+www.yes24.com##:is(.review_cropLnk [class^="review_m"], li.txC_blue, .gd_reviewTot, .gd_reviewTot *):style(color: inherit !important)
+www.yes24.com##.ico_deliDawn:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! msearch.shopping.naver.com
 msearch.shopping.naver.com##[class*="relatedQueries_related_"]
@@ -2614,24 +2632,29 @@ m.gmarket.co.kr##:is(#GtmMoreDetail, .box__buy-button button, .box__notice-compl
 m.yes24.com##:is(#schInsideWrap, #schInsideBn, #gdEveBnGWrap, #gdEveGoodsWrap, #gdNomiGTopWrap, #gdRetailGWrap, #GoodsTag, #GoodsSpecialComponent, #MDAdvice, #promotionBannerArea, #gdBuyBenefit, .gdBasicSet.gdBadge, .gdBasicSet.gdBest, .gdBasicSet.gdRating, .info_present, .txt_sale, #toolBtn, #toolBar, footer)
 m.yes24.com##:is(.gd_feature, .gd_feature *, .info_used *, em#price.yes_b.product-price, dl#deliveryArea dt, a.btn_c em, li.tabOn em.mnu_txt, strong.txC_dBlue, div.rating_graph span.per, a.btn.btn_act01 em.txt, .txC_red, .txC_blue):style(color: inherit !important)
 m.yes24.com##:is(div#barBtnWrap a.btn.btn_act, dl#deliveryArea, .bar01 span, #chkOrderOneComment):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.yes24.com##em#price:style(color: inherit !important)
+m.yes24.com###barBtnWrap a.btn_act:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! search.kyobobook.co.kr
 search.kyobobook.co.kr##:is(body, #mainDiv, header#welcome_header_wrap, .container_wrapper, .contents_wrap):style(min-width: 0 !important; max-width: 100% !important; width: 100% !important)
 search.kyobobook.co.kr##:is(#hotKeywordList, .hot_keyword_item, .prod_badge, .prod_gift_info, .prod_coupon_info, .review_summary_wrap, .prod_price .percent, .survey_area, #etc_result_area, .bubble_speech_wrap, #floating_wrapper, .docker_wrapper, footer, .footer_wrapper)
 search.kyobobook.co.kr##:is(button.btn_sm.btn_line_primary, button.btn_sm.btn_line_primary span.text, div.prod_btn_wrap a.btn_sm.btn_line_primary, div.prod_btn_wrap a.btn_sm.btn_line_primary span.text, span.badge_sm.badge_pill, .fc_green, .title_heading *):style(color: inherit !important)
 search.kyobobook.co.kr##:is(li.prod_item div.prod_btn_wrap a.btn_sm.btn_primary, ul.service_mall_list li.service_mall_item.tab):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+search.kyobobook.co.kr##.service_mall_list .service_mall_item:style(background-color: transparent !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! www.ypbooks.co.kr
 www.ypbooks.co.kr##:is(.section--promotion, .list-tag, footer, #footer)
 www.ypbooks.co.kr##.book__info span:has-text(/^\d{1,2}%$/)
 www.ypbooks.co.kr##:is(.book-info__list-item button, ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, .point_culture *, .title .sub-title, .text_warning):style(color: inherit !important)
 www.ypbooks.co.kr##:is(ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, button.btn.btn--fill-red):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+www.ypbooks.co.kr##.section--best-control button:style(color: inherit !important)
 
 ! m.ypbooks.co.kr
 m.ypbooks.co.kr##:is(.circle_floating_area, #bottom_nav, .book__control .book__rating, footer, #footer)
 m.ypbooks.co.kr##.book__info.price *:has-text(/^\d{1,2}%$/)
 m.ypbooks.co.kr##:is(.guide_messag button, .result-filter-box__inner *):style(color: inherit !important)
 m.ypbooks.co.kr##:is(ul.control-category :is(li, a, button), div.area > div.dot2):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+m.ypbooks.co.kr##div.area > div.dot3:style(background-color: rgba(128, 128, 128, 0.6) !important)
 
 ! m.bunjang.co.kr
 m.bunjang.co.kr##:is([class*="_top-banner"], [class*="_naverShoppingAdList_"], a[href*="/related"], footer)
@@ -2650,6 +2673,8 @@ web.joongna.com##a:has-text(/셀러 회원 신청/)
 web.joongna.com##footer
 web.joongna.com##:is(article, main) :is(span, p, div, button):has-text(/셀프검수|결제 혜택|안심결제 이력|중고, 구성품/):style(color: inherit !important)
 web.joongna.com##:is(div.outline-none.flex.flex-col > div.outline-none.gap-1 > div, div.outline-none.flex.flex-col > button.transition-all, a.inline-flex.items-center[class*="bg-jnGreen"], div.outline-none.flex[class*="bg-jnGreen"]):style(background-color: rgba(128, 128, 128, 0.3) !important; color: inherit !important)
+web.joongna.com##:is([class*="text-jnGreen"], [class*="text-green"]):style(color: inherit !important)
+web.joongna.com##:is([class*="bg-jnGreen"], [class*="bg-green"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important)
 
 ! ===== 동영상 =====
 
