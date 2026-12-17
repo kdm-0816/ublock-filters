@@ -500,7 +500,7 @@ m.ohmynews.com##:is(.shorts-inner-container, .club_project, footer, .gnb_btns_r 
 m.ohmynews.com##main#article:style(padding-inline: 16px !important; box-sizing: border-box !important)
 m.ohmynews.com##main#article > :is(.article_header, .article_body):style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important)
 m.ohmynews.com##main#article > .article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-m.ohmynews.com##.article_body :is(font, blockquote, blockquote *, a):style(color: inherit !important)
+m.ohmynews.com##:where(:root:not([data-darkreader-mode])) .article_body :is(font, blockquote, blockquote *, a):style(color: inherit !important)
 
 ! m.segye.com
 m.segye.com##.viewShare
@@ -667,7 +667,7 @@ www.chosun.com##[id^="dablewidget"]
 www.chosun.com###ad_innerView
 www.chosun.com##html > ins[id^="gpt_unit_"]
 www.chosun.com##.article-related-content
-www.chosun.com,biz.chosun.com##.summary-3line-title:style(color: inherit !important)
+www.chosun.com,biz.chosun.com##:where(:root:not([data-darkreader-mode])) .summary-3line-title:style(color: inherit !important)
 
 ! www.donga.com
 www.donga.com##.expression_wrap
@@ -742,7 +742,7 @@ www.hani.co.kr##html > ins[id^="gpt_unit_"]
 www.hani.co.kr##article[class^="ArticleDetailView_article"]:style(width: auto !important; max-width: none !important)
 www.hani.co.kr##[class^="ArticleDetail_viewWrap"]:style(max-width: var(--mixdog-width) !important; width: auto !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.hani.co.kr##.article-text > p.text:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important; margin-block: 0 var(--mixdog-news-gap, 1.2em) !important)
-www.hani.co.kr##[class^="ArticleDetailView_breadcrumb"] a:style(color: inherit !important)
+www.hani.co.kr##:where(:root:not([data-darkreader-mode])) [class^="ArticleDetailView_breadcrumb"] a:style(color: inherit !important)
 
 ! www.hankookilbo.com
 www.hankookilbo.com##.no-print.py-8.text-center.justify-center.flex-col.flex
@@ -804,7 +804,7 @@ www.hankyung.com##.article-contents:has(#articletxt) :is(.content, .article, .ar
 www.hankyung.com##.inner > article.article-wrap:has(#articletxt):style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: 0 !important)
 www.hankyung.com###articletxt:style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.hankyung.com###articletxt > .box-cont
-www.hankyung.com###articletxt h2.hk_sub_headline *:style(color: inherit !important)
+www.hankyung.com##:where(:root:not([data-darkreader-mode])) #articletxt h2.hk_sub_headline *:style(color: inherit !important)
 www.hankyung.com##:is(.ad-area-wrap, .ad-list-wrap, .ad-txt-list-wrap, .ad-top-fix, [id^="dablewidget"], #gpt-passback)
 www.hankyung.com##html > ins[id^="gpt_unit_"]
 www.hankyung.com##.article-wrap :is(.login-help, .google-preferences-wrap, .utility-wrap, .related-article)
@@ -839,7 +839,7 @@ www.joongang.co.kr###article_body > p:not(.caption, .ab_subtitle):style(font-siz
 www.joongang.co.kr###article_body > p:not(.caption, .ab_subtitle, .last_paragraph):style(padding-block-end: var(--mixdog-news-gap, 1.2em) !important)
 www.joongang.co.kr##.article_header .btn_subscribe
 www.joongang.co.kr##.article_header .goto-app-link
-www.joongang.co.kr##.article_header .subhead a:style(color: inherit !important)
+www.joongang.co.kr##:where(:root:not([data-darkreader-mode])) .article_header .subhead a:style(color: inherit !important)
 
 ! www.khan.co.kr
 www.khan.co.kr##.article-wrap > .list-wrap
@@ -922,7 +922,7 @@ www.mk.co.kr##.sec_body > .t_stock_sstory
 www.mk.co.kr##.grid-3col > .g-2col:has(.news_cnt_detail_wrap):style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.mk.co.kr##.g-2col:has(.news_cnt_detail_wrap) > .article:style(float: none !important; width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.mk.co.kr##:is(.ai-tabs, .ai-question-wrap, .box_editor_wrap, .ad-slot, .breakout, .adbox_6)
-www.mk.co.kr##.news_ttl_sec .cate :is(a, span):style(color: inherit !important)
+www.mk.co.kr##:where(:root:not([data-darkreader-mode])) .news_ttl_sec .cate :is(a, span):style(color: inherit !important)
 www.mk.co.kr##.sec_body > .news_cnt_detail_wrap:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! www.mt.co.kr
@@ -938,8 +938,8 @@ www.mt.co.kr##header#header.article:style(position: static !important)
 www.mt.co.kr##.article-container:has(#articleView):style(display: block !important; float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.mt.co.kr##.article-container :is(#articleMain, #articleBody, #articleTitle, #articleView):style(display: block !important; float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.mt.co.kr###articleView, #articleView p:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.mt.co.kr##li#menu-category.active:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
-www.mt.co.kr##.point:style(color: inherit !important)
+www.mt.co.kr##:where(:root:not([data-darkreader-mode])) li#menu-category.active:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+www.mt.co.kr##:where(:root:not([data-darkreader-mode])) .point:style(color: inherit !important)
 
 ! www.munhwa.com
 www.munhwa.com##.t-none.top-banner-area
@@ -956,9 +956,9 @@ www.news1.kr##main.article-page div.row > aside, main.article-page div.position-
 www.news1.kr##main.article-page div.row.justify-content-center:has(article):style(display: block !important)
 www.news1.kr##main.article-page article.col-lg-7:style(flex: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.news1.kr###articleBodyContent:style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.news1.kr##:is(.n1-fw6-title-1, .n1-fw6-title-1-1) > span, li.ticker-news-item span[class*="ticker-news"]:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
-www.news1.kr##:is(.text-info, .header-title *, .header-title2 *, .fixed-height-110 *):style(color: inherit !important)
-www.news1.kr##.ticker-news-link > span:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.news1.kr##:where(:root:not([data-darkreader-mode])) :is(:is(.n1-fw6-title-1, .n1-fw6-title-1-1) > span, li.ticker-news-item span[class*="ticker-news"]):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+www.news1.kr##:where(:root:not([data-darkreader-mode])) :is(.text-info, .header-title *, .header-title2 *, .fixed-height-110 *):style(color: inherit !important)
+www.news1.kr##:where(:root:not([data-darkreader-mode])) .ticker-news-link > span:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! www.newsis.com
 www.newsis.com##.fix
@@ -977,7 +977,7 @@ www.newsis.com##.articleView:style(min-width: 0 !important; width: auto !importa
 www.newsis.com##.articleView > .view:style(width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important; float: none !important)
 www.newsis.com##.articleView :is(.top, .viewer, article):style(width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.newsis.com##.articleView article:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.newsis.com##.articleView :is(a, span, p, font):style(color: inherit !important)
+www.newsis.com##:where(:root:not([data-darkreader-mode])) .articleView :is(a, span, p, font):style(color: inherit !important)
 www.newsis.com##.visual-news-banner
 
 ! www.ohmynews.com
@@ -1000,9 +1000,9 @@ www.ohmynews.com##:is(aside.content_rt, #divLivere, .livere_comment, #ctl00_cphN
 www.ohmynews.com##main#content_news2025:style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.ohmynews.com##main#content_news2025 > .content_lt:style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
 www.ohmynews.com##.atc_view2025 .at_contents:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.ohmynews.com##:is(.at_contents font, .at_contents blockquote, .at_contents blockquote *, .at_contents a, a#News.gnb.on):style(color: inherit !important)
-www.ohmynews.com##:is(.slick-slide span.num, span.source, .subs-btn, .subs-btn *, .link_tree *):style(color: inherit !important)
-www.ohmynews.com##:is(span.name01, p.btn_list):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.ohmynews.com##:where(:root:not([data-darkreader-mode])) :is(.at_contents font, .at_contents blockquote, .at_contents blockquote *, .at_contents a, a#News.gnb.on):style(color: inherit !important)
+www.ohmynews.com##:where(:root:not([data-darkreader-mode])) :is(.slick-slide span.num, span.source, .subs-btn, .subs-btn *, .link_tree *):style(color: inherit !important)
+www.ohmynews.com##:where(:root:not([data-darkreader-mode])) :is(span.name01, p.btn_list):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! www.sedaily.com
 www.sedaily.com##.right-area.article-side > .theiaStickySidebar
@@ -1107,15 +1107,15 @@ www.pressian.com##:is(.view_fix_header, .aside, .comment_wrap, .report_support, 
 www.pressian.com##.article_view:style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.pressian.com##.article_view :is(.view_header, .article_body, .section):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.pressian.com##.article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.pressian.com##:is(.article_body *, .view_header *):style(color: inherit !important)
-www.pressian.com##:is(p.cate, div.cate, .editor_view .top h2):style(color: inherit !important)
+www.pressian.com##:where(:root:not([data-darkreader-mode])) :is(.article_body *, .view_header *):style(color: inherit !important)
+www.pressian.com##:where(:root:not([data-darkreader-mode])) :is(p.cate, div.cate, .editor_view .top h2):style(color: inherit !important)
 
 ! m.pressian.com
 m.pressian.com##:is(.adv_p, .comment_wrap, .cheering, .arl_015, .btn_tip_off, .btn_support, .reporter_info, #footer, .ad)
 m.pressian.com##.article_view:style(padding-inline: 16px !important; box-sizing: border-box !important)
 m.pressian.com##.article_view > :is(.view_header, .article_body):style(width: auto !important; padding-inline: 0 !important; margin-inline: 0 !important)
 m.pressian.com##.article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-m.pressian.com##:is(.search_area button, li > div.thumb > a > span):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+m.pressian.com##:where(:root:not([data-darkreader-mode])) :is(.search_area button, li > div.thumb > a > span):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
 
 ! www.nocutnews.co.kr
 www.nocutnews.co.kr##:is(#pnlRightArea, #divCommonRelated, #pnlIssueBottom, .reply_b, #ifrLogin, .btn_subscribe, .footer, .list_gnb)
@@ -1123,14 +1123,14 @@ www.nocutnews.co.kr##:is(#pnlWrap, #pnlHeader, #pnlContainer, .con_col2th):style
 www.nocutnews.co.kr##:is(#pnlViewTop, .con_col2th > .con_l):style(float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.nocutnews.co.kr##.con_l :is(.content, #pnlViewBox, #pnlContent):style(float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.nocutnews.co.kr###pnlContent:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.nocutnews.co.kr##:is(#pnlViewTop a#lbIssueTop, #divBottomByline *, #pnlContent *):style(color: inherit !important)
-www.nocutnews.co.kr##:is(a#lbIssueTop, .now_b h3 a, .r_reporter_b a.name):style(color: inherit !important)
+www.nocutnews.co.kr##:where(:root:not([data-darkreader-mode])) :is(#pnlViewTop a#lbIssueTop, #divBottomByline *, #pnlContent *):style(color: inherit !important)
+www.nocutnews.co.kr##:where(:root:not([data-darkreader-mode])) :is(a#lbIssueTop, .now_b h3 a, .r_reporter_b a.name):style(color: inherit !important)
 
 ! m.nocutnews.co.kr
 m.nocutnews.co.kr##:is(.cmost_n_layer, #divCommonRelated, #pnlIssueBottom, .most_b, .ct2, #pnlSnsView, #ifrLogin, .btn_subscribe, .footer)
 m.nocutnews.co.kr###pnlHeader:style(position: static !important)
 m.nocutnews.co.kr###pnlContent:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-m.nocutnews.co.kr##:is(#divBottomByline *, #pnlContent *):style(color: inherit !important)
+m.nocutnews.co.kr##:where(:root:not([data-darkreader-mode])) :is(#divBottomByline *, #pnlContent *):style(color: inherit !important)
 
 ! www.edaily.co.kr
 www.edaily.co.kr##:is(#aside_right, #aside_bottom, .special_area, .topSokbo, .quickpace, a.aichat_banner, a.aichat_banner_m, a.btn_aichatwraps_t, .reporter_info .subscription, .n_ranking_news_list, .area_news_vwlist, .newsletters, .vw_point_badge, footer, #footer, #footers)
@@ -1138,10 +1138,10 @@ www.edaily.co.kr##:is(span:has(> div > iframe), div:has(> iframe)):not(:has(.new
 www.edaily.co.kr##.center1080:has(.article_news):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.edaily.co.kr##section.aside_left:has(.article_news):style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
 www.edaily.co.kr##.news_body:style(width: auto !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.edaily.co.kr##:is(.menu_articlearea *, .menus *, .news_body *, ul.etc_content02 em.color_pharm):style(color: inherit !important)
+www.edaily.co.kr##:where(:root:not([data-darkreader-mode])) :is(.menu_articlearea *, .menus *, .news_body *, ul.etc_content02 em.color_pharm):style(color: inherit !important)
 www.edaily.co.kr##:is(a[class^="btn_aichat"], a[class^="aichat_banner"])
-www.edaily.co.kr##:is(ul > li > a > em, .series_in .box_tit a, .series_in .up_icon, .issue_focus_inner .area_btn_more *):style(color: inherit !important)
-www.edaily.co.kr##:is(.issue_focus_inner *, .opinion dt[class^="box_"]):style(background: transparent !important; color: inherit !important)
+www.edaily.co.kr##:where(:root:not([data-darkreader-mode])) :is(ul > li > a > em, .series_in .box_tit a, .series_in .up_icon, .issue_focus_inner .area_btn_more *):style(color: inherit !important)
+www.edaily.co.kr##:where(:root:not([data-darkreader-mode])) :is(.issue_focus_inner *, .opinion dt[class^="box_"]):style(background: transparent !important; color: inherit !important)
 
 ! m.edaily.co.kr
 m.edaily.co.kr##:is(.aisearchbtn, .aichat_banner, .gnb_v2_ai_search_fixedcontainer, .commnt_sns, iframe.slot01, div:has(> iframe.slot01), footer#footer)
@@ -1155,7 +1155,7 @@ www.asiae.co.kr##header#header:style(position: static !important)
 www.asiae.co.kr##section.article-content:has(#txt_area):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.asiae.co.kr##section.article-content :is(.article-header, .article-body, .article-body__contents, .cont_article):style(display: block !important; float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.asiae.co.kr###txt_area:style(width: auto !important; padding-inline: 0 !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.asiae.co.kr##:is(.rate_up, .rate_up *, .rate_down, .rate_down *, .txt_box .sm_t span, .main-editorial-list a.category):style(color: inherit !important)
+www.asiae.co.kr##:where(:root:not([data-darkreader-mode])) :is(.rate_up, .rate_up *, .rate_down, .rate_down *, .txt_box .sm_t span, .main-editorial-list a.category):style(color: inherit !important)
 
 ! www.dailian.co.kr
 www.dailian.co.kr##:is(.sidebar2, #sidebarElement, .naverRankingContainer, .sideRankingContainer, .scrollNav, .header2, #comments, #textarea_comment, #btn_load_more, #sort_by_recent, .navergudock, footer)
@@ -1164,9 +1164,9 @@ www.dailian.co.kr##body:has(.news-contents) .itemContainer:has(.categoryLabel)
 www.dailian.co.kr##:is(div.grid2, div#body.body, div#contentsArea.contents, div#contentsArea > div):has(.news-contents):style(display: block !important; float: none !important; width: auto !important; max-width: none !important; margin-inline: 0 !important; padding-inline: 0 !important)
 www.dailian.co.kr##div.news-contents:style(display: block !important; float: none !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.dailian.co.kr##.news-contents .article:style(width: auto !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-www.dailian.co.kr##:is(.categoryLabel *, div#sort_by_recent, .news-contents .article *):style(color: inherit !important)
-www.dailian.co.kr##.itemTitle *:style(color: inherit !important)
-www.dailian.co.kr##.itemContainer.roundBorderContainer > div.flex:style(background-color: transparent !important)
+www.dailian.co.kr##:where(:root:not([data-darkreader-mode])) :is(.categoryLabel *, div#sort_by_recent, .news-contents .article *):style(color: inherit !important)
+www.dailian.co.kr##:where(:root:not([data-darkreader-mode])) .itemTitle *:style(color: inherit !important)
+www.dailian.co.kr##:where(:root:not([data-darkreader-mode])) .itemContainer.roundBorderContainer > div.flex:style(background-color: transparent !important)
 
 ! m.dailian.co.kr
 m.dailian.co.kr##:is([id^="adm-banner-"], .appraise, .rankingContainer, .rank, #comments, #btn_load_more, #sort_by_recent, .navergudock, .divtag, footer)
@@ -1177,10 +1177,10 @@ m.dailian.co.kr##.news-contents > .article:style(font-size: max(18px, 1em) !impo
 ! newstapa.org
 newstapa.org##:is(#donate_box, .header-controls a[href*="donate"], footer.footer, section.section.pt-1, .nstp-cmt-title, [id*="nstp-cmt"])
 newstapa.org##header.header:style(position: static !important)
-newstapa.org##:is(div.section-header.archives-header div.category-container a, div.section-header.archives-header h6.orange, div.ce-paragraph.cdx-block a):style(color: inherit !important)
+newstapa.org##:where(:root:not([data-darkreader-mode])) :is(div.section-header.archives-header div.category-container a, div.section-header.archives-header h6.orange, div.ce-paragraph.cdx-block a):style(color: inherit !important)
 newstapa.org##.ce-paragraph:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
-newstapa.org##h6.orange:style(color: inherit !important)
-newstapa.org##:is(.main-title-new, .main-donation-wrap, .main-donation-wrap *, #stb_form_submit_button, button[id^="slick-slide-control"]):style(background: transparent !important; color: inherit !important)
+newstapa.org##:where(:root:not([data-darkreader-mode])) h6.orange:style(color: inherit !important)
+newstapa.org##:where(:root:not([data-darkreader-mode])) :is(.main-title-new, .main-donation-wrap, .main-donation-wrap *, #stb_form_submit_button, button[id^="slick-slide-control"]):style(background: transparent !important; color: inherit !important)
 
 ! ===== 블로그·문서 =====
 
@@ -1501,9 +1501,9 @@ arca.live##:is(.board-article-list > .ad, .included-article-list > .ad, ul.nav-c
 arca.live##.content-wrapper:style(grid-template-columns: minmax(0, 960px) !important; justify-content: center !important)
 arca.live##.article-body > .article-content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
 arca.live##.article-content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
-arca.live##.badge:style(color: inherit !important; background: transparent !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
-arca.live##:is(.article-info .body, .alert, .alert a, .article-content :is(span, font, p, div)[style*="color" i], .article-content font[color]):style(color: inherit !important)
-arca.live##:is(.alert, .pagination .page-item.active > .page-link, .btns-board .btn-danger):style(background: transparent !important; color: inherit !important; border-color: rgba(128, 128, 128, 0.5) !important)
+arca.live##:where(:root:not([data-darkreader-mode])) .badge:style(color: inherit !important; background: transparent !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+arca.live##:where(:root:not([data-darkreader-mode])) :is(.article-info .body, .alert, .alert a, .article-content :is(span, font, p, div)[style*="color" i], .article-content font[color]):style(color: inherit !important)
+arca.live##:where(:root:not([data-darkreader-mode])) :is(.alert, .pagination .page-item.active > .page-link, .btns-board .btn-danger):style(background: transparent !important; color: inherit !important; border-color: rgba(128, 128, 128, 0.5) !important)
 arca.live##.pagination .page-item.active > .page-link:style(font-weight: bold !important)
 arca.live##span.user-info
 
@@ -1524,17 +1524,17 @@ bbs.ruliweb.com,m.ruliweb.com##tr.comment_element:has(.user_inner_wrapper:has-te
 bbs.ruliweb.com,m.ruliweb.com##.view_content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
 bbs.ruliweb.com,m.ruliweb.com##.view_content :is(img, video):style(max-width: 100% !important; height: auto !important)
 bbs.ruliweb.com,m.ruliweb.com##.view_content iframe:style(max-width: 100% !important)
-bbs.ruliweb.com,m.ruliweb.com##:is(.board_main, #cmt, #board_list, #bbs_info, #footer, #best, #best_list) :is(a, span, strong, em, b, font, td, p, button, h4, li, div[style*="color" i]):not(.view_content *, .text_wrapper .text, .text_wrapper .text *):style(color: inherit !important)
-bbs.ruliweb.com,m.ruliweb.com##:is(.btn_ruli_dark, .btn_write, .btn_viewcert, .comment_count_wrapper button, .comment_btn_wrapper button, .depth2_wrapper a, .board_top .btn_wrapper :is(a, ul, div), span.icon_writer, .paging_wrapper .active, .gnb_native_wrapper .menu_item, .header_search_wrapper button):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
-bbs.ruliweb.com,m.ruliweb.com##:is(.comment_count_wrapper, .comment_btn_wrapper, .depth2_wrapper, .board_top .btn_wrapper, .family_menu, tr.table_body.best.inside) *:style(background-color: transparent !important)
-bbs.ruliweb.com,m.ruliweb.com##:is(.hashtag_header, .head_btn_wrapper, .widget, .gnb_native_wrapper, .like_wrapper, .send_wrapper, .board_tab, #main_top, .main_aside) *:style(color: inherit !important)
-bbs.ruliweb.com,m.ruliweb.com##:is(.gnb_native_wrapper, .board_tab, .native_visited_game_board_box, .sub_title_wrapper, .login_wrapper) *:style(background-color: transparent !important)
-bbs.ruliweb.com,m.ruliweb.com##td.comment .text_wrapper span.icon_best:style(background-color: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+bbs.ruliweb.com,m.ruliweb.com##:where(:root:not([data-darkreader-mode])) :is(.board_main, #cmt, #board_list, #bbs_info, #footer, #best, #best_list) :is(a, span, strong, em, b, font, td, p, button, h4, li, div[style*="color" i]):not(.view_content *, .text_wrapper .text, .text_wrapper .text *):style(color: inherit !important)
+bbs.ruliweb.com,m.ruliweb.com##:where(:root:not([data-darkreader-mode])) :is(.btn_ruli_dark, .btn_write, .btn_viewcert, .comment_count_wrapper button, .comment_btn_wrapper button, .depth2_wrapper a, .board_top .btn_wrapper :is(a, ul, div), span.icon_writer, .paging_wrapper .active, .gnb_native_wrapper .menu_item, .header_search_wrapper button):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+bbs.ruliweb.com,m.ruliweb.com##:where(:root:not([data-darkreader-mode])) :is(.comment_count_wrapper, .comment_btn_wrapper, .depth2_wrapper, .board_top .btn_wrapper, .family_menu, tr.table_body.best.inside) *:style(background-color: transparent !important)
+bbs.ruliweb.com,m.ruliweb.com##:where(:root:not([data-darkreader-mode])) :is(.hashtag_header, .head_btn_wrapper, .widget, .gnb_native_wrapper, .like_wrapper, .send_wrapper, .board_tab, #main_top, .main_aside) *:style(color: inherit !important)
+bbs.ruliweb.com,m.ruliweb.com##:where(:root:not([data-darkreader-mode])) :is(.gnb_native_wrapper, .board_tab, .native_visited_game_board_box, .sub_title_wrapper, .login_wrapper) *:style(background-color: transparent !important)
+bbs.ruliweb.com,m.ruliweb.com##:where(:root:not([data-darkreader-mode])) td.comment .text_wrapper span.icon_best:style(background-color: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 bbs.ruliweb.com,m.ruliweb.com##:is(.exp_bar, #push_bar, #m_search_hot_list_and_userboard_total_article)
 bbs.ruliweb.com##body:style(min-width: 0 !important)
 bbs.ruliweb.com##:is(.max_width_outer, .max_width_inner):style(min-width: 0 !important; width: auto !important; max-width: 100% !important)
 bbs.ruliweb.com##:is(nav.menu .family, #best_list > div.flex > div.right)
-bbs.ruliweb.com##:is(header#header aside.gnb_wrapper, header#header .menu_wrapper, #gnb_menu_list a, #gnb_menu_list span):style(background-color: rgb(85, 85, 85) !important; color: rgb(245, 245, 245) !important)
+bbs.ruliweb.com##:where(:root:not([data-darkreader-mode])) :is(header#header aside.gnb_wrapper, header#header .menu_wrapper, #gnb_menu_list a, #gnb_menu_list span):style(background-color: rgb(85, 85, 85) !important; color: rgb(245, 245, 245) !important)
 bbs.ruliweb.com##:is(#main.max_width_outer, header#header .max_width_outer, header#header .max_width_inner):style(min-width: 0 !important; max-width: 100% !important)
 bbs.ruliweb.com###main:style(max-width: 1040px !important; margin-inline: auto !important)
 
@@ -1611,14 +1611,14 @@ gall.dcinside.com##.writing_view_box :is(img, video, iframe):style(max-width: 10
 gall.dcinside.com##.cmt_list .usertxt:style(font-size: 15px !important; line-height: 1.6 !important)
 gall.dcinside.com##:is(.stickyunit_rail, .title_device, .imgwrap > .num, .imgwrap > .sunseon, img.icon_event)
 gall.dcinside.com##.cmt_txtbox p.usertxt::before:style(filter: grayscale(100%) !important)
-gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.font_red, .font_blue, .page_head h2, .page_head h2 a, .select_area, #search_type_txt, .comment_sort label, .og-lnk, .bottom_paging_box em, .refresherUserData, .gall_tit a, .reply_num, .write_div :is(a, font[color], [style*="color" i])):style(color: inherit !important)
+gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) :is(.font_red, .font_blue, .page_head h2, .page_head h2 a, .select_area, #search_type_txt, .comment_sort label, .og-lnk, .bottom_paging_box em, .refresherUserData, .gall_tit a, .reply_num, .write_div :is(a, font[color], [style*="color" i])):style(color: inherit !important)
 gall.dcinside.com##.write_div a:style(text-decoration: underline !important)
-gall.dcinside.com##html:has(#css-darkmode) .write_div *:style(color: inherit !important)
-gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.btn_blue, .btn_white, .btn_write, .array_tab > button, .cmtup, .btn_file_dw):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
-gall.dcinside.com##:root:not(:has(#css-darkmode)) .array_tab > button.on:style(font-weight: bold !important; border-color: currentColor !important)
-gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.top_search, .bottom_search, .btn_top_loginout):style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(245, 245, 245) !important)
-gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(.select_box.bottom_array, .select_area > .inner):style(background-color: rgba(128, 128, 128, 0.2) !important; border-color: rgba(128, 128, 128, 0.5) !important)
-gall.dcinside.com##:root:not(:has(#css-darkmode)) :is(table.gall_list, table.gall_list th, .comment_box, .cmt_write_box, .imgwrap > .num):style(border-color: rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) :is(.btn_blue, .btn_white, .btn_write, .array_tab > button, .cmtup, .btn_file_dw):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##:root:not(:has(#css-darkmode)) .array_tab > button.on:style(font-weight: bold !important)
+gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) .array_tab > button.on:style(border-color: currentColor !important)
+gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) :is(.top_search, .bottom_search, .btn_top_loginout):style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(245, 245, 245) !important)
+gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) :is(.select_box.bottom_array, .select_area > .inner):style(background-color: rgba(128, 128, 128, 0.2) !important; border-color: rgba(128, 128, 128, 0.5) !important)
+gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) :is(table.gall_list, table.gall_list th, .comment_box, .cmt_write_box, .imgwrap > .num):style(border-color: rgba(128, 128, 128, 0.5) !important)
 gall.dcinside.com##:is(.sp_img, .icon_img, .checkmark):style(filter: grayscale(100%) !important)
 gall.dcinside.com##.gall_writer .nickname > em
 gall.dcinside.com##.gall_writer[data-uid]:not([data-uid=""]) .ip
@@ -1660,17 +1660,17 @@ m.dcinside.com##.ft-color.tab-basic > .tab-lst
 m.dcinside.com##.cbg_b4b4e1.txtdccon.written_dccon
 m.dcinside.com###light_tipbox
 m.dcinside.com###aivotePumTip
-m.dcinside.com##:is(span.ct, .up-add > span, span.point-red):style(color: inherit !important)
+m.dcinside.com##:where(:root:not([data-darkreader-mode])) :is(span.ct, .up-add > span, span.point-red):style(color: inherit !important)
 m.dcinside.com###fab
 m.dcinside.com##:is(.adv-group, .adv-groupin, .adv-inner, li.comment.ad, .dori-box, .all-comment-lst > li:has(.dori-box), ins.kakao_ad_area, .sp-new)
 m.dcinside.com##nav.nav
-m.dcinside.com##:is(.footer, .footer .ft-top, .footer .ft-btm):style(background: transparent !important)
-m.dcinside.com##.footer :is(a, p):style(color: inherit !important)
-m.dcinside.com##:is(.btn-write, a.btn-comment-write, .footer .ft-bts a):style(border-color: rgba(128, 128, 128, 0.5) !important)
-m.dcinside.com##button.btn-comment-write:style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(255, 255, 255) !important)
+m.dcinside.com##:where(:root:not([data-darkreader-mode])) :is(.footer, .footer .ft-top, .footer .ft-btm):style(background: transparent !important)
+m.dcinside.com##:where(:root:not([data-darkreader-mode])) .footer :is(a, p):style(color: inherit !important)
+m.dcinside.com##:where(:root:not([data-darkreader-mode])) :is(.btn-write, a.btn-comment-write, .footer .ft-bts a):style(border-color: rgba(128, 128, 128, 0.5) !important)
+m.dcinside.com##:where(:root:not([data-darkreader-mode])) button.btn-comment-write:style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important; color: rgb(255, 255, 255) !important)
 m.dcinside.com##:is(.sp-app, img.icon_event)
 m.dcinside.com##li.comment-add::before:style(filter: grayscale(100%) !important)
-m.dcinside.com##:is(.btn-write, .tab-basic li.on > a, #pagination_div strong, a.btn-comment-write, .og-url, .thum-txtin a):style(color: inherit !important)
+m.dcinside.com##:where(:root:not([data-darkreader-mode])) :is(.btn-write, .tab-basic li.on > a, #pagination_div strong, a.btn-comment-write, .og-url, .thum-txtin a):style(color: inherit !important)
 m.dcinside.com##.thum-txtin a:style(text-decoration: underline !important)
 m.dcinside.com##:is(li.list-nick > span:not(.sp-nick), .ginfo-area button.nick)
 
@@ -1681,7 +1681,7 @@ m.ppomppu.co.kr##div.thumb_sec span.names
 
 ! m.ruliweb.com
 m.ruliweb.com###bbs_reading_m > .swiper-backface-hidden.swiper-android.swiper-horizontal.swiper-initialized.widget_swiper_container > .swiper-wrapper
-m.ruliweb.com##header#header > div.top_wrapper:style(background-color: rgb(85, 85, 85) !important)
+m.ruliweb.com##:where(:root:not([data-darkreader-mode])) header#header > div.top_wrapper:style(background-color: rgb(85, 85, 85) !important)
 
 ! mlbpark.donga.com
 mlbpark.donga.com###right_cont
@@ -1707,23 +1707,24 @@ old.reddit.com##div.spacer:nth-of-type(2)
 old.reddit.com##.titlebox
 old.reddit.com##div.spacer:nth-of-type(4)
 old.reddit.com##:root:style(--mixdog-width: min(680px, var(--mixdog-page, 80vw) - 20px) !important)
-old.reddit.com##:where(#header, body > div.content) :not(input, textarea, button, select, code, pre, .md-spoiler-text, .error):style(color: inherit !important)
-old.reddit.com##:is(.tagline, .flat-list.buttons, .domain, .midcol, .rank, .morecomments, .nextprev, .panestack-title, .menuarea, #header-bottom-right):style(opacity: 0.7 !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) :where(#header, body > div.content) :not(input, textarea, button, select, code, pre, .md-spoiler-text, .error):style(color: inherit !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) :is(.tagline, .flat-list.buttons, .domain, .midcol, .rank, .morecomments, .nextprev, .panestack-title, .menuarea, #header-bottom-right):style(opacity: 0.7 !important)
 old.reddit.com##.md a:style(text-decoration: underline !important; text-decoration-thickness: 1px !important; text-underline-offset: 0.15em !important)
-old.reddit.com##a.title:visited:style(color: rgb(95, 95, 95) !important)
-old.reddit.com##html[data-darkreader-scheme="dark"] a.title:visited:style(color: rgb(150, 150, 150) !important)
-old.reddit.com##.res-nightmode a.title:visited:style(color: rgb(150, 150, 150) !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) a.title:visited:style(color: rgb(95, 95, 95) !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) .res-nightmode a.title:visited:style(color: rgb(150, 150, 150) !important)
 old.reddit.com##.commentarea .menuarea:style(margin: 0 0 10px !important)
 old.reddit.com###header-bottom-left .tabmenu:style(display: flex !important; flex-wrap: wrap !important; gap: 4px 0 !important; white-space: normal !important)
 old.reddit.com###sr-header-area
 old.reddit.com##:is(#header-img-a, #header-img)
 old.reddit.com##.listing-chooser
-old.reddit.com###header-bottom-right:style(position: static !important; display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding: 8px 0 0 !important; background: none !important; border-radius: 0 !important; text-align: right !important)
+old.reddit.com###header-bottom-right:style(position: static !important; display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding: 8px 0 0 !important; border-radius: 0 !important; text-align: right !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) #header-bottom-right:style(background: none !important)
 old.reddit.com###header-bottom-right a:style(text-align: left !important)
 old.reddit.com##body:style(display: flex !important; flex-direction: column !important)
 old.reddit.com##body > :not(#header, .side):style(order: 1 !important)
 old.reddit.com##body > div.content[role="main"]:style(width: 100% !important; box-sizing: border-box !important)
-old.reddit.com##body > .side:style(float: none !important; width: 100% !important; box-sizing: border-box !important; max-width: var(--mixdog-width) !important; margin: 12px auto !important; padding: 0 !important; background: none !important; border: 0 !important)
+old.reddit.com##body > .side:style(float: none !important; width: 100% !important; box-sizing: border-box !important; max-width: var(--mixdog-width) !important; margin: 12px auto !important; padding: 0 !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) body > .side:style(background: none !important; border: 0 !important)
 old.reddit.com##body > .side > :not(.spacer:has(> form#search))
 old.reddit.com##body > .side #search input[name="q"]:style(width: 100% !important; box-sizing: border-box !important)
 old.reddit.com##.thing.link .flat-list.buttons > li:not(.first)
@@ -1734,7 +1735,8 @@ old.reddit.com##.thing.link .tagline > *:style(font-size: 13px !important; margi
 old.reddit.com##.footer-parent
 old.reddit.com##.debuginfo
 old.reddit.com##link[title="applied_subreddit_stylesheet"]:remove()
-old.reddit.com###header:style(background: none !important; border: 0 !important; height: auto !important)
+old.reddit.com###header:style(height: auto !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) #header:style(background: none !important; border: 0 !important)
 old.reddit.com###header-bottom-left:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-top: 16px !important; height: auto !important)
 old.reddit.com##body > div.content[role="main"]:style(max-width: var(--mixdog-width) !important; margin: 0 auto !important; padding: 0 !important; float: none !important)
 old.reddit.com##.thing.link a.title:style(font-size: 18px !important; line-height: 1.4 !important; font-weight: 500 !important)
@@ -1747,8 +1749,8 @@ old.reddit.com##.thing.link .usertext-body > .md:matches-media((max-width: 699px
 old.reddit.com##.comment .child:style(margin-left: 4px !important; padding-left: 6px !important)
 old.reddit.com##.comment .child .comment:style(margin-left: 0 !important)
 old.reddit.com##:is(.usertext-edit, .usertext-edit textarea):style(max-width: 100% !important; box-sizing: border-box !important)
-old.reddit.com##:is(.linkflairlabel, .flair, .flairrichtext, .nsfw-stamp, .spoiler-stamp):style(background: transparent !important; border: 1px solid currentColor !important; opacity: 0.75 !important; filter: grayscale(100%) !important)
-old.reddit.com##.tagline :is(.flair, .flairrichtext):style(opacity: 1 !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) :is(.linkflairlabel, .flair, .flairrichtext, .nsfw-stamp, .spoiler-stamp):style(background: transparent !important; border: 1px solid currentColor !important; opacity: 0.75 !important; filter: grayscale(100%) !important)
+old.reddit.com##:where(:root:not([data-darkreader-mode])) .tagline :is(.flair, .flairrichtext):style(opacity: 1 !important)
 old.reddit.com##.media-preview-content:style(width: auto !important; max-width: 100% !important)
 old.reddit.com##:is(.media-preview-content, .usertext-body > .md) img:style(max-width: 100% !important; height: auto !important)
 old.reddit.com##.expando :is(iframe, video):style(max-width: 100% !important)
@@ -1756,15 +1758,15 @@ old.reddit.com##.expando :is(iframe, video):style(max-width: 100% !important)
 ! reddit.com
 reddit.com##style#community-styles-style-element:remove()
 reddit.com##games-section-badge-wrapper:style(filter: grayscale(100%) !important)
-reddit.com##:root:not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:style(filter: grayscale(100%) !important)
-reddit.com##:is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):style(filter: grayscale(100%) !important)
+reddit.com##:root:where(:not([data-darkreader-mode])):not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:style(filter: grayscale(100%) !important)
+reddit.com##:where(:root:not([data-darkreader-mode])) :is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):style(filter: grayscale(100%) !important)
 
 ! www.dcinside.com
 www.dcinside.com##.p_1.typet_list > li > .main_log
 www.dcinside.com##.clear.main_content
 www.dcinside.com##.dc_all
 www.dcinside.com##:is(.gnb_bar, .visit_bookmark)
-www.dcinside.com##.top_search:style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important)
+www.dcinside.com##:where(:root:not([data-darkreader-mode])) .top_search:style(background-color: rgb(85, 85, 85) !important; border-color: rgb(85, 85, 85) !important)
 
 ! www.dogdrip.net
 www.dogdrip.net##.grayWS_default.grayWidgetStyle
@@ -1777,13 +1779,13 @@ www.dogdrip.net##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95
 www.dogdrip.net##:is(.ddnad, .clayerbox-left, .clayerbox-right, .recent_wrap, ul.list > li.popular-item, ul.list > li:has(#npl-list, a[href*="ader.naver.com"]), img.xe_point_level_icon)
 www.dogdrip.net##.rhymix_content[class*="document_"]:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
 www.dogdrip.net##.rhymix_content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
-www.dogdrip.net##:is(.board-list, .article-wrapper) :is(a, span, h4, h5, h6, i, p, font, div[style*="color" i]):style(color: inherit !important)
-www.dogdrip.net###navbar:style(background-color: rgb(85, 85, 85) !important)
-www.dogdrip.net###navbar a.toggle-login:style(background: transparent !important; color: rgb(255, 255, 255) !important; border: 1px solid rgba(255, 255, 255, 0.6) !important)
+www.dogdrip.net##:where(:root:not([data-darkreader-mode])) :is(.board-list, .article-wrapper) :is(a, span, h4, h5, h6, i, p, font, div[style*="color" i]):style(color: inherit !important)
+www.dogdrip.net##:where(:root:not([data-darkreader-mode])) #navbar:style(background-color: rgb(85, 85, 85) !important)
+www.dogdrip.net##:where(:root:not([data-darkreader-mode])) #navbar a.toggle-login:style(background: transparent !important; color: rgb(255, 255, 255) !important; border: 1px solid rgba(255, 255, 255, 0.6) !important)
 www.dogdrip.net##.button-scroll-tool-box
-www.dogdrip.net##.footer a:style(color: inherit !important)
-www.dogdrip.net##:is(.label-primary, .wgtRv .button, .pagination li.active > a, .footer .button-primary):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
-www.dogdrip.net##.article-head .title-toolbar:style(border-color: rgba(128, 128, 128, 0.5) !important)
+www.dogdrip.net##:where(:root:not([data-darkreader-mode])) .footer a:style(color: inherit !important)
+www.dogdrip.net##:where(:root:not([data-darkreader-mode])) :is(.label-primary, .wgtRv .button, .pagination li.active > a, .footer .button-primary):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.dogdrip.net##:where(:root:not([data-darkreader-mode])) .article-head .title-toolbar:style(border-color: rgba(128, 128, 128, 0.5) !important)
 www.dogdrip.net##a.link-reset[class*="member_"]
 
 ! www.fmkorea.com
@@ -1812,10 +1814,10 @@ www.instiz.net##.memo_content:style(max-width: var(--mixdog-width) !important; m
 www.instiz.net##.memo_content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
 www.instiz.net##:is(#hide_menu_logo, td.cmt_td > :is(img, .lv), #bottom_app_setup, [id^="div-"]:has(> [id^="google_ads_iframe"]), tr:has(> td.view_top > [id^="div-"]))
 www.instiz.net###topfixed:style(position: absolute !important)
-www.instiz.net###menu_header_cover:style(background-color: rgb(85, 85, 85) !important)
-www.instiz.net##.login_top_join:style(background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.6) !important)
-www.instiz.net##:is(.cmt, .cmt2, .indexing1 a, .texthead, .texthead_notice, .memo_content :is(span, font, p, div)[style*="color" i], .memo_content font[color]):style(color: inherit !important)
-www.instiz.net##:is(.highmenu, .topbtn1):style(border-color: currentColor !important)
+www.instiz.net##:where(:root:not([data-darkreader-mode])) #menu_header_cover:style(background-color: rgb(85, 85, 85) !important)
+www.instiz.net##:where(:root:not([data-darkreader-mode])) .login_top_join:style(background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.6) !important)
+www.instiz.net##:where(:root:not([data-darkreader-mode])) :is(.cmt, .cmt2, .indexing1 a, .texthead, .texthead_notice, .memo_content :is(span, font, p, div)[style*="color" i], .memo_content font[color]):style(color: inherit !important)
+www.instiz.net##:where(:root:not([data-darkreader-mode])) :is(.highmenu, .topbtn1):style(border-color: currentColor !important)
 
 ! www.ppomppu.co.kr
 www.ppomppu.co.kr##.post_cov_guest
@@ -1882,7 +1884,7 @@ www.teamblind.com##.share
 www.teamblind.com##.actions
 www.teamblind.com##:is(.progtop-band, .brandad, .brand-side, .article-list-ad, .article-list-pre:has(a[href*="coupang.com"]), .category-label.hot, .ad_coupang_rwd, .ad_md, .ad_banner, .coupang_ad, .wrap-comment.comment_area:not([id]))
 www.teamblind.com##.sticky-head:style(position: static !important)
-www.teamblind.com##:is(.go_topic, .go_topic span, button.follow, p.name a.point, em.op):style(color: inherit !important)
+www.teamblind.com##:where(:root:not([data-darkreader-mode])) :is(.go_topic, .go_topic span, button.follow, p.name a.point, em.op):style(color: inherit !important)
 www.teamblind.com##span.writer
 www.teamblind.com##:is(p.name, div.name):not(.wrap-info > div.name):style(font-size: 0 !important)
 www.teamblind.com##:is(p.name, div.name):not(.wrap-info > div.name) :is(.cp, a.point, .middot, em.op):style(font-size: 0.8125rem !important)
@@ -1894,17 +1896,18 @@ fmkorea.com##:is(.ad_wrapper, .fmad_wrapper, .fm-recent-visited, .keyword_rank_t
 fmkorea.com##.rd_body:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
 fmkorea.com##.rd_body .xe_content:style(font-size: inherit !important; line-height: inherit !important)
 fmkorea.com##.rd_body :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
-fmkorea.com##:is(.bd :is(a, span, td, h3, b, strong, em, font, p, .xe_content, div[style*="color" i]), footer a):style(color: inherit !important)
+fmkorea.com##:where(:root:not([data-darkreader-mode])) :is(.bd :is(a, span, td, h3, b, strong, em, font, p, .xe_content, div[style*="color" i]), footer a):style(color: inherit !important)
 
 ! m.fmkorea.com
-m.fmkorea.com##:is(.hd, footer > ul.ft):style(background-color: rgb(85, 85, 85) !important)
+m.fmkorea.com##:where(:root:not([data-darkreader-mode])) :is(.hd, footer > ul.ft):style(background-color: rgb(85, 85, 85) !important)
 
 ! 커뮤니티 이모지 흑백
+dcinside.com,reddit.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:root[data-darkreader-mode] body:style(font-variant-emoji: text !important)
 dcinside.com,reddit.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:is(img:is([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i],.fr-emoticon,.se-sticker-image),svg:is([class*="emoji" i],[aria-label*="emoji" i])):style(filter: grayscale(100%) !important)
-dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:is(h1,h2,h3,h4,h5,h6,p,a,span,strong,b,em,i,u,s,font,small,mark,blockquote,figcaption,dt,dd,button,label,pre,code):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i])):style(filter: grayscale(100%) !important)
-dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:is(.write_div,.thum-txtin,.cmt_list,.all-comment-lst,.article-content,.comment-item,.view_content,.text_wrapper,.xe_content,.rhymix_content,.comment-content,.memo_content,.cmt,.cmt2,.contents-txt,.cmt-txt,.board-contents,.comment_han,#contentDetail,.re_txt,.se-component,.text_comment,.post_content,.comment_content,.rd_body,.view_comment) :is(div,td,li):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i],[style*="position:fixed" i],[style*="position: fixed" i])):style(filter: grayscale(100%) !important)
-dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:is(.write_div,.thum-txtin,.usertxt,.comment-item .message,.text_wrapper .text,.comment-content,.contents-txt,.cmt-txt,.comment_han,.re_txt,.text_comment,.cmt,.cmt2,.comment_content,.se-text-paragraph,.title_subject,.gall_tit,.list_title,.subject_inner_text):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i])):style(filter: grayscale(100%) !important)
-reddit.com##:is(h1,h2,h3,h4,h5,h6,p,span,strong,b,em,i,blockquote,li):not(:has(img:not([src*="emoji" i],[src*="emoticon" i],[class*="emoji" i]),video,iframe,canvas,picture,object,embed,shreddit-player,shreddit-player-2)):style(filter: grayscale(100%) !important)
+dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:where(:root:not([data-darkreader-mode])) :is(h1,h2,h3,h4,h5,h6,p,a,span,strong,b,em,i,u,s,font,small,mark,blockquote,figcaption,dt,dd,button,label,pre,code):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i])):style(filter: grayscale(100%) !important)
+dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:where(:root:not([data-darkreader-mode])) :is(.write_div,.thum-txtin,.cmt_list,.all-comment-lst,.article-content,.comment-item,.view_content,.text_wrapper,.xe_content,.rhymix_content,.comment-content,.memo_content,.cmt,.cmt2,.contents-txt,.cmt-txt,.board-contents,.comment_han,#contentDetail,.re_txt,.se-component,.text_comment,.post_content,.comment_content,.rd_body,.view_comment) :is(div,td,li):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i],[style*="position:fixed" i],[style*="position: fixed" i])):style(filter: grayscale(100%) !important)
+dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:where(:root:not([data-darkreader-mode])) :is(.write_div,.thum-txtin,.usertxt,.comment-item .message,.text_wrapper .text,.comment-content,.contents-txt,.cmt-txt,.comment_han,.re_txt,.text_comment,.cmt,.cmt2,.comment_content,.se-text-paragraph,.title_subject,.gall_tit,.list_title,.subject_inner_text):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i])):style(filter: grayscale(100%) !important)
+reddit.com##:where(:root:not([data-darkreader-mode])) :is(h1,h2,h3,h4,h5,h6,p,span,strong,b,em,i,blockquote,li):not(:has(img:not([src*="emoji" i],[src*="emoticon" i],[class*="emoji" i]),video,iframe,canvas,picture,object,embed,shreddit-player,shreddit-player-2)):style(filter: grayscale(100%) !important)
 
 ! 빈 검색창 추천 문구
 reddit.com##input[name="q"]::placeholder:style(opacity: 0 !important)
@@ -1957,17 +1960,17 @@ brand.naver.com##div:has(> [data-shp-area="shi.grade"])
 brand.naver.com##div:has(> strong + div > div > [data-shp-area="sprvrpre.info"])
 brand.naver.com##.ukUOfezF6O
 brand.naver.com##[class*="_footer_footer_"]
-brand.naver.com##:is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
-brand.naver.com##.se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
+brand.naver.com##:where(:root:not([data-darkreader-mode])) :is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
+brand.naver.com##:where(:root:not([data-darkreader-mode])) .se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
 brand.naver.com##[class*="_product_review_score_badge_"]
 brand.naver.com##div[id^="price_"] :is(del,span:has(> span.blind:only-child))
 brand.naver.com##[data-shp-area="sprvrpre.review"] strong:has(> span.blind)
 brand.naver.com##div:has(> [data-shp-area="shi.news"])
 brand.naver.com##div:has(> [data-shp-area="shi.cpget"])
 brand.naver.com##div:has(> [data-shp-area="sprvsizestat.sizeselect"]) > div
-brand.naver.com##div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
-brand.naver.com##:is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-brand.naver.com##:is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
+brand.naver.com##:where(:root:not([data-darkreader-mode])) div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
+brand.naver.com##:where(:root:not([data-darkreader-mode])) :is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+brand.naver.com##:where(:root:not([data-darkreader-mode])) :is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
 
 ! cart.coupang.com
 cart.coupang.com##.twc-border-rds-bluegray-200.twc-border-t.twc-pt-5.twc-mb-\[70px\].twc-mt-\[70px\].twc-relative.cart-recommendation-widget
@@ -2004,11 +2007,11 @@ checkout.gmarket.co.kr##.list__service-all
 
 ! coupang.com
 coupang.com##img[data-badge-id]:style(filter: grayscale(100%) !important)
-coupang.com##:root:not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
-coupang.com##:is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
-coupang.com##form.search-form:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
-coupang.com##[class*="fw-text-red-"]:matches-media((hover: none) and (pointer: coarse)):style(color: inherit !important)
-coupang.com##body :not(input, textarea, select, button):matches-media((hover: none) and (pointer: coarse) and (prefers-color-scheme: dark)):style(color: rgb(245, 245, 245) !important)
+coupang.com##:root:where(:not([data-darkreader-mode])):not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
+coupang.com##:where(:root:not([data-darkreader-mode])) :is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
+coupang.com##:where(:root:not([data-darkreader-mode])) form.search-form:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
+coupang.com##:where(:root:not([data-darkreader-mode])) [class*="fw-text-red-"]:matches-media((hover: none) and (pointer: coarse)):style(color: inherit !important)
+coupang.com##:where(:root:not([data-darkreader-mode])) body :not(input, textarea, select, button):matches-media((hover: none) and (pointer: coarse) and (prefers-color-scheme: dark)):style(color: rgb(245, 245, 245) !important)
 
 ! event.yes24.com
 event.yes24.com##.yesGiftCont
@@ -2077,11 +2080,11 @@ product.kyobobook.co.kr##div.z-nav:has-text(/Picks에이전트/)
 product.kyobobook.co.kr##div.z-above.relative.-mr-\[30px\] > svg
 product.kyobobook.co.kr##div.max-w-\[200px\]:has-text(/^마음을 선물하세요/)
 product.kyobobook.co.kr##div.pt-2 div.w-full.px-5:has(> a.flex.w-full.min-w-0)
-product.kyobobook.co.kr##div.flex.items-center.gap-1 :is(button.inline-flex, div.relative.flex.min-w-0) *:style(color: inherit !important)
-product.kyobobook.co.kr##:is(#price-info *, #OrderEstimatedDate, #OrderEstimatedDate *, ul.flex li.active *, span.fz-12, a.text-green-800, button#basket, button#direct, nav li.active *, nav div.flex.flex-col *):style(color: inherit !important)
-product.kyobobook.co.kr##button#buy.flex:style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-product.kyobobook.co.kr##div.z-floating button:has-text(/구매하기/):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-product.kyobobook.co.kr##ul.mt-6 span.rounded-full:style(background-color: rgba(128, 128, 128, 0.5) !important)
+product.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) div.flex.items-center.gap-1 :is(button.inline-flex, div.relative.flex.min-w-0) *:style(color: inherit !important)
+product.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) :is(#price-info *, #OrderEstimatedDate, #OrderEstimatedDate *, ul.flex li.active *, span.fz-12, a.text-green-800, button#basket, button#direct, nav li.active *, nav div.flex.flex-col *):style(color: inherit !important)
+product.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) button#buy.flex:style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+product.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) div.z-floating button:has-text(/구매하기/):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+product.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) ul.mt-6 span.rounded-full:style(background-color: rgba(128, 128, 128, 0.5) !important)
 
 ! read.amazon.co.jp
 read.amazon.co.jp##.in-toolbar.ios.kindle-app-banner
@@ -2133,10 +2136,10 @@ shopping.naver.com##label span[class*="_hit_"]
 shopping.naver.com##[class*="_bubble_nudge_"]
 shopping.naver.com##[class*="aiAgentFloatingButton_"]
 shopping.naver.com##[class*="_footer_footer_"] > :not([class*="_footer_top_button_"])
-shopping.naver.com##:is([class*="priceTag_price_tag__"],[class*="_current_active_"],[class*="_image_type_"],[class*="_dockBar_active_"],[class*="_main_product_filter_item_mobile_"]) *:style(color: inherit !important)
-shopping.naver.com##:is([class*="_current_active_"],[class*="_dockBar_active_"]):style(color: inherit !important)
+shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="priceTag_price_tag__"],[class*="_current_active_"],[class*="_image_type_"],[class*="_dockBar_active_"],[class*="_main_product_filter_item_mobile_"]) *:style(color: inherit !important)
+shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="_current_active_"],[class*="_dockBar_active_"]):style(color: inherit !important)
 shopping.naver.com##:is([class*="arrivalGuaranteeIcon_badge__"],[class*="deliveryBadge_delivery_badge__"],[class*="_gnbContent_title_"],svg[class*="_naverShoppingLogo_"],svg[class*="_searchInput_icon_"],[class*="_searchInput_button_ai_"],svg[class*="addressBox_map_icon__"],svg[class*="_dockBar_active_icon_"],label [class*="_image_area_"],label > img[class*="_image_"],[class*="_main_product_filter_item_mobile_"] :is(img,[class*="_wrap_image_type_"])):style(filter: grayscale(100%) !important)
-shopping.naver.com##:is([class*="_gnbSearch_inner_"],[class*="_searchInput_input_wrap_"]):style(border-color: rgba(128, 128, 128, 0.5) !important)
+shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="_gnbSearch_inner_"],[class*="_searchInput_input_wrap_"]):style(border-color: rgba(128, 128, 128, 0.5) !important)
 
 ! smartstore.naver.com
 smartstore.naver.com##div.vcontainer_item > div > .mioadDTzyT.AGTCj12Ljz
@@ -2168,17 +2171,17 @@ smartstore.naver.com##div:has(> [data-shp-area="shi.grade"])
 smartstore.naver.com##div:has(> strong + div > div > [data-shp-area="sprvrpre.info"])
 smartstore.naver.com##.ukUOfezF6O
 smartstore.naver.com##[class*="_footer_footer_"]
-smartstore.naver.com##:is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
-smartstore.naver.com##.se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
+smartstore.naver.com##:where(:root:not([data-darkreader-mode])) :is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
+smartstore.naver.com##:where(:root:not([data-darkreader-mode])) .se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
 smartstore.naver.com##[class*="_product_review_score_badge_"]
 smartstore.naver.com##div[id^="price_"] :is(del,span:has(> span.blind:only-child))
 smartstore.naver.com##[data-shp-area="sprvrpre.review"] strong:has(> span.blind)
 smartstore.naver.com##div:has(> [data-shp-area="shi.news"])
 smartstore.naver.com##div:has(> [data-shp-area="shi.cpget"])
 smartstore.naver.com##div:has(> [data-shp-area="sprvsizestat.sizeselect"]) > div
-smartstore.naver.com##div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
-smartstore.naver.com##:is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-smartstore.naver.com##:is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
+smartstore.naver.com##:where(:root:not([data-darkreader-mode])) div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
+smartstore.naver.com##:where(:root:not([data-darkreader-mode])) :is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+smartstore.naver.com##:where(:root:not([data-darkreader-mode])) :is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
 
 ! ssl.yes24.com
 ssl.yes24.com###yesFixCorner
@@ -2203,9 +2206,9 @@ wish-web.coupang.com##.s1024\:fw-flex.fw-justify-between.fw-items-center.fw-hidd
 ! www.aladin.co.kr
 www.aladin.co.kr##:is(.star_score, .HL_star, .pdp_starwarp, .Ere_btn_cp, .pdp_coupon_btn, .pdp_alarm_box, .title-porm4, .serach_keyword_box, #divBanner124, #divGoodsEventBottomLayerWrap, #freeInterest, .header_textani, span.new, span.choice_label, .gift_balloon)
 www.aladin.co.kr##.ss_book_list span.ss_p:has-text(/%/)
-www.aladin.co.kr##:is(span.ss_p, span.ss_p2, span.ss_p2 em, span.ss_ht1, span.ss_ht1 a, span.b_price, div.mb_ytz_delivery, .samnung_pink, .pdp_pink, div.pdp_used, div.pdp_used *, .pdp_blue_s, .pdp_black, .search_left_btn, .numon, .search_numlist_on, #btn_present_v1 a, div#btn_savebasket a, .headerbottom a, .headertop a, #wa_product_top1_wa_Top_Ranking_pnlRanking *):style(color: inherit !important)
-www.aladin.co.kr##:is(.button_search_cart_new a, .Ere_btn_cart, .Ere_btn_cart a, div.Ere_btn_buy, div.Ere_btn_buyitnow, div.Ere_btn_buy a, div.Ere_btn_buyitnow a, #btnAddBasket a, .used_btn_alarm2, .headertop):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-www.aladin.co.kr##.pdp_used *:style(color: inherit !important)
+www.aladin.co.kr##:where(:root:not([data-darkreader-mode])) :is(span.ss_p, span.ss_p2, span.ss_p2 em, span.ss_ht1, span.ss_ht1 a, span.b_price, div.mb_ytz_delivery, .samnung_pink, .pdp_pink, div.pdp_used, div.pdp_used *, .pdp_blue_s, .pdp_black, .search_left_btn, .numon, .search_numlist_on, #btn_present_v1 a, div#btn_savebasket a, .headerbottom a, .headertop a, #wa_product_top1_wa_Top_Ranking_pnlRanking *):style(color: inherit !important)
+www.aladin.co.kr##:where(:root:not([data-darkreader-mode])) :is(.button_search_cart_new a, .Ere_btn_cart, .Ere_btn_cart a, div.Ere_btn_buy, div.Ere_btn_buyitnow, div.Ere_btn_buy a, div.Ere_btn_buyitnow a, #btnAddBasket a, .used_btn_alarm2, .headertop):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+www.aladin.co.kr##:where(:root:not([data-darkreader-mode])) .pdp_used *:style(color: inherit !important)
 ! 상위 호스트와 같은 .banner_box, .headerbottom, .roof_bnwrap_new, .left_bn 유지: 예외에 따라 필요.
 www.aladin.co.kr##.banner_box
 www.aladin.co.kr##.roof_bnwrap_new
@@ -2478,7 +2481,7 @@ www.coupang.com##.DeliveryInfo_delivery__c7z4P > div > span:style(filter: graysc
 www.coupang.com##.fw-leading-\[15px\] > span:style(filter: grayscale(100%) !important)
 www.coupang.com##[id^="sdp-ad-banner-position"]
 www.coupang.com##.sdp-ads
-www.coupang.com##:is([class*="text-red-"],[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgba(211, 82, 0" i],[style*="color: rgb(203, 20, 0" i],.price-amount,.final-unit-price,.final-price-title,.promotion-badge,.discount-text,.sales-price,.unit-price,span.price,span.unitPrice,[class^="UnitPrice_unitPrice"],[class^="TextBadge_benefit"],.rl-item__unit-price,.recommend-item__price,[class^="Price_priceValue"],[class^="Coupon_leftBorder"] > strong,[dco-data-parts="PRICING"]):style(color: rgb(245, 245, 245) !important)
+www.coupang.com##:where(:root:not([data-darkreader-mode])) :is([class*="text-red-"],[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgba(211, 82, 0" i],[style*="color: rgb(203, 20, 0" i],.price-amount,.final-unit-price,.final-price-title,.promotion-badge,.discount-text,.sales-price,.unit-price,span.price,span.unitPrice,[class^="UnitPrice_unitPrice"],[class^="TextBadge_benefit"],.rl-item__unit-price,.recommend-item__price,[class^="Price_priceValue"],[class^="Coupon_leftBorder"] > strong,[dco-data-parts="PRICING"]):style(color: rgb(245, 245, 245) !important)
 www.coupang.com##[class^="ProductRating_productRating"]
 www.coupang.com##.review-atf
 www.coupang.com##.promotion-item-review
@@ -2508,8 +2511,8 @@ www.gmarket.co.kr##.link__service
 www.gmarket.co.kr##:is(#region__content-status-information, .box__component-related-keyword, .text__hooking-message, .box__component-itemcard--superdeal, #footer, .box__footer)
 www.gmarket.co.kr##.section__module-wrap:has(:is(.text__title, h2, h3):has-text(/^(오늘의 상품|먼저 둘러보세요|인기있는 브랜드|이 상품을 추천|파워클릭|플러스상품|광고 상품)/))
 www.gmarket.co.kr##:is(.box__price-original, .box__discount, .box__information-score, .list-item--score, .box__item-tag, .box__badge)
-www.gmarket.co.kr##:is(ul.list__depth li.list-item.list-item--tag a.link, .list-item__tag *, .box__information-major *, .box__tab-area *):style(color: inherit !important)
-www.gmarket.co.kr##:is(.box__component-service-tab :is(a, button, li), .box__component-pagination :is(a, span, button), #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border-color: rgba(128, 128, 128, 0.5) !important)
+www.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(ul.list__depth li.list-item.list-item--tag a.link, .list-item__tag *, .box__information-major *, .box__tab-area *):style(color: inherit !important)
+www.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(.box__component-service-tab :is(a, button, li), .box__component-pagination :is(a, span, button), #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border-color: rgba(128, 128, 128, 0.5) !important)
 
 ! www.kyobobook.co.kr
 www.kyobobook.co.kr##.min-h-\[calc\(100vh-80px\)\]
@@ -2555,10 +2558,10 @@ www.yes24.com##.iconC:style(filter: grayscale(100%) !important)
 www.yes24.com##.ico_present:style(filter: grayscale(100%) !important)
 www.yes24.com##:is(#yesWrap, #yesHeaderArea, #yHeaderWrap):style(min-width: 0 !important; max-width: 100% !important; width: auto !important)
 www.yes24.com##:is(#upperBnWrap, dl.globalYesInfoDl, .yesServLi a.promotion, .gSticker, #yesEventLiWrap, #trendSearchWordWrap, #spanGdRating, .gd_ratingArea, .info_present, .txt_sale, #toolBtn)
-www.yes24.com##:is(.relG_num, .info_used *, .gd_feature, .gd_feature *, .yesCornerLi a, .rnk_chg, .txC_blue, .txC_red, .goods_feature, .lnk_id, span.review_more, div.btn_halfMore a, div.btn_halfMore em.txt, div.txt_word strong, span.moreBrandBtn span.txt, a.sort_gb.on, span.iconC.youthPass *, tr.accentRow td, tr.accentRow span.nor_price, tr.accentRow em.yes_m, span#total_order_scrollbar, span#total_order_scrollbar *, span#total_order_price_scrollbar, div.infoWrap_mdBox .contCopy, div.infoWrap_privew li.txC_blue, div.infoWrap_txt a.lnk_gd, p.gd_reviewTot *, #infoset_deli *):style(color: inherit !important)
-www.yes24.com##:is(a.btnC.btn_blue .bWrap, a.btnC.btn_sBlue .bWrap, a.btnC.btn_green .bWrap, button#commentBtn .bWrap, span.iconC.ico_deliShot, #quickCateBtn, .barGraph):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-www.yes24.com##:is(.review_cropLnk [class^="review_m"], li.txC_blue, .gd_reviewTot, .gd_reviewTot *):style(color: inherit !important)
-www.yes24.com##.ico_deliDawn:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.yes24.com##:where(:root:not([data-darkreader-mode])) :is(.relG_num, .info_used *, .gd_feature, .gd_feature *, .yesCornerLi a, .rnk_chg, .txC_blue, .txC_red, .goods_feature, .lnk_id, span.review_more, div.btn_halfMore a, div.btn_halfMore em.txt, div.txt_word strong, span.moreBrandBtn span.txt, a.sort_gb.on, span.iconC.youthPass *, tr.accentRow td, tr.accentRow span.nor_price, tr.accentRow em.yes_m, span#total_order_scrollbar, span#total_order_scrollbar *, span#total_order_price_scrollbar, div.infoWrap_mdBox .contCopy, div.infoWrap_privew li.txC_blue, div.infoWrap_txt a.lnk_gd, p.gd_reviewTot *, #infoset_deli *):style(color: inherit !important)
+www.yes24.com##:where(:root:not([data-darkreader-mode])) :is(a.btnC.btn_blue .bWrap, a.btnC.btn_sBlue .bWrap, a.btnC.btn_green .bWrap, button#commentBtn .bWrap, span.iconC.ico_deliShot, #quickCateBtn, .barGraph):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+www.yes24.com##:where(:root:not([data-darkreader-mode])) :is(.review_cropLnk [class^="review_m"], li.txC_blue, .gd_reviewTot, .gd_reviewTot *):style(color: inherit !important)
+www.yes24.com##:where(:root:not([data-darkreader-mode])) .ico_deliDawn:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! msearch.shopping.naver.com
 msearch.shopping.naver.com##[class*="relatedQueries_related_"]
@@ -2579,8 +2582,8 @@ msearch.shopping.naver.com##[class*="product_discount_price_info__"]
 msearch.shopping.naver.com##[class*="product_info_count__"]
 msearch.shopping.naver.com##:is([class*="product_icon_public__"],[class*="product_icon_talk__"],[class*="product_icon_npay__"])
 msearch.shopping.naver.com##[class*="expandList_info_sub_list__"] > dl:has-text(/^(포인트|배송혜택)/)
-msearch.shopping.naver.com##:is([class*="product_seller__"],[class*="product_price_delivery_fee__"],[class*="expandList_info__"],[class*="product_fast_delivery__"],[class*="expandList_point__"],[class*="fastDeliveryFilter_text__"],[class*="paginator_active__"]):style(color: inherit !important)
-msearch.shopping.naver.com##:is([class*="product_seller__"],[class*="product_price_delivery_fee__"]) *:style(color: inherit !important)
+msearch.shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="product_seller__"],[class*="product_price_delivery_fee__"],[class*="expandList_info__"],[class*="product_fast_delivery__"],[class*="expandList_point__"],[class*="fastDeliveryFilter_text__"],[class*="paginator_active__"]):style(color: inherit !important)
+msearch.shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="product_seller__"],[class*="product_price_delivery_fee__"]) *:style(color: inherit !important)
 msearch.shopping.naver.com##:is([class*="fastDeliveryFilter_icon__"],svg[class*="fastDeliveryFilter_svg_"],svg[class*="nDeliveryInfo_svg_"],svg[class*="subFilter_svg_"]):style(filter: grayscale(100%) !important)
 
 ! www.musinsa.com
@@ -2600,10 +2603,10 @@ www.musinsa.com##[class^="TotalWrap__Inner-"] div:has(> span:has-text(/결산 �
 www.musinsa.com##a:has-text(/첫 구매.*쿠폰/)
 www.musinsa.com##span.inline:has-text(/^쿠폰$/)
 www.musinsa.com##[class^="TotalWrap__Inner-"] a:has-text(/쿠폰/)
-www.musinsa.com##[class*="GoodsItem-"] :is(span, a, p, div):style(color: inherit !important)
-www.musinsa.com##:is([class^="Price__"], [class^="TitleInfoArea__"]) :is(span, a, p, div):style(color: inherit !important)
-www.musinsa.com##span.cursor-pointer.relative span[class*="bg-"]:style(background-color: rgba(128, 128, 128, 0.5) !important)
-www.musinsa.com##[class^="TitleWrap__Wrap-"] [class*="bg-"]:style(background-color: transparent !important)
+www.musinsa.com##:where(:root:not([data-darkreader-mode])) [class*="GoodsItem-"] :is(span, a, p, div):style(color: inherit !important)
+www.musinsa.com##:where(:root:not([data-darkreader-mode])) :is([class^="Price__"], [class^="TitleInfoArea__"]) :is(span, a, p, div):style(color: inherit !important)
+www.musinsa.com##:where(:root:not([data-darkreader-mode])) span.cursor-pointer.relative span[class*="bg-"]:style(background-color: rgba(128, 128, 128, 0.5) !important)
+www.musinsa.com##:where(:root:not([data-darkreader-mode])) [class^="TitleWrap__Wrap-"] [class*="bg-"]:style(background-color: transparent !important)
 www.musinsa.com##svg[class*="star"], svg[class*="heart"], svg[class*="like"]:style(filter: grayscale(100%) !important)
 
 ! search.11st.co.kr
@@ -2612,69 +2615,69 @@ search.11st.co.kr##:is(.c-gnb-ranking, .c-app, .c-related-keyword, .c_shopping_k
 search.11st.co.kr##li:has(a[href*="adoffice.11st.co.kr"])
 search.11st.co.kr##div.l-grid:has(> div > div > .c-headline:has-text(/^(많이 찾는 상품|오늘의 인기상품|리뷰 4점 이상|추천 상품|MD 추천)/))
 search.11st.co.kr##:is(.c_prd_price dl.rate, .c_prd_price del, .c-card-item__rate, .c-card-item__price-del, .c_prd_meta .review, .c_prd_meta .star, .c-card-item__badge, .c-card-item__lowest, .c-card-item__label, .c-flag-box, .c-brief-flag, .c_prd_flag)
-search.11st.co.kr##:is(.c_prd_price, .c-card-item__price-info, .c-card-item__delivery, .c_search_tab_link, .c-p-headline, .c-tab__list) *:style(color: inherit !important)
-search.11st.co.kr##.c-card-item__thumb :is(div, span)[class*="c-card-item__"]:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+search.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(.c_prd_price, .c-card-item__price-info, .c-card-item__delivery, .c_search_tab_link, .c-p-headline, .c-tab__list) *:style(color: inherit !important)
+search.11st.co.kr##:where(:root:not([data-darkreader-mode])) .c-card-item__thumb :is(div, span)[class*="c-card-item__"]:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
 
 ! www.11st.co.kr
 www.11st.co.kr##:is(.b_header_util, #dealGnb, .c-app, .c-util-tooltip, #review-atf-container, #prdReviewStar, .c_seller_grade, #recommend_viewedTogether, #recommend_viewedTogether + div, [id^="recommend_"], footer, #footer, .l_footer)
 www.11st.co.kr##:is(.c_prd_price dl.rate, .c_prd_price del, .c-card-item__rate, .c_product_info_deal, .flag_text)
-www.11st.co.kr##:is(.c_prd_price, .c_product_process, .c_product_title, .c-card-item__price-info, .c_product_box_btn, #normalPriceArea .price_num, #botDoubleBtnArea, dl.b_product_info_benefits, ul.price_add) *:style(color: inherit !important)
-www.11st.co.kr##:is(#normalPriceArea .price_num, #botDoubleBtnArea button):style(color: inherit !important)
-www.11st.co.kr##:is(#tabMenuDetail1, #divOrderBtnArea a, .c_product_buy_btn a, .c_product_box_btn button, #botDoubleBtnArea button):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+www.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(.c_prd_price, .c_product_process, .c_product_title, .c-card-item__price-info, .c_product_box_btn, #normalPriceArea .price_num, #botDoubleBtnArea, dl.b_product_info_benefits, ul.price_add) *:style(color: inherit !important)
+www.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(#normalPriceArea .price_num, #botDoubleBtnArea button):style(color: inherit !important)
+www.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(#tabMenuDetail1, #divOrderBtnArea a, .c_product_buy_btn a, .c_product_box_btn button, #botDoubleBtnArea button):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 
 ! m.11st.co.kr
 m.11st.co.kr##:is(#banner-gnb, .c-webtoapp, .c-ad-banner, a.c-ad-benefit, .c-reward-info, .c-price-info__lowprice, .c-footer__app-download, footer.c-footer, .c-product-info__rating, .c-price-info__rate, .c-card-item__rate)
-m.11st.co.kr##:is(.c-delivery-info__action, .c-price-info, .c-flex, .c-product-box__price-info, .c-highlight-price, .c-card-review__sumup, .c-tab__list) *:style(color: inherit !important)
-m.11st.co.kr##:is(a#tab-btf-0.c-tab__link, button.c-button, button[class*="c-btn"]):style(color: inherit !important)
-m.11st.co.kr##:is(.c-include-fixed button, ul.c-compare-list span[class*="c-button"], ul.c-graph span.c-graph__data):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(.c-delivery-info__action, .c-price-info, .c-flex, .c-product-box__price-info, .c-highlight-price, .c-card-review__sumup, .c-tab__list) *:style(color: inherit !important)
+m.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(a#tab-btf-0.c-tab__link, button.c-button, button[class*="c-btn"]):style(color: inherit !important)
+m.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(.c-include-fixed button, ul.c-compare-list span[class*="c-button"], ul.c-graph span.c-graph__data):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 
 ! item.gmarket.co.kr
 item.gmarket.co.kr##:is(.price_original, .box__payment-discount, .box__membership-reward, #coreGiftToolTip, .box__rating-information, .box__item-score, .button__coupon, .box__price button, #footer, .box__footer)
-item.gmarket.co.kr##:is(.box__price, .box__vip-notice, .box__item-information, .vip-detailinfo, .location-navi, .shoptit, #box__schedule-contents, .box__txt-information, .vip-detailinfo_banner, .vip-detailarea, .vip-detailarea_productinfo) *:style(color: inherit !important)
-item.gmarket.co.kr##:is(#coreInsOrderBtn, #wingInsOrderBtn, div#vip-tab_detail div.vip-detailinfo, .box__detail-view button, .box__graph > span, #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+item.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(.box__price, .box__vip-notice, .box__item-information, .vip-detailinfo, .location-navi, .shoptit, #box__schedule-contents, .box__txt-information, .vip-detailinfo_banner, .vip-detailarea, .vip-detailarea_productinfo) *:style(color: inherit !important)
+item.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(#coreInsOrderBtn, #wingInsOrderBtn, div#vip-tab_detail div.vip-detailinfo, .box__detail-view button, .box__graph > span, #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 
 ! m.gmarket.co.kr
 m.gmarket.co.kr##:is(#bottom-navigation, #footer, .box__footer, .box__banner-plcc, .text__price-signal, .text__price-sale, .box__signal-notice, .box__view-together, .box__labels, .box__highlight, .box__component-guidance, .box__component-catalogue, .text__hooking-message, #GtmCouponDownload, .button__coupon, .box__payment-discount, .box__membership-reward, .box__rating-information, .button__gift-tooltip, button[class*="gift"])
 m.gmarket.co.kr##.box__module-wrap:has-text(/^연관/)
 m.gmarket.co.kr##.box__module-wrap:has(:is(.text__title, h2, h3):has-text(/^(이 상품을 추천|오늘의 상품|인기 상품|먼저 둘러보세요|파워클릭|플러스상품)/))
 m.gmarket.co.kr##:is(.box__goods-score, .box__goods-rating, .box__price-original, .box__discount, .box__badge, .box__price-wrap .text__percent, .box__price-sale > .text__percent, .box__price-seller .text__percent)
-m.gmarket.co.kr##:is(.box__price-wrap, .box__price-seller, .box__goods-price, .box__itemcard-info, .box__official-store, .box__information, .box__buybox, .box__cart-gauge, .box__module-tabs, .box__notice-complaint, ul.list__mini-filter) *:style(color: inherit !important)
-m.gmarket.co.kr##:is(#GtmMoreDetail, .box__buy-button button, .box__notice-complaint, .list__category-tab button, #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(.box__price-wrap, .box__price-seller, .box__goods-price, .box__itemcard-info, .box__official-store, .box__information, .box__buybox, .box__cart-gauge, .box__module-tabs, .box__notice-complaint, ul.list__mini-filter) *:style(color: inherit !important)
+m.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(#GtmMoreDetail, .box__buy-button button, .box__notice-complaint, .list__category-tab button, #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 
 ! m.yes24.com
 m.yes24.com##:is(#schInsideWrap, #schInsideBn, #gdEveBnGWrap, #gdEveGoodsWrap, #gdNomiGTopWrap, #gdRetailGWrap, #GoodsTag, #GoodsSpecialComponent, #MDAdvice, #promotionBannerArea, #gdBuyBenefit, .gdBasicSet.gdBadge, .gdBasicSet.gdBest, .gdBasicSet.gdRating, .info_present, .txt_sale, #toolBtn, #toolBar, footer)
-m.yes24.com##:is(.gd_feature, .gd_feature *, .info_used *, em#price.yes_b.product-price, dl#deliveryArea dt, a.btn_c em, li.tabOn em.mnu_txt, strong.txC_dBlue, div.rating_graph span.per, a.btn.btn_act01 em.txt, .txC_red, .txC_blue):style(color: inherit !important)
-m.yes24.com##:is(div#barBtnWrap a.btn.btn_act, dl#deliveryArea, .bar01 span, #chkOrderOneComment):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-m.yes24.com##em#price:style(color: inherit !important)
-m.yes24.com###barBtnWrap a.btn_act:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+m.yes24.com##:where(:root:not([data-darkreader-mode])) :is(.gd_feature, .gd_feature *, .info_used *, em#price.yes_b.product-price, dl#deliveryArea dt, a.btn_c em, li.tabOn em.mnu_txt, strong.txC_dBlue, div.rating_graph span.per, a.btn.btn_act01 em.txt, .txC_red, .txC_blue):style(color: inherit !important)
+m.yes24.com##:where(:root:not([data-darkreader-mode])) :is(div#barBtnWrap a.btn.btn_act, dl#deliveryArea, .bar01 span, #chkOrderOneComment):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.yes24.com##:where(:root:not([data-darkreader-mode])) em#price:style(color: inherit !important)
+m.yes24.com##:where(:root:not([data-darkreader-mode])) #barBtnWrap a.btn_act:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! search.kyobobook.co.kr
 search.kyobobook.co.kr##:is(body, #mainDiv, header#welcome_header_wrap, .container_wrapper, .contents_wrap):style(min-width: 0 !important; max-width: 100% !important; width: 100% !important)
 search.kyobobook.co.kr##:is(#hotKeywordList, .hot_keyword_item, .prod_badge, .prod_gift_info, .prod_coupon_info, .review_summary_wrap, .prod_price .percent, .survey_area, #etc_result_area, .bubble_speech_wrap, #floating_wrapper, .docker_wrapper, footer, .footer_wrapper)
-search.kyobobook.co.kr##:is(button.btn_sm.btn_line_primary, button.btn_sm.btn_line_primary span.text, div.prod_btn_wrap a.btn_sm.btn_line_primary, div.prod_btn_wrap a.btn_sm.btn_line_primary span.text, span.badge_sm.badge_pill, .fc_green, .title_heading *):style(color: inherit !important)
-search.kyobobook.co.kr##:is(li.prod_item div.prod_btn_wrap a.btn_sm.btn_primary, ul.service_mall_list li.service_mall_item.tab):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-search.kyobobook.co.kr##.service_mall_list .service_mall_item:style(background-color: transparent !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+search.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) :is(button.btn_sm.btn_line_primary, button.btn_sm.btn_line_primary span.text, div.prod_btn_wrap a.btn_sm.btn_line_primary, div.prod_btn_wrap a.btn_sm.btn_line_primary span.text, span.badge_sm.badge_pill, .fc_green, .title_heading *):style(color: inherit !important)
+search.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) :is(li.prod_item div.prod_btn_wrap a.btn_sm.btn_primary, ul.service_mall_list li.service_mall_item.tab):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+search.kyobobook.co.kr##:where(:root:not([data-darkreader-mode])) .service_mall_list .service_mall_item:style(background-color: transparent !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
 
 ! www.ypbooks.co.kr
 www.ypbooks.co.kr##:is(.section--promotion, .list-tag, footer, #footer)
 www.ypbooks.co.kr##.book__info span:has-text(/^\d{1,2}%$/)
-www.ypbooks.co.kr##:is(.book-info__list-item button, ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, .point_culture *, .title .sub-title, .text_warning):style(color: inherit !important)
-www.ypbooks.co.kr##:is(ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, button.btn.btn--fill-red):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-www.ypbooks.co.kr##.section--best-control button:style(color: inherit !important)
+www.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(.book-info__list-item button, ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, .point_culture *, .title .sub-title, .text_warning):style(color: inherit !important)
+www.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, button.btn.btn--fill-red):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+www.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) .section--best-control button:style(color: inherit !important)
 
 ! m.ypbooks.co.kr
 m.ypbooks.co.kr##:is(.circle_floating_area, #bottom_nav, .book__control .book__rating, footer, #footer)
 m.ypbooks.co.kr##.book__info.price *:has-text(/^\d{1,2}%$/)
-m.ypbooks.co.kr##:is(.guide_messag button, .result-filter-box__inner *):style(color: inherit !important)
-m.ypbooks.co.kr##:is(ul.control-category :is(li, a, button), div.area > div.dot2):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
-m.ypbooks.co.kr##div.area > div.dot3:style(background-color: rgba(128, 128, 128, 0.6) !important)
+m.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(.guide_messag button, .result-filter-box__inner *):style(color: inherit !important)
+m.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(ul.control-category :is(li, a, button), div.area > div.dot2):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
+m.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) div.area > div.dot3:style(background-color: rgba(128, 128, 128, 0.6) !important)
 
 ! m.bunjang.co.kr
 m.bunjang.co.kr##:is([class*="_top-banner"], [class*="_naverShoppingAdList_"], a[href*="/related"], footer)
 m.bunjang.co.kr##section:not(:has(h1)):has(> div > :is(h2, h3, span):has-text(/이 상품과 비슷해요|기능검수 받고 가장 안전하게/))
-m.bunjang.co.kr##:is([class*="_indicator-button"], [class*="_actions_"] button, [class*="_shopProfileSection_"] button, header a[href="/products/new"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-m.bunjang.co.kr##:is(button, a, div[class*="Box_"]):has-text(/^(구매하기|가격제안|팔로우|추가|판매하기)$/):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-m.bunjang.co.kr##div[class*="Box_"] :is(span, p, button, a):has-text(/^(구매하기|가격제안)$/):style(color: inherit !important)
+m.bunjang.co.kr##:where(:root:not([data-darkreader-mode])) :is([class*="_indicator-button"], [class*="_actions_"] button, [class*="_shopProfileSection_"] button, header a[href="/products/new"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.bunjang.co.kr##:where(:root:not([data-darkreader-mode])) :is(button, a, div[class*="Box_"]):has-text(/^(구매하기|가격제안|팔로우|추가|판매하기)$/):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
+m.bunjang.co.kr##:where(:root:not([data-darkreader-mode])) div[class*="Box_"] :is(span, p, button, a):has-text(/^(구매하기|가격제안)$/):style(color: inherit !important)
 
 ! web.joongna.com
 web.joongna.com##body:style(position: static !important; overflow: auto !important)
@@ -2684,10 +2687,10 @@ web.joongna.com##div[class*="fixed"]:has-text(/키워드 알림|결제 혜택/)
 web.joongna.com##aside:has-text(/최근 본 상품/)
 web.joongna.com##a:has-text(/셀러 회원 신청/)
 web.joongna.com##footer
-web.joongna.com##:is(article, main) :is(span, p, div, button):has-text(/셀프검수|결제 혜택|안심결제 이력|중고, 구성품/):style(color: inherit !important)
-web.joongna.com##:is(div.outline-none.flex.flex-col > div.outline-none.gap-1 > div, div.outline-none.flex.flex-col > button.transition-all, a.inline-flex.items-center[class*="bg-jnGreen"], div.outline-none.flex[class*="bg-jnGreen"]):style(background-color: rgba(128, 128, 128, 0.3) !important; color: inherit !important)
-web.joongna.com##:is([class*="text-jnGreen"], [class*="text-green"]):style(color: inherit !important)
-web.joongna.com##:is([class*="bg-jnGreen"], [class*="bg-green"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important)
+web.joongna.com##:where(:root:not([data-darkreader-mode])) :is(article, main) :is(span, p, div, button):has-text(/셀프검수|결제 혜택|안심결제 이력|중고, 구성품/):style(color: inherit !important)
+web.joongna.com##:where(:root:not([data-darkreader-mode])) :is(div.outline-none.flex.flex-col > div.outline-none.gap-1 > div, div.outline-none.flex.flex-col > button.transition-all, a.inline-flex.items-center[class*="bg-jnGreen"], div.outline-none.flex[class*="bg-jnGreen"]):style(background-color: rgba(128, 128, 128, 0.3) !important; color: inherit !important)
+web.joongna.com##:where(:root:not([data-darkreader-mode])) :is([class*="text-jnGreen"], [class*="text-green"]):style(color: inherit !important)
+web.joongna.com##:where(:root:not([data-darkreader-mode])) :is([class*="bg-jnGreen"], [class*="bg-green"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important)
 
 ! 빈 검색창 추천 문구
 www.yes24.com##input#query::placeholder:style(opacity: 0 !important)
