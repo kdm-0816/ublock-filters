@@ -11,7 +11,8 @@
 ##[class^="RankMark_rank"]
 
 ! 빈 검색창 추천 목록
-##:is([role="search"],form:has(input[type="search"])):has(:is(input,textarea):placeholder-shown) [role="listbox"]
+##[role="search"]:has(:is(input:not([type]),input[type="text"],input[type="search"],textarea):placeholder-shown) [role="listbox"]
+##form:has(input[type="search"]:placeholder-shown) [role="listbox"]
 
 ! ===== 네트워크 =====
 
@@ -136,8 +137,6 @@
 ||mml.pstatic.net/www/mobile/edit/20260318_1095/upload_17738088*.gif$image
 
 ! namu.wiki
-||namu.wiki/complete/$xhr
-||namu.wiki/autocomplete/$xhr
 
 ! news.naver.com
 ||news.naver.com/aside?oid=448$subdocument
@@ -267,11 +266,9 @@ m.naver.com##.sch_logo_naver
 m.naver.com##.sch_logo_bg
 m.naver.com##div.brick-vowel > .id_comp_home_feed.grid1
 m.naver.com##.type_square_card.comp_container
-m.naver.com###ac-layer-root
 m.naver.com###sb-kh-wrapper
 m.naver.com###sb-ac-recomm-wrap
 m.naver.com##.type_round_card.comp_menu_container
-m.naver.com##.u_atcp_area
 m.naver.com##.brick-vowel
 m.naver.com##.section_service
 m.naver.com##.section_notice
@@ -305,7 +302,6 @@ search.naver.com###fdr-6783e3a26c65493183fad96224f4e46d > .fds-root-overflow-res
 search.naver.com##._fe_whale_banner_top.ban_whale_wrap
 search.naver.com###fdr-e0cfa81e93924fc38ce2692e2eaccb00
 search.naver.com##.JLMwfrUgYp0EuRab.sds-comps-full-layout.sds-comps-vertical-layout
-search.naver.com###nx_autoframe_top
 search.naver.com###fdr-c1945c293a3842cd9dbb2c16cd318d07
 ! 네이버 클립
 search.naver.com##div[data-fender-root][data-block-id^="clip/"]
@@ -349,12 +345,10 @@ www.google.com##.iThwld.T14B5e.FPdoLc
 www.google.com##.qarstb.o3j99 > div
 www.google.com###sfooter
 www.google.com###k04FTb
-www.google.com##.aajZCb
 www.google.com###rso > div.MjjYud > .vt6azd.Ww4FFb.wHYlTd.AuVD > .Wt5Tfe
 www.google.com###mdlogo
 www.google.com###_8rhaasvEHLnmosUP0M7xsA4_5
 www.google.com###bres > .ULSxyf
-www.google.com##.EyBRub.UUbT9
 www.google.com##.SSwjIe.KxwPGc
 www.google.com##.uU7dJb
 www.google.com##.Ib7Efc
@@ -387,7 +381,6 @@ www.naver.com##.MyView-module__desc_new___BJQbF
 www.naver.com##.type_effect.btn_ai_search
 www.naver.com##.link_shopping
 www.naver.com##.MyView-module__item_num___eHxDY
-www.naver.com##.layer_atcmp
 www.naver.com##a.MyView-module__link_new___jZizC:nth-of-type(3)
 www.naver.com##a.MyView-module__link_new___jZizC:nth-of-type(2)
 www.naver.com##div.Layout-module__content_area___MnOHn:nth-of-type(5)
@@ -418,7 +411,6 @@ www.naver.com##._recent_layer.recent.atcmp_fixer
 www.naver.com##.search_box
 www.naver.com##.Layout-module__column_left___tLO23
 www.naver.com##.link_service
-www.naver.com##.api_atcmp_wrap
 www.naver.com##.MyView-module__info_security_setting___vFCDd
 www.naver.com##.MyView-module__thumb_setting___WBtqF
 www.naver.com###footer
@@ -427,7 +419,6 @@ www.naver.com###shopping
 www.naver.com##div[class^="Layout-module__banner_area"]
 
 ! www.startpage.com
-www.startpage.com##.css-1hcywgz.search-suggest
 www.startpage.com##.css-3wlctq
 www.startpage.com##.css-2qw7un
 www.startpage.com##.css-eo1opw.extension-and-app-middle-promo
@@ -457,7 +448,16 @@ www.startpage.com##.css-1fcyh4b
 www.startpage.com##.css-13k8eon
 www.startpage.com##.css-1pducxn
 www.startpage.com##.css-6cjynv
-www.startpage.com##.css-102nio8.suggested-search-container
+
+! 빈 검색창 추천 문구
+search.naver.com###nx_query::placeholder:style(opacity: 0 !important)
+
+! 빈 검색창 추천 목록
+google.com,google.co.kr##form[role="search"]:has([name="q"]:placeholder-shown) :is(.aajZCb,.EyBRub.UUbT9,[role="listbox"])
+www.naver.com###search:has(#query:placeholder-shown) #autoFrame
+m.naver.com##body:has(#query:placeholder-shown) #ac-layer-root
+search.naver.com###nx_search_form:has(#nx_query:placeholder-shown) #nx_autoframe_top
+www.startpage.com##body:has(input[name="query"]:placeholder-shown) :is(.search-suggest,.suggested-search-container)
 
 ! ===== 언론 =====
 
@@ -709,8 +709,7 @@ www.donga.com##.view_body > .inner.inner_aside:matches-media((max-width: 699px))
 www.donga.com##.main_view > .news_view:style(width: auto !important; max-width: 100% !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.donga.com##.main_view:not([data-fz="m"], [data-fz="l"], [data-fz="xl"]) > .news_view:style(font-size: max(18px, 1em) !important)
 www.donga.com##.main_view > .news_view > p:not(:last-child):style(margin-block-end: var(--mixdog-news-gap, 1.2em) !important)
-www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki,old.reddit.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
 www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 
 ! www.etnews.com
@@ -1097,8 +1096,7 @@ m.entertain.naver.com,m.sports.naver.com##[class*="NewsEnd_container"] :is([clas
 m.entertain.naver.com,m.sports.naver.com###comp_news_article ._article_content:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! webnews --mixdog-width
-www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
 www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 
 ! www.pressian.com
@@ -1254,11 +1252,8 @@ english.dict.naver.com##.banner_area
 english.dict.naver.com##div.section:nth-of-type(5)
 
 ! ko.wikipedia.org
-ko.wikipedia.org##.mw-footer-container
 ko.wikipedia.org##.vector-sitenotice-container
-ko.wikipedia.org##.minerva-footer.mw-footer
 ko.wikipedia.org##.banner-container
-ko.wikipedia.org##.last-modified-bar
 
 ! m.blog.naver.com
 m.blog.naver.com###blog_fe_feed > div > div > .recommend_section__Oawy5
@@ -1320,7 +1315,6 @@ namu.wiki##._1Fe1NQjI.l3p95dwD
 namu.wiki##div.cvuNzboy:nth-of-type(1)
 namu.wiki##.navbar-brand
 namu.wiki##.notification-menu.dropdown
-namu.wiki###searchInput + .v-autocomplete-list
 namu.wiki##div.FXVIR8B4:nth-of-type(1)
 namu.wiki##.ZKop55mC.dRRsVq0X
 namu.wiki##.bTLIkBGC
@@ -1442,11 +1436,11 @@ tistory.com###tt-body-page .tt_article_useless_p_margin:not([style*="font-size" 
 tistory.com###tt-body-page .tt_article_useless_p_margin :is(p,li,blockquote):is([data-ke-size="size14"],[data-ke-size="size16"],[data-ke-size="size18"],:not([data-ke-size])):not([style*="font-size" i],[style*="line-height" i],[style*="font-size" i] *,[data-ke-size]:not([data-ke-size="size14"],[data-ke-size="size16"],[data-ke-size="size18"]) *,:has(:is(img,iframe,video,embed,object,figure))):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
 tistory.com###tt-body-page .tt_article_useless_p_margin > p:not(:has(> :is(br,img,iframe,video,embed,object,figure))) + p:not([style*="margin" i],:has(> :is(br,img,iframe,video,embed,object,figure))):style(margin-top:var(--mixdog-blog-paragraph,1.2em)!important)
 
-! wikipedia.org
-wikipedia.org##body.ns-0.action-view:not(.skin-minerva):not(:has(table.diff)) #content > :is(.vector-page-titlebar,.vector-page-toolbar,#bodyContent):style(width:100%!important;max-width:640px!important;margin-left:auto!important;margin-right:auto!important)
-wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output p:style(font-size:max(18px,1em)!important;line-height:1.8!important)
-wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output section > :is(ul,ol) > li:style(font-size:max(18px,1em)!important;line-height:1.8!important)
-wikipedia.org##body.ns-0.action-view:not(:has(table.diff)) #mw-content-text .mw-parser-output > :is(ul,ol) > li:style(font-size:max(18px,1em)!important;line-height:1.8!important)
+! 빈 검색창 추천 문구
+namu.wiki###searchInput::placeholder:style(opacity: 0 !important)
+
+! 빈 검색창 추천 목록
+namu.wiki###searchInput:placeholder-shown + .v-autocomplete-list
 
 ! ===== 커뮤니티 =====
 
@@ -1472,7 +1466,6 @@ arca.live##.show.dropdown.nav-item > .dropdown-toggle.nav-link
 arca.live##ul.navbar-nav.nav:nth-of-type(1) > li.dropdown.nav-item:nth-of-type(2) > .dropdown-toggle.nav-link
 arca.live##.member-info > .user-info > [href]
 arca.live##.vote-area
-arca.live##.d-sm-block.d-none.nav-channel-search-wrapper.nav-item > .nav-channel-search-result
 arca.live##div.row:nth-of-type(7)
 arca.live##div.row:nth-of-type(8)
 arca.live##div.row:nth-of-type(9)
@@ -1495,8 +1488,7 @@ arca.live##div.row:nth-of-type(25)
 arca.live##div.row:nth-of-type(4)
 arca.live##div.avatar
 arca.live##.channel-icon-link
-arca.live##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-arca.live##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+arca.live##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
 arca.live##:is(.board-article-list > .ad, .included-article-list > .ad, ul.nav-control)
 arca.live##.content-wrapper:style(grid-template-columns: minmax(0, 960px) !important; justify-content: center !important)
 arca.live##.article-body > .article-content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
@@ -1517,8 +1509,7 @@ bbs.ruliweb.com##.aside_best
 bbs.ruliweb.com##.family_text
 bbs.ruliweb.com,m.ruliweb.com##:is(div.nick, strong.nick, a.nick, span.p_nick, span.writer, .user_inner_wrapper :is(p.nick_info, span.ip))
 bbs.ruliweb.com##td.writer:style(visibility: hidden !important)
-bbs.ruliweb.com,m.ruliweb.com##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-bbs.ruliweb.com,m.ruliweb.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+bbs.ruliweb.com,m.ruliweb.com##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
 bbs.ruliweb.com,m.ruliweb.com##:is(#board_top, #list_read_bottom, #right_best, #mAside, #fixed_ad, .member_reward_wrapper, .ranking_change)
 bbs.ruliweb.com,m.ruliweb.com##tr.comment_element:has(.user_inner_wrapper:has-text(/^파워링크 광고$/))
 bbs.ruliweb.com,m.ruliweb.com##.view_content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
@@ -1706,7 +1697,6 @@ old.reddit.com##.account-activity-box [href]
 old.reddit.com##div.spacer:nth-of-type(2)
 old.reddit.com##.titlebox
 old.reddit.com##div.spacer:nth-of-type(4)
-old.reddit.com##:root:style(--mixdog-width: min(680px, var(--mixdog-page, 80vw) - 20px) !important)
 old.reddit.com##:where(:root:not([data-darkreader-mode])) :where(#header, body > div.content) :not(input, textarea, button, select, code, pre, .md-spoiler-text, .error):style(color: inherit !important)
 old.reddit.com##:where(:root:not([data-darkreader-mode])) :is(.tagline, .flat-list.buttons, .domain, .midcol, .rank, .morecomments, .nextprev, .panestack-title, .menuarea, #header-bottom-right):style(opacity: 0.7 !important)
 old.reddit.com##.md a:style(text-decoration: underline !important; text-decoration-thickness: 1px !important; text-underline-offset: 0.15em !important)
@@ -1754,12 +1744,11 @@ old.reddit.com##:where(:root:not([data-darkreader-mode])) .tagline :is(.flair, .
 old.reddit.com##.media-preview-content:style(width: auto !important; max-width: 100% !important)
 old.reddit.com##:is(.media-preview-content, .usertext-body > .md) img:style(max-width: 100% !important; height: auto !important)
 old.reddit.com##.expando :is(iframe, video):style(max-width: 100% !important)
+old.reddit.com##:root:style(--mixdog-width: min(680px, 100vw - clamp(32px, 10vw, 40px)) !important)
 
 ! reddit.com
 reddit.com##style#community-styles-style-element:remove()
 reddit.com##games-section-badge-wrapper:style(filter: grayscale(100%) !important)
-reddit.com##:root:where(:not([data-darkreader-mode])):not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:style(filter: grayscale(100%) !important)
-reddit.com##:where(:root:not([data-darkreader-mode])) :is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):style(filter: grayscale(100%) !important)
 
 ! www.dcinside.com
 www.dcinside.com##.p_1.typet_list > li > .main_log
@@ -1774,8 +1763,7 @@ www.dogdrip.net##.dogcon-double-container
 www.dogdrip.net##.dogcon-clickable.dogcon-display
 www.dogdrip.net##.navbar-left.eq
 www.dogdrip.net##div.article-wrapper.ed > .padding-horizontal-small\@s.board-header.ed
-www.dogdrip.net##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-www.dogdrip.net##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.dogdrip.net##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
 www.dogdrip.net##:is(.ddnad, .clayerbox-left, .clayerbox-right, .recent_wrap, ul.list > li.popular-item, ul.list > li:has(#npl-list, a[href*="ader.naver.com"]), img.xe_point_level_icon)
 www.dogdrip.net##.rhymix_content[class*="document_"]:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
 www.dogdrip.net##.rhymix_content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
@@ -1807,8 +1795,7 @@ www.fmkorea.com,m.fmkorea.com##td.author:style(visibility: hidden !important)
 ! www.instiz.net
 www.instiz.net###board_realchart_body > .swiper-slide-active.swiper-slide
 www.instiz.net##.howabout_wrap
-www.instiz.net##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-www.instiz.net##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+www.instiz.net##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
 www.instiz.net##:is(div.content:has(> .dp_wrap), #ingreen, #mboard tr:has(> td.no_mouseover), nav#glass_tabbar, .foot, .hot_up, .hot_under, #menufoot, [id^="sense"], .nam_slot, .powerlink_ch3)
 www.instiz.net##.memo_content:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
 www.instiz.net##.memo_content :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
@@ -1890,8 +1877,7 @@ www.teamblind.com##:is(p.name, div.name):not(.wrap-info > div.name):style(font-s
 www.teamblind.com##:is(p.name, div.name):not(.wrap-info > div.name) :is(.cp, a.point, .middot, em.op):style(font-size: 0.8125rem !important)
 
 ! fmkorea.com
-fmkorea.com##:root:style(--mixdog-width: min(760px, var(--mixdog-page, 80vw) - 20px) !important)
-fmkorea.com##:root:matches-media((max-width: 479px)):style(--mixdog-page: 95vw !important)
+fmkorea.com##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
 fmkorea.com##:is(.ad_wrapper, .fmad_wrapper, .fm-recent-visited, .keyword_rank_ticker_wrapper, .fm_read_vote_sq, .top_hotdeal, .m_top_hotdeal, .rd_nav_side, .m_rd_nav_side, img.level, .bd_lst > li.notice.pop1, [class*="_list728_ad"], iframe.read_mobile_bottom_ad, a.icon-hit)
 fmkorea.com##.rd_body:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important; font-size: max(17px, 1em) !important; line-height: 1.8 !important)
 fmkorea.com##.rd_body .xe_content:style(font-size: inherit !important; line-height: inherit !important)
@@ -1902,15 +1888,15 @@ fmkorea.com##:where(:root:not([data-darkreader-mode])) :is(.bd :is(a, span, td, 
 m.fmkorea.com##:where(:root:not([data-darkreader-mode])) :is(.hd, footer > ul.ft):style(background-color: rgb(85, 85, 85) !important)
 
 ! 커뮤니티 이모지 흑백
-dcinside.com,reddit.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:root[data-darkreader-mode] body:style(font-variant-emoji: text !important)
+dcinside.com,reddit.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##body:style(font-variant-emoji: text !important)
 dcinside.com,reddit.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:is(img:is([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i],.fr-emoticon,.se-sticker-image),svg:is([class*="emoji" i],[aria-label*="emoji" i])):style(filter: grayscale(100%) !important)
-dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:where(:root:not([data-darkreader-mode])) :is(h1,h2,h3,h4,h5,h6,p,a,span,strong,b,em,i,u,s,font,small,mark,blockquote,figcaption,dt,dd,button,label,pre,code):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i])):style(filter: grayscale(100%) !important)
-dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:where(:root:not([data-darkreader-mode])) :is(.write_div,.thum-txtin,.cmt_list,.all-comment-lst,.article-content,.comment-item,.view_content,.text_wrapper,.xe_content,.rhymix_content,.comment-content,.memo_content,.cmt,.cmt2,.contents-txt,.cmt-txt,.board-contents,.comment_han,#contentDetail,.re_txt,.se-component,.text_comment,.post_content,.comment_content,.rd_body,.view_comment) :is(div,td,li):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i],[style*="position:fixed" i],[style*="position: fixed" i])):style(filter: grayscale(100%) !important)
-dcinside.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,mlbpark.donga.com,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,community.linkareer.com##:where(:root:not([data-darkreader-mode])) :is(.write_div,.thum-txtin,.usertxt,.comment-item .message,.text_wrapper .text,.comment-content,.contents-txt,.cmt-txt,.comment_han,.re_txt,.text_comment,.cmt,.cmt2,.comment_content,.se-text-paragraph,.title_subject,.gall_tit,.list_title,.subject_inner_text):not(:has(img:not([src*="emoji" i],[src*="twemoji" i],[src*="emoticon" i],[src*="sticker" i],[class*="emoji" i],[class*="emoticon" i],[class*="sticker" i]),video,iframe,canvas,picture,object,embed,[class*="tooltip" i],[class*="tip_box" i],[class*="popup" i])):style(filter: grayscale(100%) !important)
-reddit.com##:where(:root:not([data-darkreader-mode])) :is(h1,h2,h3,h4,h5,h6,p,span,strong,b,em,i,blockquote,li):not(:has(img:not([src*="emoji" i],[src*="emoticon" i],[class*="emoji" i]),video,iframe,canvas,picture,object,embed,shreddit-player,shreddit-player-2)):style(filter: grayscale(100%) !important)
 
 ! 빈 검색창 추천 문구
 reddit.com##input[name="q"]::placeholder:style(opacity: 0 !important)
+arca.live##.nav-channel-search-wrapper input::placeholder:style(opacity: 0 !important)
+
+! 빈 검색창 추천 목록
+arca.live##.nav-channel-search-wrapper:has(input:placeholder-shown) > .nav-channel-search-result
 
 ! ===== 쇼핑 =====
 
@@ -2007,11 +1993,7 @@ checkout.gmarket.co.kr##.list__service-all
 
 ! coupang.com
 coupang.com##img[data-badge-id]:style(filter: grayscale(100%) !important)
-coupang.com##:root:where(:not([data-darkreader-mode])):not(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i],[class*="absolute"])) > body:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
-coupang.com##:where(:root:not([data-darkreader-mode])) :is(:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i]),:not([class*="relative"],[class*="absolute"],[class*="sticky"]):has([class*="absolute"])) > :not(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,:has(img:not([src*="icon" i],[src*="badge" i],[src*="logo" i],[src*="emoji" i],[src*="//nstatic.dcinside.com/"]),video,canvas,iframe,object,embed,shreddit-player,shreddit-player-2,community-highlight-card,[class*="fixed" i],[class*="tip_box" i],[class*="tooltip" i])):is([class*="relative"],[class*="absolute"],[class*="sticky"],:not(:has([class*="absolute"]))):matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
-coupang.com##:where(:root:not([data-darkreader-mode])) form.search-form:matches-media((hover: none) and (pointer: coarse)):style(filter: grayscale(100%) !important)
 coupang.com##:where(:root:not([data-darkreader-mode])) [class*="fw-text-red-"]:matches-media((hover: none) and (pointer: coarse)):style(color: inherit !important)
-coupang.com##:where(:root:not([data-darkreader-mode])) body :not(input, textarea, select, button):matches-media((hover: none) and (pointer: coarse) and (prefers-color-scheme: dark)):style(color: rgb(245, 245, 245) !important)
 
 ! event.yes24.com
 event.yes24.com##.yesGiftCont
@@ -2246,7 +2228,6 @@ www.aladin.co.kr##div.Ere_ht18.Ere_fs15:nth-of-type(1)
 www.aladin.co.kr##div.Ere_prod_mconts_box:nth-of-type(4)
 www.aladin.co.kr##div.info_list:nth-of-type(5) > ul > li:nth-of-type(1)
 www.aladin.co.kr##div.info_list:nth-of-type(5) > ul > li:nth-of-type(5)
-www.aladin.co.kr##.auto_complete_layer
 www.aladin.co.kr##.SM_search_keyword
 www.aladin.co.kr##div.Ere_prod_blogwrap > div.Ere_prod_mblog_box > .Ere_prod_mblog_L
 www.aladin.co.kr###wa_SearchResult_wa_search3_Result1_Wa_search_sponsorlink1_lblTopBannerImage
@@ -2696,16 +2677,15 @@ web.joongna.com##:where(:root:not([data-darkreader-mode])) :is([class*="bg-jnGre
 www.yes24.com##input#query::placeholder:style(opacity: 0 !important)
 
 ! 빈 검색창 추천 목록
+www.aladin.co.kr###QuickSearch:has(#SearchWord:placeholder-shown) .auto_complete_layer
 www.yes24.com###keywordAd
 
 ! ===== 동영상 =====
 
 ! m.youtube.com
-m.youtube.com##.yt-searchbox-suggestions-container.ytSearchboxComponentSuggestionsContainerDark.ytSearchboxComponentSuggestionsContainer
 m.youtube.com##.related-chips-slot-wrapper > .single-column-watch-next-modern-panels.scwnr-content > lazy-list
 m.youtube.com##.shortsLockupViewModelHost
 m.youtube.com##.ytSectionHeaderViewModelHost
-m.youtube.com##.yt-searchbox-suggestions-container.ytSearchboxComponentSuggestionsContainer
 m.youtube.com##.pivot-shorts.pivot-bar-item-tab
 m.youtube.com##.mobile-topbar-header-endpoint
 m.youtube.com##ytm-home-logo
@@ -2756,7 +2736,6 @@ www.youtube.com##.ytd-notification-topbar-button-renderer.style-scope
 www.youtube.com###logo
 www.youtube.com##.ytVideoDescriptionYouchatSectionViewModelHost
 www.youtube.com##.ytSearchboxComponentAiSuggestionsContainer
-www.youtube.com##.ytSearchboxComponentSuggestionsContainer
 www.youtube.com##.ytDecoratedAvatarViewModelHost
 www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(4)
 www.youtube.com##ytd-guide-section-renderer.ytd-guide-renderer.style-scope:nth-of-type(1)
@@ -2770,7 +2749,13 @@ www.youtube.com##span.ytContentMetadataViewModelMetadataText:has-text(/조회수
 www.youtube.com###metadata-line > span.inline-metadata-item:has-text(/조회수|시청 중|views?$|watching|^[\d.,]+\s*(천|만|억|[KMB])?회?$/i)
 
 ! youtube.com
-youtube.com##yt-searchbox > [class*=ComponentSuggestion]
+
+! 빈 검색창 추천 문구
+youtube.com##input[name="search_query"]::placeholder:style(opacity: 0 !important)
+
+! 빈 검색창 추천 목록
+youtube.com##yt-searchbox:has(input:placeholder-shown) :is(.ytSearchboxComponentSuggestionsContainer,.yt-searchbox-suggestions-container)
+m.youtube.com##body:has(input[name="search_query"]:placeholder-shown) .yt-searchbox-suggestions-container
 
 ! ===== 기타 =====
 
