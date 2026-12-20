@@ -460,6 +460,12 @@ m.naver.com##body:has(#query:placeholder-shown) #ac-layer-root
 search.naver.com###nx_search_form:has(#nx_query:placeholder-shown) #nx_autoframe_top
 www.startpage.com##body:has(input[name="query"]:placeholder-shown) :is(.search-suggest,.suggested-search-container)
 
+! www.bing.com
+www.bing.com###hp_app #vs_cont .modules_wrapper .feed_bg
+
+! search.yahoo.com
+search.yahoo.com###web .sfp-landing.trendingNow
+
 ! ===== 언론 =====
 
 ! biz.chosun.com
@@ -1184,6 +1190,15 @@ newstapa.org##.ce-paragraph:style(font-size: max(18px, 1em) !important; line-hei
 newstapa.org##:where(:root:not([data-darkreader-mode])) h6.orange:style(color: inherit !important)
 newstapa.org##:where(:root:not([data-darkreader-mode])) :is(.main-title-new, .main-donation-wrap, .main-donation-wrap *, #stb_form_submit_button, button[id^="slick-slide-control"]):style(background: transparent !important; color: inherit !important)
 
+! www.theguardian.com
+www.theguardian.com##.top-banner-ad-container, .top-fronts-banner-ad-container, aside.ad-slot-container
+www.theguardian.com##main > section[id^="most-viewed-in-"][data-component^="most-viewed-in-"]
+
+! www.theverge.com
+www.theverge.com##.m-ad.m-ad__dynamic_ad_unit
+www.theverge.com##div:has(> .m-ad.m-ad__dynamic_ad_unit:only-child)
+www.theverge.com###topStories-panel section.duet--homepage--most-popular
+
 ! ===== 블로그·문서 =====
 
 ! blog.naver.com
@@ -1442,6 +1457,35 @@ namu.wiki###searchInput::placeholder:style(opacity: 0 !important)
 
 ! 빈 검색창 추천 목록
 namu.wiki###searchInput:placeholder-shown + .v-autocomplete-list
+
+! www.merriam-webster.com
+www.merriam-webster.com##.adthrive-ad, #main-banner-ad-container, [id^="mw-ad-slot-"]
+www.merriam-webster.com###definition-right-rail #right-rail-feature-flag-container:has(#topten-chart)
+www.merriam-webster.com###definition-right-rail .wotd-side
+www.merriam-webster.com###left-content > #subscribe-unabridged
+www.merriam-webster.com##.main-container:has(#dictionary-entry-1) > .additional-content-area:has(> .games-footer-container)
+www.merriam-webster.com##footer.global-footer .footer-subscribe-block
+
+! www.collinsdictionary.com
+www.collinsdictionary.com##.fullPage :is(#ad_topslot, #ad_btmslot, [id^="ad_leftslot"], [id^="ad_contentslot_"])
+www.collinsdictionary.com###ad_stickyslot
+www.collinsdictionary.com##footer .newsletter:has(.newsletterText)
+
+! www.oxfordlearnersdictionaries.com
+www.oxfordlearnersdictionaries.com###ox-container :is(#ad_topslot, [id^="ad_leftslot"], [id^="ad_rightslot"], #ad_btmslot, [id^="ad_contentslot_"])
+www.oxfordlearnersdictionaries.com###main_column .parallax-container:has(> .parallax-abs > [id^="ad_contentslot_"])
+www.oxfordlearnersdictionaries.com###rightcolumn .wotd-box
+
+! kotobank.jp
+kotobank.jp##.kyujinbox-ad
+
+! developer.mozilla.org
+developer.mozilla.org##.page-layout__footer > mdn-placement-bottom
+
+! w3schools.com
+w3schools.com###main > #mainLeaderboard
+w3schools.com###main > #midcontentadcontainer
+w3schools.com###right > #stickypos:has(> #stickyadcontainer)
 
 ! ===== 커뮤니티 =====
 
@@ -2686,6 +2730,23 @@ www.yes24.com###keywordAd
 coupang.com##.header-searchForm input.headerSearchKeyword::placeholder:style(opacity: 0 !important)
 coupang.com##.header-searchForm:has(input.headerSearchKeyword:placeholder-shown) .popularity-words.headerPopupWords
 
+! www.ssg.com
+www.ssg.com###lp_gnbTopBanr
+www.ssg.com###content.display_main > #_ssghero24_swiper
+
+! www.oliveyoung.co.kr
+www.oliveyoung.co.kr###Wrapper:has(> #Gnb.main) > .banUpperBox:has(#top_banner_image)
+
+! www.auction.co.kr
+www.auction.co.kr###body > .hp_bot_ad > .chance_ad
+
+! www.kurly.com
+www.kurly.com##div[data-ready]:has(> div > .lacms-popup-style-boundary a[href^="https://event.kurly.com/lego/event/"][href$="/join/coupon"])
+
+! enuri.com
+www.enuri.com##section.homemain-toast
+www.enuri.com##.danawa-finance:has(.finance-card__link[href*="danawafinance.com"])
+
 ! ===== 동영상 =====
 
 ! m.youtube.com
@@ -3417,3 +3478,64 @@ store.steampowered.com##.home_page_body_ctn .home_ctn > :is(#content_more, #cont
 store.steampowered.com##.home_page_body_ctn > :is(#takeover_videos, .page_background_overlay, .static_takeover_ctn, .home_page_takeover_sizer, .home_page_takeover_sizer_mobile)
 store.steampowered.com##.home_page_body_ctn .main_content_ctn > :is(#home_hero_ctn, #featured_special_deals, .home_seasonal_banners, .home_morefeatured_ctn:has(> :is(#tier1_target, #tier2_target)))
 store.steampowered.com##body.seasonal_sale:has(.home_page_body_ctn.has_takeover):style(background-image: none !important)
+
+! saramin.co.kr
+www.saramin.co.kr##.card_random_check:has(> .card_banner_content > .card_official_prod > .card_official_prod_link)
+
+! albamon.com
+www.albamon.com###gnb-top-banner:has(a[href="https://www.albamon.com/events/2026winter-campaign"])
+
+! alba.co.kr
+www.alba.co.kr###LayerPromotion3:has(a[href="https://event.alba.co.kr/event/721/main.asp"])
+
+! wanted.co.kr
+www.wanted.co.kr##li.BannerArea_MainBannerArea__slider__slide__4t0MH:has(a[data-landing-uri^="https://kr.trip.com/"])
+www.wanted.co.kr##li.BannerArea_MainBannerArea__slider__slide__4t0MH:has(a[data-landing-uri="/events/con-wanted"])
+
+! weather.com
+weather.com##section.adContainer[aria-label="Advertisement"]
+weather.com##[data-block-type="Taboola"]
+weather.com##.ci-adhesion.ci-ad
+
+! kr.investing.com
+kr.investing.com###__next div:has(> img[src*="/images/newhp/hero-background-"]):has(a[href="/pro/pricing"])
+
+! github.com
+github.com##main react-app[app-name="landing-pages"][initial-path="/home"] [class^="HomeView__"] > div[class^="HeroSection__"]
+github.com##main react-app[app-name="landing-pages"][initial-path="/home"] [class^="HomeView__"] > div[class^="TestimonialsSection__"]
+github.com##main react-app[app-name="landing-pages"][initial-path="/home"] [class^="HomeView__"] > div[class^="CustomerStoriesSection__"]
+
+! stackoverflow.com
+stackoverflow.com###sidebar .js-sidebar-zone:has(> .zone-container-sidebar > #dfp-tsb):has(> .zone-container-sidebar > #dfp-msb)
+stackoverflow.com###sidebar > .zone-container-sidebar:has(> :is(#dfp-tsb,#dfp-msb,#dfp-bsb))
+stackoverflow.com###question > .zone-container-main:has(> #dfp-tlb)
+stackoverflow.com###answers > .zone-container-main:has(> #dfp-bmlb)
+stackoverflow.com##.zone-container-native-comment:has(> [id^="dfp-nativecomment-"].everyoneloves__native-comment)
+stackoverflow.com###hot-network-questions
+stackoverflow.com###left-sidebar .nav-links > li:has(> div > a[href^="https://stackoverflow.co/lp/stack-internal-signup?"])
+
+! letterboxd.com
+letterboxd.com###pw-oop-bottom_rail
+letterboxd.com###pw-160x600_btf
+letterboxd.com###med_rect_atf.pw-tag
+
+! www.rottentomatoes.com
+www.rottentomatoes.com###top_leaderboard_wrapper:has(> ad-unit[unit-type="topbanner"]):has(> ad-unit[unit-type="mbanner"])
+www.rottentomatoes.com##ad-unit[unit-type="opbannerone"], ad-unit[unit-type="opbannertwo"], ad-unit[unit-type="topmulti"], ad-unit[unit-type="mboxadtwo"]
+www.rottentomatoes.com##[data-qa="trending-bar-list"] > li:has(> a[href="https://editorial.rottentomatoes.com/article/app/"])
+www.rottentomatoes.com##[data-qa="trending-bar-list"] > li:has(> a[href^="https://store.fandango.com/collections/rotten-tomatoes"])
+
+! myanimelist.net
+myanimelist.net###D_300x250_1.ad-sas[data-ad-id]
+myanimelist.net###D_300x250_2.ad-sas[data-ad-id]
+myanimelist.net##div.widget-content:has(> .widget.mxj.right):has(> h2 a[href="https://mxj.myanimelist.net/"])
+
+! www.melon.com
+www.melon.com###mainPop.d_main_pop2:has(> .main_baner a[href^="https://www.melon.com/buy/"]):not(:has(a:not([href^="https://www.melon.com/buy/"],[href^="https://ticket.melon.com/performance/"])))
+
+! www.genie.co.kr
+www.genie.co.kr###wrap-body > .wrap_layerpopup:has(> ul a[onclick*="MAIN_LAYER2"]):not(:has(ul a:not([onclick*="//www.genie.co.kr/buy/"])))
+
+! music.bugs.co.kr
+music.bugs.co.kr###header > .topBanner:has(> a[href="https://pay.bugs.co.kr/web/event/kakaopay"])
+music.bugs.co.kr###wrap.commonHeaderTopBannerShow:has(> #header > .topBanner > a[href="https://pay.bugs.co.kr/web/event/kakaopay"]):style(padding-top: 110px !important;)
