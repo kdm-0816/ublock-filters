@@ -2480,6 +2480,7 @@ www.coupang.com##a[data-navbar-value="review"]:style(font-size: 0 !important)
 www.coupang.com##a[data-navbar-value="review"]::before:style(content: "상품평" !important; font-size: 1rem !important)
 www.coupang.com##div:has(> img[src*="/social_proof_purchase/"] + p)
 www.coupang.com##a.prod-banner-link:has(.prod-banner-description):has-text(/쿠폰\s*할인\s*상품\s*보기/)
+www.coupang.com##:is(body, .fw-font-apple-gothic, .fw-font-label, input, textarea, select, button):style(font-family: "Pretendard JP Variable", "Malgun Gothic", sans-serif !important)
 
 ! www.daisomall.co.kr
 www.daisomall.co.kr##.header-location-panel
