@@ -1603,7 +1603,12 @@ gall.dcinside.com##.btn_recommend_box:style(padding-top: 0 !important; border-wi
 gall.dcinside.com##.btn_recommend_box > .recom_bottom_box:style(display: flex !important; width: fit-content !important; margin-inline: auto !important)
 gall.dcinside.com##section.right_content
 gall.dcinside.com##.dcwrap.width1160:is(.list_wrap, .view_wrap):style(min-width: 0 !important)
-gall.dcinside.com##.dcwrap.width1160:is(.list_wrap, .view_wrap) > .wrap_inner:style(max-width: 100% !important)
+gall.dcinside.com##:root:not(.refresherCompact) .dcwrap.width1160:is(.list_wrap, .view_wrap) > .wrap_inner:style(max-width: 100% !important)
+gall.dcinside.com##:root:not(.refresherCompact) .dcwrap.width1160.list_wrap :is(.dchead, main#container):style(max-width: min(840px, 100% - 24px) !important)
+gall.dcinside.com##.refresherCompact .dcwrap.width1160:is(.list_wrap, .view_wrap) :is(.wrap_inner, .dchead):style(max-width: 840px !important)
+gall.dcinside.com##.dcwrap.width1160.list_wrap main#container :is(.left_content, .list_array_option):style(max-width: 100% !important)
+gall.dcinside.com##.dcwrap.width1160.view_wrap .gallview_contents .writing_view_box:style(max-width: min(720px, 100%) !important)
+gall.dcinside.com##.dcwrap.width1160.view_wrap .writing_view_box :is(.write_div, .img_comment):style(max-width: 100% !important)
 gall.dcinside.com##:is(main#container > .left_content, #bottom_listwrap > .left_content, .gallview_contents .writing_view_box):style(float: none !important; margin-inline: auto !important)
 gall.dcinside.com##.writing_view_box :is(img, video, iframe):style(max-width: 100% !important; height: auto !important)
 gall.dcinside.com##.cmt_list .usertxt:style(font-size: 15px !important; line-height: 1.6 !important)
