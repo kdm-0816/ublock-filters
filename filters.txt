@@ -1593,6 +1593,7 @@ gall.dcinside.com##.visit_bookmark
 gall.dcinside.com##.dclogo
 gall.dcinside.com##.cmt_list > li.dory
 gall.dcinside.com##.gall_list tbody tr:has(.icon_ad)
+gall.dcinside.com#@#.wrap_search
 gall.dcinside.com##.wrap_inner > div[style*="position:absolute"]
 gall.dcinside.com##:is(.ad_bottom_list, .con_banner, .view_ad_wrap, .cmt_list > li.power_link, [id^="criteo-"], .gallview_contents > div:has(> [id^="criteo-"]))
 gall.dcinside.com##.btn_recommend_box > .inner_box
@@ -2186,6 +2187,8 @@ wish-web.coupang.com##.fw-top-\[-4px\].fw-right-\[-4px\]
 wish-web.coupang.com##.s1024\:fw-flex.fw-justify-between.fw-items-center.fw-hidden.fw-mt-\[8px\]
 
 ! www.aladin.co.kr
+www.aladin.co.kr#@#li:nth-of-type(5)
+www.aladin.co.kr###Search3_Result li:has(> .star_score):has(> .sales_point)
 www.aladin.co.kr##:is(.star_score, .HL_star, .pdp_starwarp, .pdp_alarm_box, .serach_keyword_box, #divBanner124, #divGoodsEventBottomLayerWrap, span.new, span.choice_label, .gift_balloon)
 www.aladin.co.kr##.headerbottom li:has(> a:has-text(/^\s*(베스트(?:셀러)?|추천마법사|2030 인문대상|올해의 책 Top 10|이벤트|추천도서)\s*$/))
 www.aladin.co.kr##.headerbottom a[href*="/shop/usedshop/wshopitem.aspx"] > .header_textani > span ~ span
