@@ -2462,7 +2462,6 @@ www.coupang.com##.DeliveryInfo_delivery__c7z4P > div > span:style(filter: graysc
 www.coupang.com##.fw-leading-\[15px\] > span:style(filter: grayscale(100%) !important)
 www.coupang.com##[id^="sdp-ad-banner-position"]
 www.coupang.com##.sdp-ads
-www.coupang.com##:where(:root:not([data-darkreader-mode])) :is([class*="text-red-"],[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgba(211, 82, 0" i],[style*="color: rgb(203, 20, 0" i],.price-amount,.final-unit-price,.final-price-title,.promotion-badge,.discount-text,.sales-price,.unit-price,span.price,span.unitPrice,[class^="UnitPrice_unitPrice"],[class^="TextBadge_benefit"],.rl-item__unit-price,.recommend-item__price,[class^="Price_priceValue"],[class^="Coupon_leftBorder"] > strong,[dco-data-parts="PRICING"]):style(color: rgb(245, 245, 245) !important)
 www.coupang.com##[class^="ProductRating_productRating"]
 www.coupang.com##.review-atf
 www.coupang.com##.promotion-item-review
@@ -2481,6 +2480,9 @@ www.coupang.com##a[data-navbar-value="review"]::before:style(content: "상품평
 www.coupang.com##div:has(> img[src*="/social_proof_purchase/"] + p)
 www.coupang.com##a.prod-banner-link:has(.prod-banner-description):has-text(/쿠폰\s*할인\s*상품\s*보기/)
 www.coupang.com##:is(body, .fw-font-apple-gothic, .fw-font-label, input, textarea, select, button):style(font-family: "Pretendard JP Variable", "Malgun Gothic", sans-serif !important)
+www.coupang.com##:where(:root:not([data-darkreader-mode])) :is([class*="text-red-"],[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgba(211, 82, 0" i],[style*="color: rgb(203, 20, 0" i],.final-price-title,.promotion-badge,.discount-text,[class^="TextBadge_benefit"]):style(color: rgb(245, 245, 245) !important)
+www.coupang.com##:root :is([class*="Price_priceValue__"],[class*="PriceArea_priceValue__"],[class*="UnitPrice_unitPrice__"],[class^="Coupon_leftBorder"] > strong,.price-amount:not(.original-price-amount),.final-price-amount,.final-unit-price,.sales-price,.unit-price,span.price,span.unitPrice,.rl-item__price,.rl-item__unit-price,.recommend-item__price,.promotion-item-price,.sc-widget__item__price,.prod-coupon-price,.option-table__popup__option-price,.option-table__popup__option-unit-price,.option-table__popup__option-price-label,.option-table-list__option-unit-price-label,[dco-data-parts="PRICING"]):style(color: light-dark(#000, #fff) !important)
+www.coupang.com##:root :is([translate],[class*="PriceArea_priceArea__"] *,[class*="Price_price__"] *,.price-container *,[dco-data-parts="PRICING"] *,strong.twc-font-bold,[class~="twc-text-[18px]/[22px]"],[class~="twc-text-[18px]/[22px]"] + [class~="twc-text-[12px]"],.twc-font-normal[class~="twc-text-[12px]"]):is(.fw-text-red-700,.twc-text-red-700,.twc-text-cou-red-700,[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgb(203, 20, 0" i]):style(color: light-dark(#000, #fff) !important)
 
 ! www.daisomall.co.kr
 www.daisomall.co.kr##.header-location-panel
