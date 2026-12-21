@@ -452,13 +452,23 @@ www.startpage.com##.css-6cjynv
 ! 빈 검색창 추천 문구
 search.naver.com###nx_query::placeholder:style(opacity: 0 !important)
 
-! 빈 검색창 추천 목록
-google.com,google.co.kr##form[role="search"]:has([name="q"]:placeholder-shown) :is(.aajZCb,.EyBRub.UUbT9,[role="listbox"])
-www.naver.com###search:has(#query:placeholder-shown) #autoFrame
+! 검색창 자동완성
+google.com,google.co.kr##:is(form[role="search"],form#tsf):has([name="q"]) :is(.aajZCb,.EyBRub.UUbT9,[role="listbox"],.gssb_c)
+www.naver.com###search #autoFrame
 www.naver.com###search.type_ai #sform:has(.type_effect.btn_ai_search) #search-btn:style(display: block !important)
-m.naver.com##body:has(#query:placeholder-shown) #ac-layer-root
-search.naver.com###nx_search_form:has(#nx_query:placeholder-shown) #nx_autoframe_top
-www.startpage.com##body:has(input[name="query"]:placeholder-shown) :is(.search-suggest,.suggested-search-container)
+search.naver.com###nx_autoframe_top
+m.naver.com,m.search.naver.com###ac-layer-root
+
+! 검색어 입력 중 자동완성 목록
+www.daum.net,search.daum.net###daumSearch .box_suggest
+duckduckgo.com###searchbox_homepage > div:has(> #searchbox-suggestions)
+duckduckgo.com###search-autocomplete-menu
+www.startpage.com##:is(.search-suggest,.suggested-search-container)
+bing.com###sw_as
+search.yahoo.com###search_p [data-sa-tray]
+
+! books.google.com
+books.google.com,books.google.co.kr##.ac-renderer[role="listbox"]
 
 ! www.bing.com
 www.bing.com###hp_app #vs_cont .modules_wrapper .feed_bg
@@ -2246,6 +2256,8 @@ www.aladin.co.kr##.ss_book_list span.ss_p:has-text(/%/)
 www.aladin.co.kr##:where(:root:not([data-darkreader-mode])) :is(span.ss_p, span.ss_p2, span.ss_p2 em, span.ss_ht1, span.ss_ht1 a, span.b_price, div.mb_ytz_delivery, .samnung_pink, .pdp_pink, div.pdp_used, div.pdp_used *, .pdp_blue_s, .pdp_black, .search_left_btn, .numon, .search_numlist_on, #btn_present_v1 a, div#btn_savebasket a, .headerbottom a, .headertop a, #wa_product_top1_wa_Top_Ranking_pnlRanking *, .Ere_msg_box li, .Ere_btn_cp a, .pdp_coupon_btn a):style(color: inherit !important)
 www.aladin.co.kr##:where(:root:not([data-darkreader-mode])) :is(.button_search_cart_new a, .Ere_btn_cart, .Ere_btn_cart a, div.Ere_btn_buy, div.Ere_btn_buyitnow, div.Ere_btn_buy a, div.Ere_btn_buyitnow a, #btnAddBasket a, .used_btn_alarm2, .headertop, .Ere_btn_cp, .pdp_coupon_btn):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 www.aladin.co.kr##:where(:root:not([data-darkreader-mode])) .pdp_used *:style(color: inherit !important)
+www.aladin.co.kr###QuickSearch #SearchCompleteLayer
+www.aladin.co.kr##.search_full_layer_in > #auto_complete_section
 ! 상위 호스트와 같은 .banner_box, .headerbottom, .roof_bnwrap_new, .left_bn 유지: 예외에 따라 필요.
 www.aladin.co.kr##.banner_box
 www.aladin.co.kr##.roof_bnwrap_new
@@ -2583,6 +2595,7 @@ www.yes24.com##:where(:root:not([data-darkreader-mode])) :is(.relG_num, .info_us
 www.yes24.com##:where(:root:not([data-darkreader-mode])) :is(a.btnC.btn_blue .bWrap, a.btnC.btn_sBlue .bWrap, a.btnC.btn_green .bWrap, button#commentBtn .bWrap, span.iconC.ico_deliShot, #quickCateBtn, .barGraph):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 www.yes24.com##:where(:root:not([data-darkreader-mode])) :is(.review_cropLnk [class^="review_m"], li.txC_blue, .gd_reviewTot, .gd_reviewTot *):style(color: inherit !important)
 www.yes24.com##:where(:root:not([data-darkreader-mode])) .ico_deliDawn:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.yes24.com###searchKeyLayer #suggestSearchList
 
 ! msearch.shopping.naver.com
 msearch.shopping.naver.com##[class*="relatedQueries_related_"]
@@ -2676,6 +2689,7 @@ m.yes24.com##:where(:root:not([data-darkreader-mode])) :is(.gd_feature, .gd_feat
 m.yes24.com##:where(:root:not([data-darkreader-mode])) :is(div#barBtnWrap a.btn:is(.btn_act,.btn_act02), dl#deliveryArea, .bar01 span, #chkOrderOneComment):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 m.yes24.com##:where(:root:not([data-darkreader-mode])) em#price:style(color: inherit !important)
 m.yes24.com##:where(:root:not([data-darkreader-mode])) #barBtnWrap a:is(.btn_act,.btn_act01,.btn_act02) .txt:style(color: inherit !important)
+m.yes24.com###yKeyWrap #ySGST
 
 ! search.kyobobook.co.kr
 search.kyobobook.co.kr##:is(body, #mainDiv, header#welcome_header_wrap, .container_wrapper, .contents_wrap):style(min-width: 0 !important; max-width: 100% !important; width: 100% !important)
@@ -2692,6 +2706,7 @@ www.ypbooks.co.kr##.book__info span:has-text(/^\d{1,2}%$/)
 www.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(.book-info__list-item button, ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, .point_culture *, .title .sub-title, .text_warning):style(color: inherit !important)
 www.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(ul.btn-group li button.btn.btn--md.btn--full, div.search_purchase_control button.btn, button.btn.btn--fill-red):style(background: rgba(128, 128, 128, 0.2) !important; background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 www.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) .section--best-control button:style(color: inherit !important)
+www.ypbooks.co.kr##.header__search .box--keyword-result
 
 ! m.ypbooks.co.kr
 m.ypbooks.co.kr##:is(.circle_floating_area, .book__control .book__rating, footer, #footer)
@@ -2699,6 +2714,7 @@ m.ypbooks.co.kr##.book__info.price *:has-text(/^\d{1,2}%$/)
 m.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(.guide_messag button, .result-filter-box__inner *):style(color: inherit !important)
 m.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) :is(ul.control-category :is(li, a, button), div.area > div.dot2):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
 m.ypbooks.co.kr##:where(:root:not([data-darkreader-mode])) div.area > div.dot3:style(background-color: rgba(128, 128, 128, 0.6) !important)
+m.ypbooks.co.kr###header .box--keyword-result
 
 ! m.bunjang.co.kr
 m.bunjang.co.kr##:is([class*="_top-banner"], [class*="_naverShoppingAdList_"], a[href*="/related"], footer)
@@ -2725,10 +2741,22 @@ web.joongna.com##:where(:root:not([data-darkreader-mode])) :is([class*="bg-jnGre
 www.yes24.com##input#query::placeholder:style(opacity: 0 !important)
 
 ! 빈 검색창 추천 목록
-www.aladin.co.kr###QuickSearch:has(#SearchWord:placeholder-shown) .auto_complete_layer
 www.yes24.com###keywordAd
 coupang.com##.header-searchForm input.headerSearchKeyword::placeholder:style(opacity: 0 !important)
 coupang.com##.header-searchForm:has(input.headerSearchKeyword:placeholder-shown) .popularity-words.headerPopupWords
+
+! 검색창 자동완성
+shopping.naver.com##[class*="_autoCompleteLayer_auto_complete_layer_"]
+shopping.naver.com##[class*="_gnbSearch_inner_"]:has([class*="_autoCompleteLayer_auto_complete_layer_"]) > [class*="_searchLayerFooter_pc_search_layer_footer_"]
+shopping.naver.com##[class*="_gnbSearch_show_switch_"]:has([class*="_autoCompleteLayer_auto_complete_layer_"]):style(padding-bottom: 0 !important)
+
+! kyobobook.co.kr
+kyobobook.co.kr###kbb-search-popup [aria-label="search-popup-ink"] > div.min-h-\[428px\]
+kyobobook.co.kr###kbb-search-popup .dialog_wrapper .flex-1.overflow-y-auto > div:not([class])
+
+! amazon.com
+amazon.com,amazon.co.jp###nav-flyout-searchAjax
+amazon.com,amazon.co.jp###navbar:has(#twotabsearchtextbox:focus):has(#nav-flyout-searchAjax .s-suggestion-container) #nav-cover
 
 ! www.ssg.com
 www.ssg.com###lp_gnbTopBanr
@@ -2824,9 +2852,8 @@ www.youtube.com##ytd-search ytd-channel-renderer #subscribers + #dot + #video-co
 ! 빈 검색창 추천 문구
 youtube.com##input[name="search_query"]::placeholder:style(opacity: 0 !important)
 
-! 빈 검색창 추천 목록
-youtube.com##yt-searchbox:has(input:placeholder-shown) :is(.ytSearchboxComponentSuggestionsContainer,.yt-searchbox-suggestions-container)
-m.youtube.com##body:has(input[name="search_query"]:placeholder-shown) .yt-searchbox-suggestions-container
+! 검색창 자동완성
+youtube.com##:is(.ytSearchboxComponentSuggestionsContainer,.yt-searchbox-suggestions-container)
 
 ! ===== 기타 =====
 
@@ -3343,6 +3370,7 @@ www.millie.co.kr##section.joHKYA.styled__SectionElement-sc-9c7420da-1:nth-of-typ
 www.millie.co.kr##.animated-content-wrapper.fwurKx.styled__AnimatedContentWrapper-sc-8b1341e4-3
 www.millie.co.kr##.tab-wrapper
 www.millie.co.kr##.searchword.recent-list
+www.millie.co.kr##.search-input > article.search-list
 
 ! www.nongmin.com
 www.nongmin.com###footer
@@ -3470,6 +3498,18 @@ annas-archive.gd,annas-archive.pk,artmu.co.kr,blogs.nvidia.co.kr,cbt.youngjin.co
 ! 빈 검색창 추천 목록
 naver.com##:is(#sb-kh-recomm-header,#sb-kh-recomm-list,#sb-kh-recomm-toggle-wrapper)
 store.steampowered.com##form:has(input[name="term"]:placeholder-shown) + div:has([id^="searchSuggestions_"])
+
+! series.naver.com
+series.naver.com###acfield :is(.ly_atcmp,#ac_button1)
+
+! m.series.naver.com
+m.series.naver.com###header_search_area ._suggest_layer
+
+! ridibooks.com
+ridibooks.com##form[role="search"] div:has(> ul a[href*="_s=instant"]) > :is(hr,span,ul)
+
+! bookoa.co.kr
+bookoa.co.kr##body:has(app-header .search-frame input.mat-mdc-autocomplete-trigger[aria-expanded="true"]) .cdk-overlay-pane:has(> .mat-mdc-autocomplete-panel)
 
 ! store.steampowered.com
 store.steampowered.com##.home_page_body_ctn :is(#home_maincap_v7, #module_discounts_and_events, #gift_card_banner_mobile)
