@@ -2353,7 +2353,9 @@ www.coupang.com##.fw-mb-\[40px\].fw-m-auto.home-page
 www.coupang.com##.s1100\:\!fw-pr-\[0px\].s1100\:\!fw-justify-center.fw-pr-\[50px\].fw-justify-normal.banner-middle
 www.coupang.com##.footer-layer4
 www.coupang.com###wa-footer
+www.coupang.com##.s1024\:fw-w-\[110px\].s1024\:fw-h-\[119px\].rlux\:fw-bg-\[\#131516\].fw-bg-\[\#346aff\].fw-justify-center.fw-items-center.fw-flex-col.fw-cursor-pointer.fw-w-\[48px\].fw-h-\[48px\].fw-flex.fw-relative
 www.coupang.com##.fw-text-\[11px\].fw-w-full.fw-m-auto > .s600\:fw-block.fw-hidden
+www.coupang.com##.s1024\:fw-flex.fw-justify-between.fw-items-center.fw-hidden.fw-mt-\[8px\]
 www.coupang.com##.s600\:fw-block.fw-hidden > [href^="https://wing.coupang.com/tenants/vendor-signup/signup"]
 www.coupang.com##.banner-link
 www.coupang.com##.view-logged.impression-logged > .fw-w-full
@@ -2363,6 +2365,7 @@ www.coupang.com##.also-viewed
 www.coupang.com##.lg\:twc-mb-\[40px\].lg\:twc-mt-\[40px\].twc-gap-\[12px\].twc-self-stretch.twc-flex-col.twc-flex
 www.coupang.com##.fw-whitespace-pre-wrap.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex
 www.coupang.com##.fw-py-\[2\.5px\].fw-px-\[6px\].fw-max-w-full.fw-rounded.fw-bg-bluegray-100.fw-text-xs.fw-text-bluegray-900.fw-gap-1.fw-items-center.fw-inline-flex
+www.coupang.com##.fw-gap-y-\[1px\].fw-gap-x-\[4px\].fw-items-center.fw-flex-wrap.fw-flex.fw-mb-\[1px\].custom-oos
 www.coupang.com##.fw-leading-\[20px\].fw-h-\[20px\].fw-text-\[14px\].fw-items-center.fw-inline-flex
 www.coupang.com##.fw-flex-wrap.fw-text-\[\#CB1400\].fw-text-\[12px\]\/\[15px\].fw-mt-\[10px\].fw-gap-\[4px\].fw-items-center.fw-flex
 www.coupang.com##.twc-text-\[\#008C00\].twc-text-\[14px\]\/\[17px\].twc-mt-\[6px\]
@@ -2376,34 +2379,36 @@ www.coupang.com##.md\:twc-mb-\[12px\].twc-mb-\[10px\]
 www.coupang.com##.effective-wow-benefits-nudge-container
 www.coupang.com##.RankMark_rank1__EWwz0
 www.coupang.com##[href^="/vp/products/6593842604"] > .ProductUnit_productInfo__1l0il > .\[\&\>div\]\:fw-pt-\[8px\].fw-text-\[14px\] > div.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex > .fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex > .custom-oos > [src="https://image.coupangcdn.com/image/coupang/rds/logo_v2/logo_wow_filter_medium/badge_199cd759200.png"]
-www.coupang.com##.sdw-carousel-list > li > [href] > .ProductUnit_productInfo__1l0il > .fw-pt-\[10px\]
 www.coupang.com##.PriceInfo_discountRate__EsQ8I
 www.coupang.com##.PriceInfo_discountText__CbrBn
 www.coupang.com##.PriceInfo_basePrice__8BQ32
 www.coupang.com##.best-seller
 www.coupang.com##[href^="/vp/products/14345"] > .ProductUnit_productInfo__1l0il > .fw-py-\[10px\].fw-gap-y-\[10px\].fw-flex-col.fw-flex > div.empty\:fw-hidden.fw-px-0.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex
 www.coupang.com##[href^="/vp/products/1271064981"] > .ProductUnit_productInfo__1l0il > .fw-py-\[10px\].fw-gap-y-\[10px\].fw-flex-col.fw-flex > div.empty\:fw-hidden.fw-px-0.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex
+www.coupang.com##.delivery-notice-container
 www.coupang.com##.jikgu-promo
 www.coupang.com##[href^="/vp/products/8109253423"] > .ProductUnit_productInfo__1l0il > .fw-py-\[10px\].fw-gap-y-\[10px\].fw-flex-col.fw-flex > div.empty\:fw-hidden.fw-px-0.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex
 www.coupang.com##.limited-time-offer
 www.coupang.com##.fw-text-bluegray-900.fw-font-bold.fw-text-\[14px\].fw-mr-\[2px\].custom-oos
 www.coupang.com##.twc-items-center.twc-flex-wrap.twc-flex.original-price
+www.coupang.com##.final-price-title
 www.coupang.com##.twc-items-center.twc-mb-\[16px\].twc-flex.twc-text-\[\#e12705\].twc-rounded-\[4px\].twc-bg-\[\#fce9e6\].twc-p-\[18px_16px\]
-www.coupang.com##.ProductUnit_productInfo__1l0il > .fw-pt-\[10px\]
 www.coupang.com##.s1024\:fw-hidden.s768\:fw-flex.fw-justify-between.fw-items-center.fw-hidden.fw-mt-\[8px\]
 www.coupang.com##.twc-items-center.twc-gap-1.twc-flex.price-cashback-container
 www.coupang.com##[href^="/vp/products/8971282403"] > .ProductUnit_productInfo__1l0il > .fw-py-\[10px\].fw-gap-y-\[10px\].fw-flex-col.fw-flex
-www.coupang.com##.customer-feedback_feedbackWrapper__MToGQ
-www.coupang.com##.TextBadge_benefit__bkexk
 www.coupang.com##div.empty\:fw-hidden.fw-px-0.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex
 www.coupang.com##.main-today
 www.coupang.com##.gw-shortcuts
 www.coupang.com##.fw-mb-\[40px\].fw-m-auto.home-page > .fw-justify-center.fw-flex
+www.coupang.com##.fw-flex-none.fw-inline-block.fw-mr-\[25px\]
 www.coupang.com###wa-banners
+www.coupang.com##.report-error.twc-items-center.twc-flex.twc-pb-\[16px\].twc-pt-\[16px\]
 www.coupang.com##.conditional-benefits.twc-border-y-\[\#dfe3e8\].twc-border-y
 www.coupang.com##.twc-leading-\[16px\].twc-mt-\[3px\]
 www.coupang.com##.product-buy-header > .brand-info
+www.coupang.com##.twc-flex-wrap.twc-items-center.twc-flex.regular-pdd-container
 www.coupang.com##.fw-text-bluegray-600.fw-line-through.fw-text-\[12px\]\/\[14px\].custom-oos
+www.coupang.com##.fw-text-red-700.fw-break-all.fw-text-\[13px\]\/\[16px\].custom-oos
 www.coupang.com##.fw-bg-\[\#CB1400\].fw-translate-x-\[1px\].fw-text-white.fw-font-bold.fw-pl-\[6px\] > .fw-translate-y-\[1px\]
 www.coupang.com##.app-atf-redirect-nudge
 www.coupang.com##.twc-flex-col.twc-flex.twc-z-\[999\].twc-right-0.twc-left-0.twc-bottom-\[61px\].twc-fixed
@@ -2414,6 +2419,7 @@ www.coupang.com##.RankMark_rank5__dMan9
 www.coupang.com##.RankMark_rank7__2F_6B
 www.coupang.com##.RankMark_rank10__uI_bT
 www.coupang.com###coupang-banner
+www.coupang.com##.auto-search.popularity-words.headerPopupWords
 www.coupang.com##[href^="/vp/products/6310187662"] > .ProductUnit_productInfo__1l0il > .PriceArea_priceArea__NntJz > div.custom-oos > .fw-gap-y-\[1px\].fw-items-center.fw-flex-wrap.fw-flex.custom-oos > .fw-leading-\[20px\].fw-h-\[20px\].fw-text-\[14px\].fw-items-center.fw-inline-flex
 www.coupang.com##.twc-mt-\[16px\].active\:twc-text-\[\#346AFF\].desktop-hover\:twc-text-\[\#346AFF\].twc-underline.twc-text-bluegray-800.twc-text-\[13px\]\/\[16px\]
 www.coupang.com###srp-bottom-carousel-dco-container
@@ -2422,44 +2428,48 @@ www.coupang.com##[src="https://image.coupangcdn.com/image/coupang/rds/logo/xhdpi
 www.coupang.com##[src="https://image.coupangcdn.com/image/coupang/rds/logo/xxhdpi/logo_rocket_merchant_medium_v3_r3.png"]:style(filter: grayscale(100%) !important)
 www.coupang.com##[id^="sdp-ad-banner-position"]
 www.coupang.com##.sdp-ads
-www.coupang.com##[class^="ProductRating_productRating"]
 www.coupang.com##.review-atf
 www.coupang.com##.promotion-item-review
 www.coupang.com##.rl-item__review
 www.coupang.com##.item-rating
 www.coupang.com##[dco-data-parts^="STAR_RATING"]
 www.coupang.com##[dco-data-parts^="STAR_RATING"] > *
-www.coupang.com##.filter-function-bar-rating .filter-function-bar-asset
 www.coupang.com##div.twc-inline-flex:has(> div[aria-label] > svg:nth-of-type(5))
 www.coupang.com##div.twc-flex.twc-items-center:has(> div[style*="width: 68px"] > div.twc-bg-repeat-x)
-www.coupang.com##.sdp-review div:has(> i[class*="-star"])
-www.coupang.com##.sdp-review div:has(> i[class*="-star"]) + span
-www.coupang.com##.sdp-review .twc-grid:has([class*="FF9D5C"])
-www.coupang.com##a[data-navbar-value="review"]:style(font-size: 0 !important)
-www.coupang.com##a[data-navbar-value="review"]::before:style(content: "상품평" !important; font-size: 1rem !important)
 www.coupang.com##div:has(> img[src*="/social_proof_purchase/"] + p)
 www.coupang.com##a.prod-banner-link:has(.prod-banner-description):has-text(/쿠폰\s*할인\s*상품\s*보기/)
 www.coupang.com##:where(:root:not([data-darkreader-mode])) :is([class*="text-red-"],[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgba(211, 82, 0" i],[style*="color: rgb(203, 20, 0" i],.final-price-title,.promotion-badge,.discount-text,[class^="TextBadge_benefit"]):style(color: light-dark(#151515, #f5f5f5) !important)
 www.coupang.com##:root :is([class*="Price_priceValue__"],[class*="PriceArea_priceValue__"],[class*="UnitPrice_unitPrice__"],[class^="Coupon_leftBorder"] > strong,.price-amount:not(.original-price-amount),.final-price-amount,.final-unit-price,.sales-price,.unit-price,span.price,span.unitPrice,.rl-item__price,.rl-item__unit-price,.recommend-item__price,.promotion-item-price,.sc-widget__item__price,.prod-coupon-price,.option-table__popup__option-price,.option-table__popup__option-unit-price,.option-table__popup__option-price-label,.option-table-list__option-unit-price-label,[dco-data-parts="PRICING"]):style(color: light-dark(#000, #fff) !important)
 www.coupang.com##:root :is([translate],[class*="PriceArea_priceArea__"] *,[class*="Price_price__"] *,.price-container *,[dco-data-parts="PRICING"] *,strong.twc-font-bold,[class~="twc-text-[18px]/[22px]"],[class~="twc-text-[18px]/[22px]"] + [class~="twc-text-[12px]"],.twc-font-normal[class~="twc-text-[12px]"]):is(.fw-text-red-700,.twc-text-red-700,.twc-text-cou-red-700,[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgb(203, 20, 0" i]):style(color: light-dark(#000, #fff) !important)
 www.coupang.com##li.cmg-promotion-wing-banner
-www.coupang.com##li.gnb-menu-item:has(> a[href*="/mlp/web/mlp-landing-page"], > a[href*="/tenants/vendor-signup/"], img:is([alt="판매자특가"],[alt="와우회원할인"],[alt="기획전"],[alt="이달의신상"]))
-www.coupang.com##:where(:root:not([data-darkreader-mode])) #wa-category:style(background-color: #344a5c !important)
 www.coupang.com##:where(:root:not([data-darkreader-mode])) #wa-search-form:not(:focus-within):style(border-color: #74889b !important)
+www.coupang.com###srpKeywordTopBanner
+www.coupang.com###wa-sidebar.srp-sidebar:has(#wa-recent-view > .side-cart)
 www.coupang.com##:is(.srp-related-keywords,[class*="srp_relatedKeywords__"])
 www.coupang.com##li[class*="ProductUnit_productUnit"]:has(> a[href*="sourceType=srp_product_ads"])
-www.coupang.com##[class*="ImageBadge_coupick__"]
+www.coupang.com##:is([class*="ImageBadge_coupick__"],[class*="TextBadge_benefit__"],[class*="customer-feedback_feedbackWrapper__"])
+www.coupang.com##.filter-function-bar > div:has(.filter-function-bar-rating)
+www.coupang.com##[class*="ProductRating_productRating"]
+www.coupang.com##[class*="ProductUnit_productInfo__"] > :is(.fw-pt-\[10px\],[class*="DeliveryInfo_delivery__"],div:has(.fw-leading-\[15px\] > span))
+www.coupang.com##[class*="ProductUnit_productInfo__"] > .fw-gap-y-\[10px\].fw-py-\[10px\]:has(+ [class*="ProductUnit_productName"]):style(padding-block: 4px !important)
+www.coupang.com##[class*="PriceArea_priceArea__"] > .custom-oos > .fw-mt-\[4px\]:has-text(/와우\s*가입\s*쿠폰/)
 www.coupang.com##[id^="midCarousel"] > .cmg-dco-template
 www.coupang.com##.gw_promotion.carousel-widget-container
 www.coupang.com##.also-view
+www.coupang.com##.product-btf-container :is(.also-bought,#brandOtherProducts,.sdp-bottom-banner,.sc-item-list-widget)
+www.coupang.com##:is(.product-review,.sdp-review,#sdpReview,#prod-review-nav-link,.rating-count-txt,.rating-star-container,a[data-navbar-value="review"])
+www.coupang.com###navigation-tabs:has(> a[data-navbar-value="review"]) > a[data-navbar-value]:not([data-navbar-value="review"]):style(flex-grow: 1 !important)
+www.coupang.com##.seller-info > div:has-text(/^판매자\s*평가/)
+www.coupang.com##.prod-atf-contents > div:has(> strong:first-child):has-text(/^PC에서도 간편한 결제/)
+www.coupang.com##:is(.regular-shipping-fee-container,.price-cash-promotion-msg,.cashback-summary,.tab-selector__tab-sales-rank-badge,.option-table-list__option-price-label,.option-table-list__option-unit-price-label)
+www.coupang.com##.option-table-list > button:has-text(/^절약 금액 기준$/)
+www.coupang.com##.price-container-v2 .price-layout-container .twc-line-through
+www.coupang.com##.price-layout-normal > .twc-flex:has(> .twc-cursor-pointer):has-text(/^[\d,]+원\s*할인$/)
 www.coupang.com##:is([class*="ProductUnit_productName"],h1.product-title):style(word-break: keep-all !important; overflow-wrap: anywhere !important)
 www.coupang.com##h1.product-title:style(font-weight: 600 !important; margin-block-end: 8px !important)
 www.coupang.com##[class*="PriceArea_priceArea__"] div.custom-oos.fw-font-bold:has-text(/^\s*\d{1,3}%\s*$/)
 www.coupang.com##.option-table-list__nudges:has(> .option-table-nudges__item--most_purchased:only-child)
 www.coupang.com##:is([class*="PriceArea_priceArea__"] div.custom-oos.fw-font-bold > span:only-child,.price-container-v2 .price-layout-container .twc-text-nowrap:not(.twc-line-through),.option-table-list__option-price > span:not([class])):style(color: light-dark(#000, #fff) !important; font-variant-numeric: tabular-nums !important)
-www.coupang.com#@#.fw-leading-\[15px\] > span
-www.coupang.com#@#.twc-items-center.twc-flex.regular-shipping-fee-container
-www.coupang.com##:is([class*="ProductUnit_productInfo__"] .fw-leading-\[15px\],[class*="DeliveryInfo_delivery__"] > div) > span:style(color: light-dark(#20354a, #e3edf7) !important)
 
 ! www.daisomall.co.kr
 www.daisomall.co.kr##.header-location-panel
