@@ -2458,7 +2458,7 @@ www.coupang.com##.gw_promotion.carousel-widget-container
 www.coupang.com##.also-view
 www.coupang.com##.product-btf-container :is(.also-bought,#brandOtherProducts,.sdp-bottom-banner,.sc-item-list-widget)
 www.coupang.com##:is(.product-review,.sdp-review,#sdpReview,#prod-review-nav-link,.rating-count-txt,.rating-star-container,a[data-navbar-value="review"])
-www.coupang.com###navigation-tabs:has(> a[data-navbar-value="review"]) > a[data-navbar-value]:not([data-navbar-value="review"]):style(flex-grow: 1 !important)
+www.coupang.com###navigation-tabs:has(> a[data-navbar-value="review"]) > a[data-navbar-value]:not([data-navbar-value="review"]):style(flex-grow: 1 !important; min-width: max-content !important)
 www.coupang.com##.seller-info > div:has-text(/^판매자\s*평가/)
 www.coupang.com##.prod-atf-contents > div:has(> strong:first-child):has-text(/^PC에서도 간편한 결제/)
 www.coupang.com##:is(.regular-shipping-fee-container,.price-cash-promotion-msg,.cashback-summary,.tab-selector__tab-sales-rank-badge,.option-table-list__option-price-label,.option-table-list__option-unit-price-label)
