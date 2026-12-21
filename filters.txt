@@ -1983,41 +1983,6 @@ aladin.co.kr##input[name="SearchWord"]:style(background-image: none !important)
 
 ! brand.naver.com
 brand.naver.com##.Bn28UMOjDF
-brand.naver.com##._nlog_impression_element._nlog_click.ycCzQPwKU0
-brand.naver.com##div.vcontainer_item:has([data-shp-area="sprvsub.topreviewmore"])
-brand.naver.com##div.vcontainer_item:has([data-shp-area^="banner."])
-brand.naver.com##div.vcontainer_item:has([data-shp-area^="ait_cs."])
-brand.naver.com##div.vcontainer_item:has([data-shp-area^="live."])
-brand.naver.com##div.vcontainer_item:has-text(/^\s*(같이 둘러볼|함께 찾는|관련 숏클립)/)
-brand.naver.com###RECOMMEND
-brand.naver.com##li:has(> [data-shp-area="tab.select"]):has-text(/^추천$/)
-brand.naver.com##[data-shp-area="topi.hook"]
-brand.naver.com##.QIlniRPf0o
-brand.naver.com##div:has(> div > [data-shp-area="sprvsub.rvmore"])
-brand.naver.com##.ZsPUWVTk13
-brand.naver.com##div:not(#product-main-price-area, #product-main-price-area *):has(> div > div > [data-shp-area^="bnf."])
-brand.naver.com##div:has(> [data-shp-area="bnf.mypriceopen"])
-brand.naver.com##div:has(> [data-shp-area="bnf.mycpget"])
-brand.naver.com##span:has(> div > [data-shp-area="storh.subinfo"])
-brand.naver.com##:matches-path(/products/) li:has(> :is([data-shp-area="navi.best"],[data-shp-area="navi.live"],[data-shp-area="navi.foryou"],[data-shp-area="navi.story"],[data-shp-area="navi.rvevent"]))
-brand.naver.com##div:has(+ div > [data-shp-area="shi.nmdirecthome"])
-brand.naver.com##[data-shp-area="shi.nmdirecthome"] ~ span
-brand.naver.com##ul:has(> li > div > [data-shp-area="shi.gradeinfo"])
-brand.naver.com##div:has(> [data-shp-area="shi.grade"])
-brand.naver.com##div:has(> strong + div > div > [data-shp-area="sprvrpre.info"])
-brand.naver.com##.ukUOfezF6O
-brand.naver.com##[class*="_footer_footer_"]
-brand.naver.com##:where(:root:not([data-darkreader-mode])) :is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
-brand.naver.com##:where(:root:not([data-darkreader-mode])) .se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
-brand.naver.com##[class*="_product_review_score_badge_"]
-brand.naver.com##div[id^="price_"] :is(del,span:has(> span.blind:only-child))
-brand.naver.com##[data-shp-area="sprvrpre.review"] strong:has(> span.blind)
-brand.naver.com##div:has(> [data-shp-area="shi.news"])
-brand.naver.com##div:has(> [data-shp-area="shi.cpget"])
-brand.naver.com##div:has(> [data-shp-area="sprvsizestat.sizeselect"]) > div
-brand.naver.com##:where(:root:not([data-darkreader-mode])) div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
-brand.naver.com##:where(:root:not([data-darkreader-mode])) :is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-brand.naver.com##:where(:root:not([data-darkreader-mode])) :is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
 
 ! cart.coupang.com
 cart.coupang.com##.twc-border-rds-bluegray-200.twc-border-t.twc-pt-5.twc-mb-\[70px\].twc-mt-\[70px\].twc-relative.cart-recommendation-widget
@@ -2135,96 +2100,60 @@ read.amazon.co.jp##.in-toolbar.ios.kindle-app-banner
 
 ! search.shopping.naver.com
 search.shopping.naver.com##._footer_footer_area_sGI8C
-search.shopping.naver.com##.brandStorePromotionBanner_banner__PlDMt
-search.shopping.naver.com##li.composite_card_container:has(a[data-shp-contents-grp="ad"])
+search.shopping.naver.com##[class*="brandStorePromotionBanner_banner__"]
 
 ! shopping.naver.com
 shopping.naver.com##._footer_footer_area_sGI8C
-shopping.naver.com##.HomeRecommend_card_section__wq7NU
 shopping.naver.com##.homePageResponsive_quick_link__wK1Uw
 shopping.naver.com##.contentModuleWrapper_first_module__fJyqq.contentModuleWrapper_content_module_wrapper__hkIGi
-shopping.naver.com##.homeBannerResponsive_home_banner_responsive__6dEm3
-shopping.naver.com###\33 -TODAY_EVENT
 shopping.naver.com###\34 -NORMAL
 shopping.naver.com###\35 -CAROUSEL
 shopping.naver.com###\31 8-CAROUSEL
 shopping.naver.com###\31 6-CAROUSEL
-shopping.naver.com###\36 -TAG_FOR_YOU_ADVERTISE
-shopping.naver.com###\37 -N_PLUS_ADVERTISE
-shopping.naver.com###\38 -SUPER_PRICE
-shopping.naver.com###\31 0-TREND_SHOP
-shopping.naver.com###\31 9-BEST_RANKING
-shopping.naver.com###\31 1-LOW_INVOLVEMENT_PROMOTION
-shopping.naver.com###\31 2-SUPER_POINT
 shopping.naver.com###gnb_mail_menu > .gnb_ico_new
-shopping.naver.com##.MyDetailPageLayout_pc__KZBKG
-shopping.naver.com###\34 -AI_AGENT_CONVERSATION_SUGGESTION > .contentModuleWrapper_common_content_size__4vdwf
-shopping.naver.com##._appStarterBanner_app_starter_banner_157XZ
-shopping.naver.com###\34 -TODAY_EVENT > .contentModuleWrapper_common_content_size__4vdwf
-shopping.naver.com###\35 -AI_AGENT_CONVERSATION_SUGGESTION > .contentModuleWrapper_common_content_size__4vdwf
-shopping.naver.com##li.full_width_composite_card_container
-shopping.naver.com##li.composite_card_container:has(a[data-shp-contents-grp="prom"])
+shopping.naver.com##[class*="HomeRecommend_card_section__"]
+shopping.naver.com##[class*="homeBannerResponsive_home_banner_responsive__"]
+shopping.naver.com##[class*="_appStarterBanner_app_starter_banner_"]
+shopping.naver.com##[class*="contentModuleWrapper_content_module_wrapper__"]:is([id$="-TODAY_EVENT"],[id$="-AI_AGENT_CONVERSATION_SUGGESTION"],[id$="-TAG_FOR_YOU_ADVERTISE"],[id$="-N_PLUS_ADVERTISE"],[id$="-SUPER_PRICE"],[id$="-TREND_SHOP"],[id$="-BEST_RANKING"],[id$="-LOW_INVOLVEMENT_PROMOTION"],[id$="-SUPER_POINT"])
+shopping.naver.com##li.full_width_composite_card_container_no_contents
+shopping.naver.com##li.full_width_composite_card_container:has([class*="kurlyMembershipBanner_kurly_membership_banner__"])
+shopping.naver.com##li.composite_card_container:has(a[data-shp-contents-grp="ad"],a[data-shp-contents-grp="prom"],[data-shp-area="prod.adinfo"])
 shopping.naver.com##[class*="mallBadge_mall_badge__"]
 shopping.naver.com##[class*="priceTag_original_price__"]
 shopping.naver.com##[class*="priceTag_discount_ratio__"]
 shopping.naver.com##[class*="priceTag_lowest_price_badge__"]
-shopping.naver.com##[class*="priceTag_max_discounted_price_area__"]
-shopping.naver.com##[class*="productCardPrice_wrap_coupon__"]
-shopping.naver.com##[class*="productCardTitle_wrap_product_type__"]
 shopping.naver.com##[class*="accumulatedPoint_accumulated_point__"]
 shopping.naver.com##[class*="promotionTag_promotion_tag__"]
-shopping.naver.com##[class*="reviewStat_review_stat__"]
-shopping.naver.com##[class*="advertisementTooltipButton_"]
 shopping.naver.com##label span[class*="_hit_"]
 shopping.naver.com##[class*="_bubble_nudge_"]
 shopping.naver.com##[class*="aiAgentFloatingButton_"]
-shopping.naver.com##[class*="_footer_footer_"] > :not([class*="_footer_top_button_"])
-shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="priceTag_price_tag__"],[class*="_current_active_"],[class*="_image_type_"],[class*="_dockBar_active_"],[class*="_main_product_filter_item_mobile_"]) *:style(color: inherit !important)
-shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="_current_active_"],[class*="_dockBar_active_"]):style(color: inherit !important)
-shopping.naver.com##:is([class*="arrivalGuaranteeIcon_badge__"],[class*="deliveryBadge_delivery_badge__"],[class*="_gnbContent_title_"],svg[class*="_naverShoppingLogo_"],svg[class*="_searchInput_icon_"],[class*="_searchInput_button_ai_"],svg[class*="addressBox_map_icon__"],svg[class*="_dockBar_active_icon_"],label [class*="_image_area_"],label > img[class*="_image_"],[class*="_main_product_filter_item_mobile_"] :is(img,[class*="_wrap_image_type_"])):style(filter: grayscale(100%) !important)
+shopping.naver.com##[class*="productCardTitle_product_card_title__"]:style(word-break: keep-all !important; overflow-wrap: anywhere !important)
+shopping.naver.com##[class*="priceTag_price_area__"]:style(font-variant-numeric: tabular-nums !important)
+shopping.naver.com##:where(:root:not([data-darkreader-mode])) [class*="priceTag_price_area__"] > span:style(color: inherit !important)
+shopping.naver.com##:where(:root:not([data-darkreader-mode])) [data-shp-area="prod.priceinfo"] :is([class*="priceTag_number__"],[class*="priceTag_unit__"],[class*="priceTag_maximum_text__"]):style(color: inherit !important)
+shopping.naver.com##:is([class*="deliveryBadge_delivery_badge__"],[class*="reviewStat_star__"],svg[class*="_searchInput_icon_"],[class*="_searchInput_button_ai_"],svg[class*="addressBox_map_icon__"]):style(filter: grayscale(100%) !important)
 shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="_gnbSearch_inner_"],[class*="_searchInput_input_wrap_"]):style(border-color: rgba(128, 128, 128, 0.5) !important)
 
 ! smartstore.naver.com
-smartstore.naver.com##div.vcontainer_item > div > .mioadDTzyT.AGTCj12Ljz
 smartstore.naver.com##.Bn28UMOjDF
-smartstore.naver.com##.ZsPUWVTk13
-smartstore.naver.com##div.vcontainer_item:nth-of-type(3) > .z5iwQFcTgk.AGTCj12Ljz
 smartstore.naver.com##._nlog_impression_element._nlog_click.linkAnchor.BOdntSNsxn
-smartstore.naver.com##.Lo8QFwLCqp
-smartstore.naver.com##.cnTFERFqVk
-smartstore.naver.com##div.vcontainer_item:has([data-shp-area="sprvsub.topreviewmore"])
-smartstore.naver.com##div.vcontainer_item:has([data-shp-area^="banner."])
-smartstore.naver.com##div.vcontainer_item:has([data-shp-area^="ait_cs."])
-smartstore.naver.com##div.vcontainer_item:has([data-shp-area^="live."])
-smartstore.naver.com##div.vcontainer_item:has-text(/^\s*(같이 둘러볼|함께 찾는|관련 숏클립)/)
-smartstore.naver.com###RECOMMEND
-smartstore.naver.com##li:has(> [data-shp-area="tab.select"]):has-text(/^추천$/)
-smartstore.naver.com##[data-shp-area="topi.hook"]
-smartstore.naver.com##.QIlniRPf0o
-smartstore.naver.com##div:has(> div > [data-shp-area="sprvsub.rvmore"])
-smartstore.naver.com##div:not(#product-main-price-area, #product-main-price-area *):has(> div > div > [data-shp-area^="bnf."])
-smartstore.naver.com##div:has(> [data-shp-area="bnf.mypriceopen"])
-smartstore.naver.com##div:has(> [data-shp-area="bnf.mycpget"])
-smartstore.naver.com##span:has(> div > [data-shp-area="storh.subinfo"])
-smartstore.naver.com##:matches-path(/products/) div:has(> [data-shp-area="navi.more"])
-smartstore.naver.com##div:has(+ div > [data-shp-area="shi.nmdirecthome"])
-smartstore.naver.com##[data-shp-area="shi.nmdirecthome"] ~ span
-smartstore.naver.com##ul:has(> li > div > [data-shp-area="shi.gradeinfo"])
-smartstore.naver.com##div:has(> [data-shp-area="shi.grade"])
-smartstore.naver.com##div:has(> strong + div > div > [data-shp-area="sprvrpre.info"])
-smartstore.naver.com##.ukUOfezF6O
-smartstore.naver.com##[class*="_footer_footer_"]
-smartstore.naver.com##:where(:root:not([data-darkreader-mode])) :is(#product-main-price-area,[data-shp-area="grppd.row"],div:has(> [data-shp-area="ship.more"]),div:has(> div > div > [data-shp-area="pcs.buy"]),div:has(> [data-shp-area="caution.report"]),div[id^="price_"],div:has(> [data-shp-area="sprvsizestat.statmore"])) *:style(color: inherit !important)
-smartstore.naver.com##:where(:root:not([data-darkreader-mode])) .se-text-paragraph *:style(color: inherit !important; background-color: transparent !important)
-smartstore.naver.com##[class*="_product_review_score_badge_"]
-smartstore.naver.com##div[id^="price_"] :is(del,span:has(> span.blind:only-child))
-smartstore.naver.com##[data-shp-area="sprvrpre.review"] strong:has(> span.blind)
-smartstore.naver.com##div:has(> [data-shp-area="shi.news"])
-smartstore.naver.com##div:has(> [data-shp-area="shi.cpget"])
-smartstore.naver.com##div:has(> [data-shp-area="sprvsizestat.sizeselect"]) > div
-smartstore.naver.com##:where(:root:not([data-darkreader-mode])) div:has(> [data-shp-area="sprvsizestat.statmore"]) li > div > div:style(background-color: rgba(128, 128, 128, 0.6) !important)
-smartstore.naver.com##:where(:root:not([data-darkreader-mode])) :is([data-shp-area="pcs.buy"],[data-shp-area="pcs.gift"],[data-shp-area^="flo_l.buy"],[data-shp-area^="flo_l.gift"],[data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
-smartstore.naver.com##:where(:root:not([data-darkreader-mode])) :is(svg,[data-shp-area="storh.home"],[data-shp-area="GNB.storename"],div:has(> [data-shp-area="ship.more"]) span:has(> span.blind:only-child)):style(filter: grayscale(100%) !important)
+smartstore.naver.com,brand.naver.com##[data-shp-area="topbanner.npsban"]
+smartstore.naver.com,brand.naver.com##div.vcontainer_item:not([id]):has([data-shp-area^="banner."],[data-shp-area^="ait_cs."],[data-shp-area^="live."]):not(:has(#product-main-price-area))
+smartstore.naver.com,brand.naver.com###RECOMMEND
+smartstore.naver.com,brand.naver.com##li:has(> [data-shp-area="tab.select"]):has-text(/^추천$/)
+smartstore.naver.com,brand.naver.com##[data-shp-area="topi.hook"]
+smartstore.naver.com,brand.naver.com##[role="tabpanel"] > .QIlniRPf0o
+smartstore.naver.com,brand.naver.com###product-main-price-area .ZsPUWVTk13
+smartstore.naver.com,brand.naver.com###product-main-price-area ~ div:has(> div > div > [data-shp-area="bnf.memboxjoina"])
+smartstore.naver.com,brand.naver.com##span:has(> div > [data-shp-area="storh.subinfo"])
+smartstore.naver.com,brand.naver.com##:matches-path(/products/) li:has(> :is([data-shp-area="navi.live"],[data-shp-area="navi.foryou"],[data-shp-area="navi.story"],[data-shp-area="navi.rvevent"]))
+smartstore.naver.com,brand.naver.com###SELLER div:has(+ div > [data-shp-area="shi.nmdirecthome"])
+smartstore.naver.com,brand.naver.com###SELLER ul:has(> li > div > [data-shp-area="shi.gradeinfo"])
+smartstore.naver.com,brand.naver.com###SELLER div:has(> [data-shp-area="shi.grade"])
+smartstore.naver.com,brand.naver.com##.DETAIL ._copyable > h3:style(word-break: keep-all !important; overflow-wrap: anywhere !important)
+smartstore.naver.com,brand.naver.com##:is(#product-main-price-area,[data-shp-area="grppd.row"] strong):style(font-variant-numeric: tabular-nums !important)
+smartstore.naver.com,brand.naver.com##:where(:root:not([data-darkreader-mode])) #product-main-price-area span:has(> span.blind + span):style(color: inherit !important)
+smartstore.naver.com,brand.naver.com##:is([data-shp-area="shi.recdfeed"],[data-shp-area="storh.sub"]):style(filter: grayscale(100%) !important)
 
 ! ssl.yes24.com
 ssl.yes24.com###yesFixCorner
@@ -2424,23 +2353,14 @@ www.coupang.com##.fw-mb-\[40px\].fw-m-auto.home-page
 www.coupang.com##.s1100\:\!fw-pr-\[0px\].s1100\:\!fw-justify-center.fw-pr-\[50px\].fw-justify-normal.banner-middle
 www.coupang.com##.footer-layer4
 www.coupang.com###wa-footer
-www.coupang.com##li.cmg-promotion-wing-banner:nth-of-type(2)
-www.coupang.com##.s1024\:fw-w-\[110px\].s1024\:fw-h-\[119px\].rlux\:fw-bg-\[\#131516\].fw-bg-\[\#346aff\].fw-justify-center.fw-items-center.fw-flex-col.fw-cursor-pointer.fw-w-\[48px\].fw-h-\[48px\].fw-flex.fw-relative
 www.coupang.com##.fw-text-\[11px\].fw-w-full.fw-m-auto > .s600\:fw-block.fw-hidden
-www.coupang.com##.s1024\:fw-flex.fw-justify-between.fw-items-center.fw-hidden.fw-mt-\[8px\]
 www.coupang.com##.s600\:fw-block.fw-hidden > [href^="https://wing.coupang.com/tenants/vendor-signup/signup"]
 www.coupang.com##.banner-link
 www.coupang.com##.view-logged.impression-logged > .fw-w-full
-www.coupang.com##.twc-mx-auto.twc-my-0.twc-max-w-\[1020px\].also-view
-www.coupang.com###midCarousel3 > .cmg-dco-template
-www.coupang.com##.seven-items-promotion.gw_promotion.carousel-widget-container
-www.coupang.com###midCarousel2 > .cmg-dco-template
-www.coupang.com##.twc-pt-\[10px\].product-btf-container > .full-width.personalizedGW > .gw_promotion.carousel-widget-container
 www.coupang.com##.align-items-center.twc-flex.product-sticky-banner-container
 www.coupang.com##.promotion-banner
 www.coupang.com##.also-viewed
 www.coupang.com##.lg\:twc-mb-\[40px\].lg\:twc-mt-\[40px\].twc-gap-\[12px\].twc-self-stretch.twc-flex-col.twc-flex
-www.coupang.com##.srp_relatedKeywords__DJiuK
 www.coupang.com##.fw-whitespace-pre-wrap.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex
 www.coupang.com##.fw-py-\[2\.5px\].fw-px-\[6px\].fw-max-w-full.fw-rounded.fw-bg-bluegray-100.fw-text-xs.fw-text-bluegray-900.fw-gap-1.fw-items-center.fw-inline-flex
 www.coupang.com##.fw-leading-\[20px\].fw-h-\[20px\].fw-text-\[14px\].fw-items-center.fw-inline-flex
@@ -2450,7 +2370,6 @@ www.coupang.com##.twc-gap-11.twc-flex
 www.coupang.com##.fw-overflow-hidden.fw-flex-col.fw-flex-1.fw-flex.fw-mt-\[20px\] > .fw-mb-\[20px\]
 www.coupang.com##.RankMark_rank3__YJp03
 www.coupang.com##.RankMark_rank4__JRLlV
-www.coupang.com##.fw-pr-\[16px\].fw-flex-1 > .fw-pt-\[5px\].fw-pl-\[10px\].srp-related-keywords
 www.coupang.com##.RankMark_rank2__hhd7p
 www.coupang.com##.fw-top-\[-4px\].fw-right-\[-4px\]
 www.coupang.com##.md\:twc-mb-\[12px\].twc-mb-\[10px\]
@@ -2474,17 +2393,12 @@ www.coupang.com##.ProductUnit_productInfo__1l0il > .fw-pt-\[10px\]
 www.coupang.com##.s1024\:fw-hidden.s768\:fw-flex.fw-justify-between.fw-items-center.fw-hidden.fw-mt-\[8px\]
 www.coupang.com##.twc-items-center.twc-gap-1.twc-flex.price-cashback-container
 www.coupang.com##[href^="/vp/products/8971282403"] > .ProductUnit_productInfo__1l0il > .fw-py-\[10px\].fw-gap-y-\[10px\].fw-flex-col.fw-flex
-www.coupang.com##[href^="/vp/products/8973299802"] > .ProductUnit_productInfo__1l0il > .PriceArea_priceArea__NntJz > .custom-oos > .fw-gap-y-\[1px\].fw-items-center.fw-flex-wrap.fw-flex.custom-oos > .fw-text-bluegray-900.fw-text-\[12px\]\/\[15px\].custom-oos
-www.coupang.com##.todays-sale > .gw_promotion.carousel-widget-container
 www.coupang.com##.customer-feedback_feedbackWrapper__MToGQ
 www.coupang.com##.TextBadge_benefit__bkexk
 www.coupang.com##div.empty\:fw-hidden.fw-px-0.fw-items-center.fw-gap-\[4px\].fw-flex-wrap.fw-flex
 www.coupang.com##.main-today
 www.coupang.com##.gw-shortcuts
 www.coupang.com##.fw-mb-\[40px\].fw-m-auto.home-page > .fw-justify-center.fw-flex
-www.coupang.com##.swiper-wrapper
-www.coupang.com##.s600\:fw-hidden.fw-pt-\[5px\].fw-pl-\[10px\].fw-whitespace-nowrap.fw-overflow-auto.fw-block.srp-related-keywords
-www.coupang.com##.fw-flex-none.fw-inline-block.fw-mr-\[25px\]
 www.coupang.com###wa-banners
 www.coupang.com##.conditional-benefits.twc-border-y-\[\#dfe3e8\].twc-border-y
 www.coupang.com##.twc-leading-\[16px\].twc-mt-\[3px\]
@@ -2500,17 +2414,12 @@ www.coupang.com##.RankMark_rank5__dMan9
 www.coupang.com##.RankMark_rank7__2F_6B
 www.coupang.com##.RankMark_rank10__uI_bT
 www.coupang.com###coupang-banner
-www.coupang.com##[href^="/vp/products/6310187662"] > .ProductUnit_productInfo__1l0il > .PriceArea_priceArea__NntJz > .fw-gap-y-\[1px\].fw-gap-x-\[4px\].fw-items-center.fw-flex-wrap.fw-flex.fw-mb-\[1px\].custom-oos
 www.coupang.com##[href^="/vp/products/6310187662"] > .ProductUnit_productInfo__1l0il > .PriceArea_priceArea__NntJz > div.custom-oos > .fw-gap-y-\[1px\].fw-items-center.fw-flex-wrap.fw-flex.custom-oos > .fw-leading-\[20px\].fw-h-\[20px\].fw-text-\[14px\].fw-items-center.fw-inline-flex
-www.coupang.com##.ImageBadge_coupick__0i8UV
 www.coupang.com##.twc-mt-\[16px\].active\:twc-text-\[\#346AFF\].desktop-hover\:twc-text-\[\#346AFF\].twc-underline.twc-text-bluegray-800.twc-text-\[13px\]\/\[16px\]
-www.coupang.com##li[class^="ProductUnit_productUnit"]:has(> a[href*="sourceType=srp_product_ads"])
 www.coupang.com###srp-bottom-carousel-dco-container
 www.coupang.com##[src="https://image.coupangcdn.com/image/coupang/rds/logo/xxxhdpi/logo_rocket_filter_medium.png"]:style(filter: grayscale(100%) !important)
 www.coupang.com##[src="https://image.coupangcdn.com/image/coupang/rds/logo/xhdpi/logo_rocket_merchant_medium_v3_r3.png"]:style(filter: grayscale(100%) !important)
 www.coupang.com##[src="https://image.coupangcdn.com/image/coupang/rds/logo/xxhdpi/logo_rocket_merchant_medium_v3_r3.png"]:style(filter: grayscale(100%) !important)
-www.coupang.com##.DeliveryInfo_delivery__c7z4P > div > span:style(filter: grayscale(100%) !important)
-www.coupang.com##.fw-leading-\[15px\] > span:style(filter: grayscale(100%) !important)
 www.coupang.com##[id^="sdp-ad-banner-position"]
 www.coupang.com##.sdp-ads
 www.coupang.com##[class^="ProductRating_productRating"]
@@ -2533,6 +2442,24 @@ www.coupang.com##a.prod-banner-link:has(.prod-banner-description):has-text(/쿠�
 www.coupang.com##:where(:root:not([data-darkreader-mode])) :is([class*="text-red-"],[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgba(211, 82, 0" i],[style*="color: rgb(203, 20, 0" i],.final-price-title,.promotion-badge,.discount-text,[class^="TextBadge_benefit"]):style(color: light-dark(#151515, #f5f5f5) !important)
 www.coupang.com##:root :is([class*="Price_priceValue__"],[class*="PriceArea_priceValue__"],[class*="UnitPrice_unitPrice__"],[class^="Coupon_leftBorder"] > strong,.price-amount:not(.original-price-amount),.final-price-amount,.final-unit-price,.sales-price,.unit-price,span.price,span.unitPrice,.rl-item__price,.rl-item__unit-price,.recommend-item__price,.promotion-item-price,.sc-widget__item__price,.prod-coupon-price,.option-table__popup__option-price,.option-table__popup__option-unit-price,.option-table__popup__option-price-label,.option-table-list__option-unit-price-label,[dco-data-parts="PRICING"]):style(color: light-dark(#000, #fff) !important)
 www.coupang.com##:root :is([translate],[class*="PriceArea_priceArea__"] *,[class*="Price_price__"] *,.price-container *,[dco-data-parts="PRICING"] *,strong.twc-font-bold,[class~="twc-text-[18px]/[22px]"],[class~="twc-text-[18px]/[22px]"] + [class~="twc-text-[12px]"],.twc-font-normal[class~="twc-text-[12px]"]):is(.fw-text-red-700,.twc-text-red-700,.twc-text-cou-red-700,[class*="text-[#cb1400]" i],[class*="text-[#d35200]" i],[style*="color: rgba(203, 20, 0" i],[style*="color: rgb(203, 20, 0" i]):style(color: light-dark(#000, #fff) !important)
+www.coupang.com##li.cmg-promotion-wing-banner
+www.coupang.com##li.gnb-menu-item:has(> a[href*="/mlp/web/mlp-landing-page"], > a[href*="/tenants/vendor-signup/"], img:is([alt="판매자특가"],[alt="와우회원할인"],[alt="기획전"],[alt="이달의신상"]))
+www.coupang.com##:where(:root:not([data-darkreader-mode])) #wa-category:style(background-color: #344a5c !important)
+www.coupang.com##:where(:root:not([data-darkreader-mode])) #wa-search-form:not(:focus-within):style(border-color: #74889b !important)
+www.coupang.com##:is(.srp-related-keywords,[class*="srp_relatedKeywords__"])
+www.coupang.com##li[class*="ProductUnit_productUnit"]:has(> a[href*="sourceType=srp_product_ads"])
+www.coupang.com##[class*="ImageBadge_coupick__"]
+www.coupang.com##[id^="midCarousel"] > .cmg-dco-template
+www.coupang.com##.gw_promotion.carousel-widget-container
+www.coupang.com##.also-view
+www.coupang.com##:is([class*="ProductUnit_productName"],h1.product-title):style(word-break: keep-all !important; overflow-wrap: anywhere !important)
+www.coupang.com##h1.product-title:style(font-weight: 600 !important; margin-block-end: 8px !important)
+www.coupang.com##[class*="PriceArea_priceArea__"] div.custom-oos.fw-font-bold:has-text(/^\s*\d{1,3}%\s*$/)
+www.coupang.com##.option-table-list__nudges:has(> .option-table-nudges__item--most_purchased:only-child)
+www.coupang.com##:is([class*="PriceArea_priceArea__"] div.custom-oos.fw-font-bold > span:only-child,.price-container-v2 .price-layout-container .twc-text-nowrap:not(.twc-line-through),.option-table-list__option-price > span:not([class])):style(color: light-dark(#000, #fff) !important; font-variant-numeric: tabular-nums !important)
+www.coupang.com#@#.fw-leading-\[15px\] > span
+www.coupang.com#@#.twc-items-center.twc-flex.regular-shipping-fee-container
+www.coupang.com##:is([class*="ProductUnit_productInfo__"] .fw-leading-\[15px\],[class*="DeliveryInfo_delivery__"] > div) > span:style(color: light-dark(#20354a, #e3edf7) !important)
 
 ! www.daisomall.co.kr
 www.daisomall.co.kr##.header-location-panel
@@ -2612,35 +2539,33 @@ msearch.shopping.naver.com##[class*="product_brand_store__"]
 msearch.shopping.naver.com##[class*="product_thumb_badge__"]
 msearch.shopping.naver.com##del[class*="product_org_price__"]
 msearch.shopping.naver.com##[class*="product_rate__"]
-msearch.shopping.naver.com##[class*="product_info_count__"]
-msearch.shopping.naver.com##:is([class*="product_icon_public__"],[class*="product_icon_talk__"],[class*="product_icon_npay__"])
-msearch.shopping.naver.com##[class*="expandList_info_sub_list__"] > dl:has-text(/^(포인트|배송혜택)/)
-msearch.shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="product_seller__"],[class*="product_price_delivery_fee__"],[class*="product_discount_price_info__"],[class*="expandList_info__"],[class*="product_fast_delivery__"],[class*="expandList_point__"],[class*="fastDeliveryFilter_text__"],[class*="paginator_active__"]):style(color: inherit !important)
+msearch.shopping.naver.com##[class*="expandList_info_sub_list__"] > dl:has-text(/^포인트/)
+msearch.shopping.naver.com##[class*="product_info_tit__"]:style(word-break: keep-all !important; overflow-wrap: anywhere !important)
+msearch.shopping.naver.com##[class*="product_immediate_price__"] > strong:style(font-variant-numeric: tabular-nums !important)
+msearch.shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="product_seller__"],[class*="product_price_delivery_fee__"],[class*="product_discount_price_info__"],[class*="expandList_info__"],[class*="product_fast_delivery__"],[class*="expandList_point__"]):style(color: inherit !important)
 msearch.shopping.naver.com##:where(:root:not([data-darkreader-mode])) :is([class*="product_seller__"],[class*="product_price_delivery_fee__"],[class*="product_discount_price_info__"]) *:style(color: inherit !important)
 msearch.shopping.naver.com##:is([class*="fastDeliveryFilter_icon__"],svg[class*="fastDeliveryFilter_svg_"],svg[class*="nDeliveryInfo_svg_"],svg[class*="subFilter_svg_"]):style(filter: grayscale(100%) !important)
 
 ! www.musinsa.com
-www.musinsa.com##:is(aside[class*="_encourage-renewal_"], aside#commonLayoutFab, #top-event-banner, [class^="TopEventBanner__"], [class^="PurchaseNudging__"], [class^="ReviewKingBannerNotice__"], [class^="StoreBanner__"], a[class^="DisplayCampaign__"], [class^="UIRelationKeyword_"], [class^="Benefits__"])
-www.musinsa.com##:is([class*="_footer-data_"], [class^="footer_footer-data__"], footer)
-www.musinsa.com##[class*="GoodsItem-"][class*="__Po-"]
-www.musinsa.com##[class*="GoodsItem-"][class*="__Zo-"]
-www.musinsa.com##[class^="Price__DiscountWrap-"]
-www.musinsa.com##[class^="Price__RadarLabelWrap-"]
-www.musinsa.com##[class^="Price__PriceTitle-"] > span:has-text(/^\d{1,2}%$/)
-www.musinsa.com##[class^="Price__PriceTotal-"] span:has-text(/^\d{1,2}%$/)
-www.musinsa.com##[class*="GoodsItem-"] span:has-text(/^\d{1,2}%$|^쿠폰$|^결산 빅세일$|^최저가|^타임특가$/)
-www.musinsa.com##[class*="GoodsItem-"] span:has-text(/^\d[\d,]*$/):upward(1):has(svg)
-www.musinsa.com##[class^="TitleWrap__Wrap-"] span:has-text(/결산 빅세일|최저가|타임특가/)
-www.musinsa.com##[class^="FixedArea__"] div:has(> span:has-text(/결산 빅세일/))
-www.musinsa.com##[class^="TotalWrap__Inner-"] div:has(> span:has-text(/결산 빅세일/))
-www.musinsa.com##a:has-text(/첫 구매.*쿠폰/)
-www.musinsa.com##span.inline:has-text(/^쿠폰$/)
-www.musinsa.com##[class^="TotalWrap__Inner-"] a:has-text(/쿠폰/)
-www.musinsa.com##:where(:root:not([data-darkreader-mode])) [class*="GoodsItem-"] :is(span, a, p, div):style(color: inherit !important)
-www.musinsa.com##:where(:root:not([data-darkreader-mode])) :is([class^="Price__"], [class^="TitleInfoArea__"]) :is(span, a, p, div):style(color: inherit !important)
-www.musinsa.com##:where(:root:not([data-darkreader-mode])) span.cursor-pointer.relative span[class*="bg-"]:style(background-color: rgba(128, 128, 128, 0.5) !important)
-www.musinsa.com##:where(:root:not([data-darkreader-mode])) [class^="TitleWrap__Wrap-"] [class*="bg-"]:style(background-color: transparent !important)
-www.musinsa.com##svg[class*="star"], svg[class*="heart"], svg[class*="like"]:style(filter: grayscale(100%) !important)
+www.musinsa.com##:is(aside[class*="_encourage-renewal_"], #top-event-banner, [class^="TopEventBanner__"], #commonLayoutGnb [class*="_gnb__tooltip_"], [class^="Searchbar__PlaceholderOverlay-"], [class^="UIRelationKeyword__Wrap-"], #commonSearchHome .search-home-main-content)
+www.musinsa.com###commonSearchHome .search-home-main-wrap:style(min-height: 0 !important)
+www.musinsa.com##[class^="TabItem__"]:has(> a[data-section-name="main_navi"]:is([href*="/campaign/"], [href*="/brand_ad"]))
+www.musinsa.com##[class^="RecommendPage__Wrap-"] :is([class^="UIBannerMain__Wrap-"], [class^="UIBannerPromotion__ClosableContainer-"], [class^="UIQuickMenuHighlight__Wrap-"], [class^="UIBannerBigPromotion__Anchor-"])
+www.musinsa.com##[class^="UIQuickMenuPcNewDesign__Wrap-"] a:is([href*="/campaign/"], [href*="/content/"], [href*="/events/"], [href*="/onboarding/event/"], [href*="/mypage/recap"], [href*="/search/goods"][href*="isLowestPrice=true"], [href*="/order/information/"], [href*="/main/musinsa/sale"])
+www.musinsa.com##:where(:root:not([data-darkreader-mode])) section[class^="UICarouselDynamicTabContainer__Wrap-"]:has(button[data-section-name="main_campaign"]):style(background-color: #26343e !important)
+www.musinsa.com##:where(:root:not([data-darkreader-mode])) button[data-section-name="main_campaign"] [class*="UIBrandButton__BrandTabText-"].text-black:style(color: #26343e !important)
+www.musinsa.com##[class^="UIRecommendSection__Wrap-"]:has(> [data-section-name="goods_29cm"])
+www.musinsa.com##:is([class^="PurchaseNudging__"], [class^="ReviewKingBannerNotice__Wrapper-"], [class^="EventBanner__EventBannerWrap-"], [class^="StoreBanner__"], a[class^="DisplayCampaign__"], [class^="Price__RadarLabelWrap-"], [class^="SimilarGoodsButton__Button-"], [class^="ImageTagProducts__Container-"])
+www.musinsa.com##[data-testid="mds-expose-info-banner"]:has([data-button-id="logout_info"])
+www.musinsa.com##[class^="FixedArea__Inner-"] > div:has(> [data-content-id="payment_bnf"]:last-child)
+www.musinsa.com##[class^="TitleWrap__Wrap-"] [class^="Ranking__Wrap-"]
+www.musinsa.com##dl[class^="Layout__Wrap-"] > [class^="Layout__Box-"] > dt:has-text(/^(조회수|누적판매|월간 랭킹)$/):upward(1)
+www.musinsa.com##:is([class*="GoodsItem-"], [class^="TitleWrap__Wrap-"], [class*="UIProductCarousel__InfoItem-"]) [data-mds="Label"]:has-text(/^(결산 빅세일|최저가 도전|타임특가|쿠폰)$/)
+www.musinsa.com##:is([class*="Price__DiscountRate-"], [class^="UIProductCarousel__Price-"] > span.text-red:has(~ span), [class^="UIProductCarousel__Price-"] > span.text-red + div:empty, [class*="GoodsItem-"] > span.text-red:has(+ span[data-mds="Typography"]))
+www.musinsa.com##[class*="GoodsItem-"] > div:has(> svg + span.text-red:only-of-type)
+www.musinsa.com##:is([class*="Price__CalculatedPrice-"], [class^="UIProductCarousel__Price-"] > span:last-child, [class*="GoodsItem-"] a[data-item-id] + div > span[data-mds="Typography"]:last-child):style(color: light-dark(#19232b, #edf2f5) !important; font-weight: 600 !important; font-variant-numeric: tabular-nums !important)
+www.musinsa.com##:is([class^="GoodsName__Wrap-"] > span, [class*="GoodsItem-"] a[data-item-id] > span[data-mds="Typography"], [class*="UIProductCarousel__InfoItem-"] a[href*="/products/"] > p):style(color: light-dark(#34414a, #d6dfe4) !important; word-break: keep-all !important; overflow-wrap: anywhere !important)
+www.musinsa.com##:is([class^="Price__DiscountWrap-"] > span.text-gray-500, [class^="UIProductCarousel__Group-"] > p, [class*="GoodsItem-"] span.text-yellow, [data-button-id="goods_option"] button > span.text-gray-500):style(color: light-dark(#596570, #b1bdc6) !important)
 
 ! search.11st.co.kr
 search.11st.co.kr##:is(div.search_section_inner, nav.c-pagination-slider):style(overflow-x: clip !important)
@@ -2771,6 +2696,34 @@ www.auction.co.kr###body > .hp_bot_ad > .chance_ad
 ! www.kurly.com
 www.kurly.com##div[data-ready]:has(> div > .lacms-popup-style-boundary a[href^="https://event.kurly.com/lego/event/"][href$="/join/coupon"])
 
+! kream.co.kr
+kream.co.kr##.home-sd-screen > .layout_list_vertical > .slider-card
+kream.co.kr##.home-tab-list-item:has(> a[href*="tab=home_special_"])
+kream.co.kr##header .gnb_link.badge::after, .home-tab-list-item .tab.updated .tab_name::after, button.btn-category.show-dot::after, a.link:is([href="/"],[href="/social"]) .icon.badge::after
+kream.co.kr##.home-sd-screen .layout_grid_carousel:has(> .shortcut[href^="/categories/"]) > .shortcut:is([href^="/content/"],[href^="/exhibitions/"])
+kream.co.kr##.home-sd-screen .layout_grid_carousel:has(> .shortcut[href^="/categories/"]):has(> .shortcut[href^="/content/"]):style(grid-template-rows: auto !important; grid-template-columns: none !important; grid-auto-columns: minmax(min(112px, 22vw), 1fr) !important; width: 100% !important)
+kream.co.kr##.home-sd-screen > .layout_list_vertical > .layout_list_vertical > .text_header:has-text(/^(?:가장 핫한 트렌드|추천 브랜드|.*회원님 맞춤 상품|나를 위한 맞춤 (?:브랜드|카테고리)|요즘 트렌드\? 이걸로 끝(?:더보기)?)$/):upward(1)
+kream.co.kr##.layer_search :is(.search_card_items:has(.shortcut_collection,.ranking),.suggest_wrap)
+kream.co.kr##.layer_search > .layer_container:style(height: auto !important; max-height: 100dvh !important; overflow-y: auto !important)
+kream.co.kr##.layer_search .search_content_wrap:style(height: auto !important)
+kream.co.kr##.search-screen .sd-layout-grid > .layout_list_vertical > .layout_grid_carousel_wrapper:has(.shortcut)
+kream.co.kr##.search-screen .sd-layout-grid > .layout_list_vertical > .layout_grid_carousel_wrapper:has(.shortcut) + .divider_horizontal
+kream.co.kr##.search-screen .layout-grid-equal > a.product_card:is([href^="/content/"],[data-sdui-id^="used_feed_banner/"])
+kream.co.kr##.search-screen a.product_card[href^="/products/"] .layout-list-horizontal-not-equal > .layout_list_vertical > .text_body > .text-element.clamp-pc:not(.semibold):style(font-size: 13px !important; line-height: 1.4 !important; word-break: keep-all !important; overflow-wrap: anywhere !important; -webkit-line-clamp: 2 !important)
+kream.co.kr##.search-screen a.product_card[href^="/products/"] .price-info-container .label-container > .text_body:not(.label-2-item) > .text-element:style(font-size: 14px !important; line-height: 1.4 !important; font-variant-numeric: tabular-nums !important)
+kream.co.kr##:where(:root:not([data-darkreader-mode])) .search-screen a.product_card[href^="/products/"] .layout_flow_box > .text_body:not(.flex-shrink-0) > .text-element:style(color: light-dark(#566576, #bdc9d8) !important)
+kream.co.kr##:where(:root:not([data-darkreader-mode])) .search-screen a.product_card[href^="/products/"] .layout_flow_box > .text_body.flex-shrink-0 .text-element.bold:style(color: light-dark(#255647, #a5cfbf) !important)
+kream.co.kr##:is(.search-screen a.product_card[href^="/products/"] .price-info-container,[data-sdui-id="product_detail-product"]) .label-container > .label-2-item:has-text(/^\s*\d{1,3}%\s*$/)
+kream.co.kr##.product-detail-container .product-image-container .popup-badges > .nudge-container
+kream.co.kr##.product-detail-container [data-sdui-id="product_detail-product"] ~ .layout_flow_box:has-text(/급상승|\d+위|놓치면 손해|위클리 드랍/)
+kream.co.kr##.product-detail-container a.image_body[href^="/content/"]:has(+ .transaction_history_summary)
+kream.co.kr##.product-detail-container .layout_list_vertical > .text_body:has(+ .layout-grid-equal):has-text(/^관련 기획전$/):upward(1)
+kream.co.kr##.product-detail-container [data-sdui-id^="related_recommended_items_"]
+kream.co.kr##.product-detail-container [data-sdui-id="product_detail-recommend"]
+kream.co.kr##.product-detail-container .sd-layout-grid > .layout_list_vertical:has(> [data-sdui-id="product_detail-recommend"]) + .layout-grid-equal
+kream.co.kr##.product-detail-container .product-tabbar__item:has-text(/^추천$/)
+kream.co.kr##.product-detail-container :is([data-sdui-id="product_detail-product"],.transaction_history_summary):style(font-variant-numeric: tabular-nums !important)
+
 ! enuri.com
 www.enuri.com##section.homemain-toast
 www.enuri.com##.danawa-finance:has(.finance-card__link[href*="danawafinance.com"])
@@ -2792,26 +2745,23 @@ m.youtube.com##:matches-path(/^\/results\?|^\/results$/) div#video-preview-porta
 m.youtube.com##:matches-path(/^\/results\?|^\/results$/) .YtmCompactChannelRendererHostMediaItemSubhead > div.YtmCompactMediaItemByline + div.YtmCompactMediaItemByline:has-text(/^\s*(?:구독자\s*[\d.,]+(?:\s*[천만억])?\s*명|[\d.,]+(?:\s*[KMB])?\s+subscribers?)\s*$/i)
 
 ! www.coupangplay.com
-www.coupangplay.com##div.FeedRow_feedContainer__9UeTH:nth-of-type(1)
-www.coupangplay.com##div.FeedRow_feedContainer__9UeTH:nth-of-type(6)
+www.coupangplay.com##:matches-path(/^\/$|^\/\?|^\/ko\/?$|^\/ko\/?\?|^\/en\/?$|^\/en\/?\?/) main[class*="PreLoginPageV2_main__"] > :is([class*="PreLoginSectionHero_container__"],[class*="PreLoginSectionBenefit_container__"],[class*="PreLoginSectionLive_container__"],[class*="PreLoginSectionContentPass_container__"])
+www.coupangplay.com##:matches-path(/^\/$|^\/\?|^\/ko\/?$|^\/ko\/?\?|^\/en\/?$|^\/en\/?\?/) [class*="PreLoginPageV2_container__"] > nav[class*="PreLoginNavbar_container__"]:style(position: sticky !important; width: 100% !important)
+www.coupangplay.com##:matches-path(/^\/(?:(?:ko|en)\/)?home(?:-st)?\/?(?:\?|$)/) div[data-cy="feedRow"]:is([class*="FeedRow_firstHeroRow__"],:has([data-cy="revampedHeroContainer"],[data-cy="sports-sports-hero-swiper-wrapper"],[data-cy="banner"],[data-cy="multi-menu-rail-wrapper"],[data-cy="wow-benefit-collection-rail-wrapper"],[data-cy="carousel_personalized"],[data-cy="carousel_titleRails"],[class^="ChannelB_container__"],[class^="Collection_container__"])):not(:has([data-cy="carousel_continueWatching"],[data-cy="carousel_myList"],[data-cy="carousel_topTitles"],h1.top-titles))
+www.coupangplay.com##:matches-path(/^\/(?:(?:ko|en)\/)?home(?:-st)?\/?(?:\?|$)/) div:has(> div[data-cy="feedRow"][class*="FeedRow_firstHeroRow__"]):style(padding-top: 72px !important)
 
 ! www.netflix.com
-www.netflix.com###eyJwYWdlSWQiOiJQU18yZjFjMjdiMC0wODlmLTQ5MWUtOWJhYy1lMzhhOThjOGE3OTZfTDFfTjQiLCJzZWN0aW9uSWQiOiI5MGNkNWFkZi1jNzRkLTQ3Y2MtOTI0OS0wOTJlOTU1YzBlOTEiLCJpZHgiOi05OTl9
-www.netflix.com###eyJwYWdlSWQiOiJQU18yZjFjMjdiMC0wODlmLTQ5MWUtOWJhYy1lMzhhOThjOGE3OTZfTDFfTjQiLCJzZWN0aW9uSWQiOiIxNzc3MWVlYi03ZTI0LTQ0MDUtODhiOC1kZDZjM2ZhYjA5MDAiLCJpZHgiOi05OTl9
-www.netflix.com###eyJwYWdlSWQiOiJQU18yZjFjMjdiMC0wODlmLTQ5MWUtOWJhYy1lMzhhOThjOGE3OTZfTDFfTjQiLCJzZWN0aW9uSWQiOiIyNWI1ZTY4OC01MWZiLTQ2MjYtOTJjMy0yODViYWNhNTcwYzIiLCJpZHgiOi05OTl9
-www.netflix.com###eyJwYWdlSWQiOiJQU18yZjFjMjdiMC0wODlmLTQ5MWUtOWJhYy1lMzhhOThjOGE3OTZfTDFfTjQiLCJzZWN0aW9uSWQiOiI4ZGY0MjFhMC0wM2Y4LTQxOWItYjE4NS05NzIxYzMyZWM0M2QiLCJpZHgiOi05OTl9
-www.netflix.com###eyJwYWdlSWQiOiJQU18yZjFjMjdiMC0wODlmLTQ5MWUtOWJhYy1lMzhhOThjOGE3OTZfTDFfTjQiLCJzZWN0aW9uSWQiOiJlODU5YWZlOS0yNThlLTRiYjItOTJkZS0wYmE0MzgyMWE3YzQiLCJpZHgiOi05OTl9
-www.netflix.com###eyJwYWdlSWQiOiJQU18yZjFjMjdiMC0wODlmLTQ5MWUtOWJhYy1lMzhhOThjOGE3OTZfTDFfTjQiLCJzZWN0aW9uSWQiOiJmN2IwYmJlNy1iNTBlLTQxMGUtODM0Yi03YTlmNDhiYmQ1ZDAiLCJpZHgiOi05OTl9
-www.netflix.com##div.default-ltr-yhcdbf-cache-zjik7:nth-of-type(5) > .default-ltr-yhcdbf-cache-10qj46w.emnbjr10
-www.netflix.com##div.default-ltr-yhcdbf-cache-zjik7:nth-of-type(7) > .default-ltr-yhcdbf-cache-10qj46w.emnbjr10
-www.netflix.com##div.default-ltr-yhcdbf-cache-zjik7:nth-of-type(4)
-www.netflix.com##.default-ltr-yhcdbf-cache-1l8yh5s.ewkwka40
-www.netflix.com###eyJwYWdlSWQiOiJQU19lN2E4MjQzZS03YWU3LTRkYmEtODBhNi03NDNiNjU3Yzc5NWJfTDFfTjYiLCJzZWN0aW9uSWQiOiI4MzBiODJmZS0zYTM1LTRkNGUtOGE0ZS0zM2VjYmVhMzZmYmEiLCJpZHgiOi05OTl9
+www.netflix.com##:is([data-uia="nmhp-hero"],[data-uia="nmhp-ads-banner"],div:has(> [data-uia="nmhp-full-value-props"]))
+www.netflix.com##div:has(> div > [data-uia="nmhp-hero"]):style(min-height: 5.5rem !important)
+www.netflix.com##:matches-path(/^\/browse\/?(?:\?(?!.*\bjbv=)|$)/) :is(section[data-uia="billboard"],.billboard-row)
+www.netflix.com##:matches-path(/^\/browse\/?(?:\?(?!.*\bjbv=)|$)/) :is(section[data-uia^="carousel-row-section-"],div.lolomoRow):not([data-list-context="queue"],[data-list-context="myList"],[data-list-context="continueWatching"]):not(:has([data-uia="progress-card"],[data-uia="ranked-card"],a[href^="/browse/my-list"])):has(h2):not(:has(h2:has-text(/내가\s*찜한|내\s*목록|시청\s*중|이어\s*보기|(?:TOP|톱)\s*\d+|랭킹|순위|My List|Continue Watching/i)))
 
 ! www.wavve.com
-www.wavve.com###main-banner > .swiper-wrapper
-www.wavve.com##.multi.animation-box-band
-www.wavve.com##.banner_2.multi-band-banner.multi
+www.wavve.com##main#contents.main .super-multi-section-list > div > section:not(:has(> .template-multi-section-catalog:not(.weekly-band-catalog)))
+www.wavve.com##main#contents.main > .popup-back:has(> .main-notice-popup)
+www.wavve.com##body:has(main#contents.main > .popup-back > .main-notice-popup):style(position:static!important; overflow-y:auto!important)
+www.wavve.com##main#contents.main .super-multi-section-list > div > section:has(> .template-multi-section-catalog > .multi:not(.ranking-band,.landscape-ranking-cell)):not(:has(h1.title-area)):style(height:1px!important; min-height:1px!important; margin:0!important; overflow:hidden!important; visibility:hidden!important)
+www.wavve.com##main#contents.main .super-multi-section-list > div > section:has(> .template-multi-section-catalog > .multi:not(.ranking-band,.landscape-ranking-cell)):has(h1.title-area):not(:has(h1.title-area:has-text(/^\s*(?:실시간 인기 콘텐츠|이어\s*보기|(?:전체\s*)?시청\s*내역|시청\s*중인 콘텐츠|최근 본 콘텐츠|관심 (?:영화|프로그램|채널|에디터Pick)|찜한 콘텐츠|찜 목록)\s*$/)))
 
 ! www.youtube.com
 www.youtube.com###chips-content
@@ -2854,6 +2804,27 @@ youtube.com##input[name="search_query"]::placeholder:style(opacity: 0 !important
 
 ! 검색창 자동완성
 youtube.com##:is(.ytSearchboxComponentSuggestionsContainer,.yt-searchbox-suggestions-container)
+
+! www.disneyplus.com
+www.disneyplus.com##:matches-path(/^\/(?:(?:ko|en)-kr\/?)?(?:\?|$)/) body.id-welcome :is(aside:has(a[data-testid="disney_basic"]),main > section[data-testid="hero"],main > section[data-testid="side-align"])
+www.disneyplus.com##:matches-path(/^\/(?:(?:ko|en)-kr\/?)?(?:\?|$)/) body.id-welcome nav[data-testid="nav"]:style(min-height: 4.5rem !important)
+www.disneyplus.com##:matches-path(/^\/(?:(?:ko|en)-kr\/?)?(?:\?|$)/) body.id-welcome main > section[data-testid^="section-"]:not(:has([data-testid^="plan-comparison-"],[data-testid="plus"],a[href*="/browse/page-"])):not(:has(h2:has-text(/(?:TOP|톱)\s*10/i)))
+www.disneyplus.com##:matches-path(/^\/(?:[a-z]{2}(?:-[a-z0-9]+)?\/)?home\/?(?:\?|$)/i) div[data-testid="set"]:has(section[data-set-style^="hero_"])
+www.disneyplus.com##:matches-path(/^\/(?:[a-z]{2}(?:-[a-z0-9]+)?\/)?home\/?(?:\?|$)/i) div[data-testid="set"]:has(section[data-testid="set-section"][data-set-style]):has(h4):not(:has([data-set-style="continue_watching"],[data-set-style="top_ranked"],[data-set-style="watchlist"],img[src*="label=top_ranked_"],img[srcset*="label=top_ranked_"])):not(:has(h4:has-text(/시청\s*중|이어\s*보기|관심\s*(?:콘텐츠|목록)|찜한|내\s*목록|(?:TOP|톱)\s*\d+|랭킹|순위|Watchlist|My List|Continue Watching/i)))
+
+! watcha.com
+watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main > div > section:has(.watcha-react-slider-wrap[aria-roledescription="carousel"])
+watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main > div > div:is(:has(> div[style*="--aio-column-gap"] a[href*="/staffmades/"]),:has(> section > ul > li > a[href*="/coupon/register"]))
+watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main > div > div > div > section:not(:has(a[href*="/browse/all/rank"])) > header:not(:has-text(/이어\s*보기|시청\s*중|보던\s*(?:작품|콘텐츠)|보고\s*싶어요|찜한|내\s*(?:목록|리스트)|(?:TOP|톱)\s*\d+|랭킹|순위|Continue Watching|Watchlist|My List/i)):upward(2)
+watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main section:has(a[href*="/browse/all/rank"]) :is(header,a[href*="/browse/all/short"])
+
+! www.tving.com
+www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section:is([data-band-type],.has-order):not([data-band-type*="_RANKING"]):not([data-band-type="VOD_LASTS"]):not([data-band-type="MY_WATCH_LIST"]):not(:has([class*="ShortcutSwiper_wrap__"]))
+www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section [class*="ShortcutSwiper_wrap__"] :is(.shortcut-swiper-prev,.shortcut-swiper-next,.swiper-slide > a > div:has(img):has(+ span),.swiper-slide:has(a[href*="/service/ip/"],img[alt*="라이브 쇼핑"],img[alt*="포인트샵"]))
+www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section [class*="ShortcutSwiper_wrap__"] .swiper-wrapper:style(transform: none !important; flex-wrap: wrap !important; gap: 4px 20px !important; height: auto !important)
+www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section [class*="ShortcutSwiper_wrap__"] .swiper-slide:style(width: auto !important; margin: 0 !important; height: auto !important)
+www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section [class*="ShortcutSwiper_wrap__"] .swiper-slide > a:style(min-height: 36px !important; justify-content: center !important)
+www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section.lists[class~="mt-[1rem]"]:not([data-band-type]):style(height:1px!important; margin:0!important; overflow:hidden!important; visibility:hidden!important)
 
 ! ===== 기타 =====
 
@@ -3038,8 +3009,6 @@ kookbang.dema.mil.kr##.footer_link
 ! kr.shop.battle.net
 kr.shop.battle.net##.storefront-carousel-provider > .ng-star-inserted.ng-tns-c3898939694-6 > .ng-tns-c3898939694-6
 
-! kream.co.kr
-kream.co.kr##.has-peek-inset.mo\:mb-12.mo\:mt-12.mo\:h-fit.mo\:w-fill.tablet\:pl-16.tablet\:pr-16.tablet\:mb-12.tablet\:mt-12.tablet\:maxw-960.tablet\:h-fit.tablet\:w-fill.pc\:pl-40.pc\:pr-40.pc\:mb-24.pc\:mt-24.pc\:maxw-1280.pc\:h-fit.pc\:w-fill.slider_card.slider
 
 ! ktmmarket.co.kr
 ktmmarket.co.kr##.swiper-slide-active.swiper-slide-duplicate.swiper-slide
