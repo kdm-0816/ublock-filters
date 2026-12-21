@@ -2981,7 +2981,7 @@ mobile.enuri.com##section:has(> [class$="_header"] > [class$="_adLabel"])
 mobile.enuri.com##div[class$="_root"]:has(> [class$="_header"] > [class$="_info"] > [class$="_body"] > [class$="_seller"] > [class$="_adLabel"])
 
 ! web.joongna.com
-web.joongna.com##:root[data-darkreader-scheme="dark"] a[href="/"] > img[src="/assets/images/jn-logo.svg"]:style(filter: invert(86%) !important)
+web.joongna.com##img[src="/assets/images/jn-logo.svg"]:matches-css(color-scheme:dark):style(filter: invert(86%) !important)
 web.joongna.com##body > div > button.w-full:has-text(/앱에서 더 쉽고 빠르게 이용해보세요/)
 web.joongna.com##body > .fixed.dimmed:has([role="dialog"] header > p + p):has(section > p.underline + div > button:only-child):has-text(/괜찮습니다\. 모바일 웹에서 볼게요\./)
 web.joongna.com##body:has(> .fixed.dimmed [role="dialog"] section > p.underline + div > button:only-child):not(:has(> .dimmed ~ .dimmed)):has-text(/괜찮습니다\. 모바일 웹에서 볼게요\./):style(position: static !important; overflow: auto !important)
