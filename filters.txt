@@ -3042,6 +3042,12 @@ m.youtube.com##.mobile-topbar-header-endpoint
 m.youtube.com##ytm-home-logo
 m.youtube.com##grid-shelf-view-model.item.ytGridShelfViewModelHost:nth-of-type(1)
 m.youtube.com##grid-shelf-view-model.item.ytGridShelfViewModelHost:nth-of-type(2)
+m.youtube.com##.ytVideoSubtitleViewModelSubstring:is([aria-label^="좋아요 "],[aria-label$=" likes" i],[aria-label$=" like" i])
+m.youtube.com##ytm-video-description-header-renderer ytw-sentiment-factoid-renderer
+m.youtube.com##.ytCommentActionButtonsRendererHostLikeContainer > .ytCommentActionButtonsRendererHostLikeDislikeActionButtonsVoteCount
+m.youtube.com##.YtmCommentRendererCount:has(> :is([aria-label^="좋아요 "],[aria-label$=" likes" i],[aria-label$=" like" i]))
+m.youtube.com##yt-video-metadata-carousel-view-model yt-carousel-item-view-model:is([aria-label="질문하기"],[aria-label="Ask" i],[aria-label="하이프"],[aria-label="Hype" i])
+m.youtube.com##.video-description-ep-identifier .engagement-panel-section-list-footer-wrapper:has(.ytInputComposerButtonViewModelIcon:is([aria-label="질문하기"],[aria-label="Ask" i]))
 m.youtube.com##:is(.ytContentMetadataViewModelMetadataText,.ytVideoSubtitleViewModelSubstring):is([aria-label^="구독자 "],[aria-label$=" subscribers" i],[aria-label$=" subscriber" i],[aria-label^="조회수 "],[aria-label$=" views" i],[aria-label$=" view" i])
 m.youtube.com##.ytContentMetadataViewModelMetadataText:first-child:has-text(/^(?:(?:조회수|구독자)\s*[\d.,]+|(?:[\d.,]+\s*[KMB]?|no)\s+(?:views?|subscribers?)$)/i) + .ytContentMetadataViewModelDelimiter
 m.youtube.com##.ytContentMetadataViewModelDelimiter:has(+ .ytContentMetadataViewModelMetadataText:last-child:has-text(/^(?:조회수\s*[\d.,]+|(?:[\d.,]+\s*[KMB]?|no)\s+views?$)/i))
@@ -3051,8 +3057,9 @@ m.youtube.com##.YtmCompactMediaItemStats:has(> :is([aria-label^="조회수 "],[a
 m.youtube.com##.ytmBadgeAndBylineRendererSeparator:has(+ .ytmBadgeAndBylineRendererItemByline > :is([aria-label^="조회수 "],[aria-label$=" views" i],[aria-label$=" view" i]))
 m.youtube.com##.ytmBadgeAndBylineRendererItemByline:first-child:has(> :is([aria-label^="조회수 "],[aria-label$=" views" i],[aria-label$=" view" i])) + .ytmBadgeAndBylineRendererSeparator
 m.youtube.com##:is(.ytwAboutChannelRendererChannelDetail,.YtmAboutChannelRendererChannelDetail,.ytContentMetadataViewModelMetadataText:not([aria-label]),.YtmCompactChannelRendererHostMediaItemSubhead > .YtmCompactMediaItemByline:not(:has(> [aria-label])),.ytmBadgeAndBylineRendererItemByline:not(:has(> [aria-label]))):has-text(/^\s*(?:(?:구독자|조회수)\s*[\d.,]+\s*[천만억]?\s*[명회]|조회수 없음|[\d.,]+\s*[천만억]?\s*회|(?:[\d.,]+\s*[KMB]?|no)\s+(?:views?|subscribers?))\s*$/i)
+m.youtube.com##.ytChannelBarHeaderViewModelSubtitle:has-text(/^\s*(?:구독자\s*[\d.,]+\s*[천만억]?\s*명|[\d.,]+\s*[KMB]?\s+subscribers?)\s*$/i)
+m.youtube.com##ytm-video-card-renderer .video-card-subhead-item:has-text(/^\s*(?:조회수\s*(?:[\d.,]+\s*[천만억]?\s*회|없음)|(?:[\d.,]+\s*[KMB]?|no)\s+views?)\s*$/i)
 m.youtube.com##:is(.ytContentMetadataViewModelMetadataText,.ytmBadgeAndBylineRendererItemByline,.YtmCompactMediaItemStats,.ytVideoSubtitleViewModelSubstring):has-text(/^\s*[\d.,]+\s*(?:[천만억]?\s*명\s*시청 중|[KMB]?\s*watching)\s*$/i)
-m.youtube.com##ytm-structured-description-content-renderer yt-list-item-view-model:has-text(/^\s*(?:조회수|views?)\s*[\d.,]+\s*$/i)
 m.youtube.com##:matches-path(/^\/results\?|^\/results$/) div#video-preview-portal > ytm-video-preview.ytmVideoPreviewHostShow
 
 ! www.coupangplay.com
@@ -3083,7 +3090,6 @@ www.youtube.com###guide-links-secondary
 www.youtube.com##grid-shelf-view-model.ytGridShelfViewModelHostHasBottomButton.ytd-item-section-renderer.ytGridShelfViewModelHost:nth-of-type(1)
 www.youtube.com##grid-shelf-view-model.ytGridShelfViewModelHostHasBottomButton.ytd-item-section-renderer.ytGridShelfViewModelHost:nth-of-type(2)
 www.youtube.com##grid-shelf-view-model.ytd-item-section-renderer.ytGridShelfViewModelHost:nth-of-type(1)
-www.youtube.com##.ytSegmentedLikeDislikeButtonViewModelSegmentedButtonsWrapper > .ytDislikeButtonViewModelHost
 www.youtube.com##grid-shelf-view-model.ytd-item-section-renderer.ytGridShelfViewModelHost:nth-of-type(2)
 www.youtube.com##.ytGridShelfViewModelHostHasBottomButton.ytd-item-section-renderer.ytGridShelfViewModelHost
 www.youtube.com##div.ytd-topbar-logo-renderer.style-scope > .ytd-topbar-logo-renderer.style-scope
@@ -3102,7 +3108,19 @@ www.youtube.com###section-items > ytd-guide-entry-renderer.ytd-guide-collapsible
 www.youtube.com##ytd-ad-slot-renderer
 www.youtube.com##ytd-mini-guide-entry-renderer:has(> a[href="/shorts/"])
 www.youtube.com##yt-chip-cloud-chip-renderer:has-text(/^\s*Shorts\s*$/)
-www.youtube.com###metadata-line > span.inline-metadata-item:has-text(/조회수|시청 중|views?$|watching|^[\d.,]+\s*(천|만|억|[KMB])?회?$/i)
+www.youtube.com###metadata-line > span.inline-metadata-item:has-text(/^\s*(?:조회수\s*(?:[\d.,]+\s*[천만억]?\s*회|없음)|[\d.,]+\s*[천만억]?\s*명\s*시청 중|(?:[\d.,]+\s*[KMB]?|no)\s+(?:views?|watching)|[\d.,]+\s*(?:천|만|억|[KMB])?회?)\s*$/i)
+www.youtube.com,m.youtube.com##like-button-view-model :is(.ytSpecButtonShapeNextButtonTextContent,.ytSpecButtonShapeWithLabelLabel)
+www.youtube.com,m.youtube.com##like-button-view-model .ytSpecButtonShapeNextIcon:has(+ .ytSpecButtonShapeNextButtonTextContent):style(margin-inline-end:0!important)
+www.youtube.com,m.youtube.com##yt-list-item-view-model:has(yt-list-item-like-count-view-model)
+www.youtube.com,m.youtube.com##.you-chat-entrypoint-button
+www.youtube.com,m.youtube.com##:is(ytd-watch-metadata yt-button-view-model,ytm-slim-video-metadata-section-renderer button-view-model):has(> .you-chat-entrypoint-button,button:is([aria-label="하이프"],[aria-label="Hype" i]))
+www.youtube.com,m.youtube.com##yt-sheet-view-model [role="menuitem"] .ytListItemViewModelTitle:has-text(/^\s*(?:하이프|Hype|질문하기|Ask)\s*$/i):upward(yt-list-item-view-model)
+www.youtube.com##ytd-menu-popup-renderer ytd-menu-service-item-renderer yt-formatted-string.title:has-text(/^\s*(?:하이프|Hype|질문하기|Ask)\s*$/i):upward(ytd-menu-service-item-renderer)
+www.youtube.com##ytd-watch-info-text #info > a:has-text(/^\s*[\d.,]+\s*[천만억KMB]?\s*(?:하이프\s*포인트|Hype points?)\s*$/i)
+www.youtube.com##ytd-video-description-header-renderer view-count-factoid-renderer
+www.youtube.com##ytd-video-description-header-renderer factoid-renderer:has(> :is([aria-label^="좋아요 "],[aria-label$=" likes" i],[aria-label$=" like" i]))
+www.youtube.com##ytd-comment-action-buttons-renderer #vote-count-middle
+www.youtube.com,m.youtube.com##:is(ytd-structured-description-content-renderer,ytm-structured-description-content-renderer) yt-list-item-view-model:has-text(/^\s*(?:조회수|views?)\s*[\d.,]+\s*$/i)
 www.youtube.com##ytd-search ytd-channel-renderer #subscribers + #dot:has(+ #video-count)
 www.youtube.com##ytd-search ytd-channel-renderer #subscribers + #dot + #video-count
 www.youtube.com##ytd-video-owner-renderer #owner-sub-count
@@ -3113,7 +3131,7 @@ www.youtube.com##.ytContentMetadataViewModelLeadingIcon:has(+ .ytContentMetadata
 www.youtube.com##.ytContentMetadataViewModelDelimiter:has(+ .ytContentMetadataViewModelLeadingIcon + .ytContentMetadataViewModelMetadataText:is([aria-label^="조회수 "],[aria-label$=" views" i],[aria-label$=" view" i],[aria-label^="구독자 "],[aria-label*=" subscribers" i],[aria-label*=" subscriber," i]))
 www.youtube.com##.ytContentMetadataViewModelLeadingIcon:first-child + .ytContentMetadataViewModelMetadataText:is([aria-label^="조회수 "],[aria-label$=" views" i],[aria-label$=" view" i]) + .ytContentMetadataViewModelDelimiter
 www.youtube.com##.ytContentMetadataViewModelDelimiter:has(+ .ytContentMetadataViewModelMetadataText:is([aria-label$=" watching" i],[aria-label$="시청 중"]):last-child)
-www.youtube.com##:is(.ytwAboutChannelRendererDetailRow,.ytContentMetadataViewModelMetadataText:not([aria-label])):not(:has(a)):has-text(/^\s*(?:(?:구독자|조회수)\s*[\d.,]+\s*[천만억]?\s*[명회]|조회수 없음|(?:[\d.,]+\s*[KMB]?|no)\s+(?:views?|subscribers?))\s*$/i)
+www.youtube.com##:is(ytd-about-channel-renderer tr.description-item,.ytwAboutChannelRendererDetailRow,.ytContentMetadataViewModelMetadataText:not([aria-label])):not(:has(a)):has-text(/^\s*(?:(?:구독자|조회수)\s*[\d.,]+\s*[천만억]?\s*[명회]|조회수 없음|(?:[\d.,]+\s*[KMB]?|no)\s+(?:views?|subscribers?))\s*$/i)
 www.youtube.com##.ytContentMetadataViewModelMetadataText:first-child:not([aria-label]):not(:has(a)):has-text(/^\s*(?:구독자\s*[\d.,]+\s*[천만억]?\s*명|(?:[\d.,]+\s*[KMB]?|no)\s+subscribers?)\s*$/i) + .ytContentMetadataViewModelDelimiter
 
 ! youtube.com
