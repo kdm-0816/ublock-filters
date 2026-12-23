@@ -3042,6 +3042,8 @@ m.youtube.com##.mobile-topbar-header-endpoint
 m.youtube.com##ytm-home-logo
 m.youtube.com##grid-shelf-view-model.item.ytGridShelfViewModelHost:nth-of-type(1)
 m.youtube.com##grid-shelf-view-model.item.ytGridShelfViewModelHost:nth-of-type(2)
+m.youtube.com##.you-chat-entrypoint-button:style(visibility:hidden!important;position:absolute!important)
+m.youtube.com##ytm-slim-video-metadata-section-renderer button-view-model:has(> button:is([aria-label="하이프"],[aria-label="Hype" i])):style(visibility:hidden!important;position:absolute!important)
 m.youtube.com##.ytVideoSubtitleViewModelSubstring:is([aria-label^="좋아요 "],[aria-label$=" likes" i],[aria-label$=" like" i])
 m.youtube.com##ytm-video-description-header-renderer ytw-sentiment-factoid-renderer
 m.youtube.com##.ytCommentActionButtonsRendererHostLikeContainer > .ytCommentActionButtonsRendererHostLikeDislikeActionButtonsVoteCount
@@ -3112,8 +3114,8 @@ www.youtube.com###metadata-line > span.inline-metadata-item:has-text(/^\s*(?:조
 www.youtube.com,m.youtube.com##like-button-view-model :is(.ytSpecButtonShapeNextButtonTextContent,.ytSpecButtonShapeWithLabelLabel)
 www.youtube.com,m.youtube.com##like-button-view-model .ytSpecButtonShapeNextIcon:has(+ .ytSpecButtonShapeNextButtonTextContent):style(margin-inline-end:0!important)
 www.youtube.com,m.youtube.com##yt-list-item-view-model:has(yt-list-item-like-count-view-model)
-www.youtube.com,m.youtube.com##.you-chat-entrypoint-button
-www.youtube.com,m.youtube.com##:is(ytd-watch-metadata yt-button-view-model,ytm-slim-video-metadata-section-renderer button-view-model):has(> .you-chat-entrypoint-button,button:is([aria-label="하이프"],[aria-label="Hype" i]))
+www.youtube.com##.you-chat-entrypoint-button
+www.youtube.com##ytd-watch-metadata yt-button-view-model:has(> .you-chat-entrypoint-button,button:is([aria-label="하이프"],[aria-label="Hype" i]))
 www.youtube.com,m.youtube.com##yt-sheet-view-model [role="menuitem"] .ytListItemViewModelTitle:has-text(/^\s*(?:하이프|Hype|질문하기|Ask)\s*$/i):upward(yt-list-item-view-model)
 www.youtube.com##ytd-menu-popup-renderer ytd-menu-service-item-renderer yt-formatted-string.title:has-text(/^\s*(?:하이프|Hype|질문하기|Ask)\s*$/i):upward(ytd-menu-service-item-renderer)
 www.youtube.com##ytd-watch-info-text #info > a:has-text(/^\s*[\d.,]+\s*[천만억KMB]?\s*(?:하이프\s*포인트|Hype points?)\s*$/i)
