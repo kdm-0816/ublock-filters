@@ -1375,6 +1375,9 @@ m.blog.naver.com##.sort_wrap__ZP9VM
 m.blog.naver.com##.nudge_wrap__sAM1W
 m.blog.naver.com##.search__NBAev.trend_keyword__OGScM
 m.blog.naver.com##.search_recent_keyword_wrap__n1mlO
+m.blog.naver.com##[class^="buddy_recommend_list__"] > ul
+m.blog.naver.com##[class^="buddy_recommend_list__"] > [class^="recommend_list_title__"] > p
+m.blog.naver.com##[data-stable-key="feed_buddy_recommend_vertical_block"]
 ! 2026. 11. 13. https://m.blog.naver.com/FeedList.naver — 탐색 탭, HOT TOPIC 등 묶음, 추천·이웃반응 카드 숨김
 m.blog.naver.com##nav [class^="item__"]:has(> a[href^="/Recommendation.naver"])
 m.blog.naver.com##nav [class^="nudge_wrap__"]:has(a[href^="/Recommendation.naver"])
@@ -1496,6 +1499,9 @@ sangminpark.wordpress.com##article.post .entry-content > p.wp-block-paragraph:no
 sangminpark.wordpress.com##article.post #jp-relatedposts.jp-relatedposts
 
 ! section.blog.naver.com
+section.blog.naver.com##.wrap_thumbnail_post_list > .heading.is_not_updated ~ [ng-if="!blogHomeCtrl.isBuddyPost"]
+section.blog.naver.com##.nothing_updatedpost > .category_home
+section.blog.naver.com##.nothing_updatedpost > .title:style(max-height:1lh!important;overflow:hidden!important)
 ! .header_service와 자식 .inner 유지: 조상 예외에 따라 중복 여부가 달라짐.
 section.blog.naver.com##.hot_topic
 section.blog.naver.com##div.area_guide > .title
@@ -1516,7 +1522,6 @@ section.blog.naver.com##.reply > em
 section.blog.naver.com##.button_naver.button
 section.blog.naver.com##div.multi_pic.item > .item_inner > .info_post > .comments > .share.btn_splugin.naver-splugin
 section.blog.naver.com##.share.btn_splugin.naver-splugin
-section.blog.naver.com##.nothing_updatedpost > .title
 section.blog.naver.com##.menu_my_article > a.item:nth-of-type(3)
 section.blog.naver.com###gnb_notice_layer
 
