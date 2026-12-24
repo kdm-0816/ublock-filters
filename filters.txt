@@ -495,6 +495,7 @@ health.chosun.com##:is(#news_body_id .par, section.article-body) > div:not([clas
 ! kormedi.com
 kormedi.com##.cs-sidebar__inner
 kormedi.com##.pd-none.post-featured
+kormedi.com##:is(.km2-rank,#newsletter)
 
 ! m.ohmynews.com
 m.ohmynews.com##.list_article
@@ -1037,6 +1038,7 @@ www.seoul.co.kr,m.seoul.co.kr##article .viewContent > div:has(> a[href*="google.
 www.seoul.co.kr,m.seoul.co.kr##.viewContent:style(line-height: var(--mixdog-news-leading, 1.8) !important)
 www.seoul.co.kr##.viewPageLayout :is(.viewRightSideWrap, .articleBottomAD, .articleBottomNews, .tmpDiv, #new_iframeLivere)
 www.seoul.co.kr##.viewPageLayout > .viewLeftSide:has(.viewContent):style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important)
+www.seoul.co.kr##section.topRankNews
 
 ! www.yna.co.kr
 www.yna.co.kr##.div-area01
@@ -1543,6 +1545,7 @@ www.merriam-webster.com###toupee-banner:has(.toupee-banner-cta-text)
 www.collinsdictionary.com##.fullPage :is(#ad_topslot, #ad_btmslot, [id^="ad_leftslot"], [id^="ad_contentslot_"])
 www.collinsdictionary.com###ad_stickyslot
 www.collinsdictionary.com##footer .newsletter:has(.newsletterText)
+www.collinsdictionary.com##div:has(> h2:has-text(/^\s*Trending Words/))
 
 ! www.oxfordlearnersdictionaries.com
 www.oxfordlearnersdictionaries.com###ox-container :is(#ad_topslot, [id^="ad_leftslot"], [id^="ad_rightslot"], #ad_btmslot, [id^="ad_contentslot_"])
@@ -1802,6 +1805,7 @@ m.dcinside.com##.ginfo-area > button.nick:has(+ span.ip, + span:not([class])):st
 m.dcinside.com##.ginfo-area > button.nick::after:style(content: var(--mixdog-guest-menu, normal) !important; font-size: 14px !important)
 m.dcinside.com##section.grid:has(> .view-btm-con)
 m.dcinside.com##:is(.ginfo,.ginfo2) > li:not(.list-nick):has-text(/^\s*(?:조회|추천)/)
+m.dcinside.com##:matches-path(/^\/(?:\?.*)?$/) section.grid:is(.rank-group,.rtb10,.gall-group,.media-group)
 
 ! m.ppomppu.co.kr
 m.ppomppu.co.kr##div.thumb_sec span.names
@@ -1811,6 +1815,10 @@ m.ppomppu.co.kr##.bbs.view .info > .info_profile
 m.ppomppu.co.kr##:is(.bbs.view .info > .info_profile + span.ct, .cmAr .com_name_writer) > a:has(> .nlevel)
 m.ppomppu.co.kr##.cmAr .com_name:has(.com_name_writer > a > .nlevel):style(display: flow-root !important)
 m.ppomppu.co.kr##:is(.best-board,.board-consult)
+m.ppomppu.co.kr##.times > .rec
+m.ppomppu.co.kr##.community-board .vote
+m.ppomppu.co.kr##.community-board li:has(> article > a > em:has-text(/^\s*AD\s*$/))
+m.ppomppu.co.kr##.community-board-notice-box:has(li:only-child > a[onclick*="inform_ad_click"])
 
 ! m.ruliweb.com
 m.ruliweb.com##:where(:root:not([data-darkreader-mode])) header#header > div.top_wrapper:style(background-color: rgb(85, 85, 85) !important)
@@ -1895,6 +1903,7 @@ old.reddit.com##.thing.comment .tagline a.author
 ! reddit.com
 reddit.com##style#community-styles-style-element:remove()
 reddit.com##games-section-badge-wrapper:style(filter: grayscale(100%) !important)
+reddit.com##in-feed-community-recommendations
 
 ! www.dcinside.com
 www.dcinside.com##.p_1.typet_list > li > .main_log
@@ -1921,6 +1930,8 @@ www.dogdrip.net##:where(:root:not([data-darkreader-mode])) :is(.label-primary, .
 www.dogdrip.net##:where(:root:not([data-darkreader-mode])) .article-head .title-toolbar:style(border-color: rgba(128, 128, 128, 0.5) !important)
 www.dogdrip.net##a.link-reset[class*="member_"]
 www.dogdrip.net##.comment-content .margin-bottom-xxsmall > span.label-primary.float-left
+www.dogdrip.net##:is(#document_voted_count,#document_blamed_count)
+www.dogdrip.net##.list-meta span:has(> span > .fa-thumbs-up)
 
 ! www.fmkorea.com
 www.fmkorea.com##.fm_hot_key
@@ -1950,6 +1961,9 @@ www.instiz.net##:where(:root:not([data-darkreader-mode])) #menu_header_cover:sty
 www.instiz.net##:where(:root:not([data-darkreader-mode])) .login_top_join:style(background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.6) !important)
 www.instiz.net##:where(:root:not([data-darkreader-mode])) :is(.cmt, .cmt2, .indexing1 a, .texthead, .texthead_notice, .memo_content :is(span, font, p, div)[style*="color" i], .memo_content font[color]):style(color: inherit !important)
 www.instiz.net##:where(:root:not([data-darkreader-mode])) :is(.highmenu, .topbtn1):style(border-color: currentColor !important)
+www.instiz.net##.tb_left.minitext:has(> #hit):style(font-size:0!important)
+www.instiz.net##.tb_left.minitext:has(> #hit) > a:style(font-size:13px!important)
+www.instiz.net##.tb_left.minitext > :is(#hit,#nv,.tb_spr)
 
 ! www.ppomppu.co.kr
 www.ppomppu.co.kr##.post_cov_guest
@@ -1961,6 +1975,11 @@ www.ppomppu.co.kr##.agent
 www.ppomppu.co.kr##.topTitle-profile
 www.ppomppu.co.kr##:is(a.baseList-name, div.list_name, li.topTitle-name)
 ppomppu.co.kr##:is(.baseList-views,.baseList-rec,.rec_view)
+www.ppomppu.co.kr##:is(.list-reco,.list-inqu)
+www.ppomppu.co.kr##.topTitle-mainbox > li:has-text(/^\s*조회수/)
+www.ppomppu.co.kr##:is(#recommend :is(.up-numb,.down-numb),.Rnews,.post_wrap.real_time)
+www.ppomppu.co.kr##:is(#new_bbs_best,#new_go_button_best,.latest li[data-id="best"])
+www.ppomppu.co.kr###new_bbs_best:not([style*="none"]) ~ #new_bbs_new:style(display:block!important)
 
 ! www.reddit.com
 www.reddit.com##.nd-visible.pt-\[var\(--page-y-padding\)\].overflow-visible > faceplate-tracker
@@ -2882,6 +2901,7 @@ www.oliveyoung.co.kr###Wrapper:has(> #Gnb.main) > .banUpperBox:has(#top_banner_i
 
 ! www.auction.co.kr
 www.auction.co.kr###body > .hp_bot_ad > .chance_ad
+www.auction.co.kr##.hp_thema
 
 ! www.kurly.com
 www.kurly.com##div[data-ready]:has(> div > .lacms-popup-style-boundary a[href^="https://event.kurly.com/lego/event/"][href$="/join/coupon"])
@@ -2926,6 +2946,8 @@ kream.co.kr##.product-detail-container .product-tabbar__item:has-text(/^리뷰(?
 ! enuri.com
 www.enuri.com##section.homemain-toast
 www.enuri.com##.danawa-finance:has(.finance-card__link[href*="danawafinance.com"])
+www.enuri.com##:is(.header__inner > section.ranking,.bestmall)
+www.enuri.com##:is(.main-banner-area,#nestads-band-banner):style(clip-path:inset(50%)!important)
 
 ! www.daangn.com
 www.daangn.com##section[aria-label="지금 뜨는 검색어"]
@@ -3332,6 +3354,8 @@ discord.com##.nav_menu > li:has(> a:is([href="/nitro"], [href="https://discord.c
 
 ! dreamrail.co.kr
 dreamrail.co.kr##.sidebar_right.custom_code
+dreamrail.co.kr##:is(.count_read,.count_vote,.list_read)
+dreamrail.co.kr##.list_info > span:has-text(/^\s*조회 수/)
 
 ! economist.co.kr
 economist.co.kr###realTalkWrap
@@ -3419,6 +3443,7 @@ mangadex.org##.flex-col.flex.my-2.p-2.bg-accent
 mangadex.org##.\!mt-6
 mangadex.org###ggad
 mangadex.org##.w-full.left-0.-top-16.m-0\!.p-0\!.fixed.relative
+mangadex.org##.flex.justify-center:has(> div > a[rel~="sponsored"])
 
 ! map.naver.com
 map.naver.com##.around_wrap
@@ -3446,6 +3471,8 @@ modulabs.co.kr##main.main-wrapper section:is(#main-banner,[id^="main-slide-card-
 muko.kr##div.xe-widget-wrapper > div
 muko.kr##:is(article, li) a.inline-flex[class*=" member_"][onclick]
 muko.kr##li[data-tl-row] div.inline-flex[class*=" member_"]
+muko.kr##body > a.bg-rose-500
+muko.kr###muko_pwa_banner
 
 ! myaccount.google.com
 myaccount.google.com###I0_1790210821005
@@ -3517,6 +3544,7 @@ recruit.kepco.co.kr##.poollink
 ! sazo.kr
 sazo.kr##.py-12
 sazo.kr##body > .flex-1 > div
+sazo.kr##aside[aria-label="앱에서 더 쾌적하게"]
 
 ! shop.wisely.store
 shop.wisely.store##.w-full.block
@@ -3551,6 +3579,7 @@ tvmon.site###banner-row-1
 
 ! univ100.kr
 univ100.kr##.indexpage__ad
+univ100.kr##:is(.indexpage__recommended,.indexpage__qna,aside.dlqr,.comment .action.vote)
 
 ! video2.nimi.wiki
 video2.nimi.wiki##.text-white.leading-normal.text-sm.text-center.py-3.px-4.whitespace-pre-line
@@ -3646,6 +3675,9 @@ www.jejutwn.com##.stkw > div:has-text(/^\s*랭킹뉴스/)
 
 ! www.jobplanet.co.kr
 www.jobplanet.co.kr##.space-y-\[20px\].w-\[300px\].min-h-\[50px\]
+www.jobplanet.co.kr##section:has(> .jds-module-title .jds-module-title__title:has-text(/^\s*실시간 인기글/))
+www.jobplanet.co.kr##:is(section,div):has(> .jds-module-title .jds-module-title__ad)
+www.jobplanet.co.kr##section:has(> .homeAds)
 
 ! www.korea.kr
 www.korea.kr##.as_side
@@ -3907,6 +3939,8 @@ stackoverflow.com,superuser.com###hot-network-questions
 letterboxd.com###pw-oop-bottom_rail
 letterboxd.com###pw-160x600_btf
 letterboxd.com###med_rect_atf.pw-tag
+letterboxd.com###popular-reviews
+letterboxd.com##.sidebar > section:has(> h2 > a:has-text(/^\s*Popular (?:lists|reviewers)/i))
 
 ! www.rottentomatoes.com
 www.rottentomatoes.com###top_leaderboard_wrapper:has(> ad-unit[unit-type="topbanner"]):has(> ad-unit[unit-type="mbanner"])
@@ -3989,6 +4023,15 @@ m.inven.co.kr##:is(.webzine-article-rank,.hot-recom,.emoji_area)
 
 ! quasarzone.com
 quasarzone.com##:is(.aio-view-head__nick, .aio-row__nick).user-nick-wrap
+quasarzone.com##section:has(> .best-content-wrap > .today-best-content-header)
+quasarzone.com##.news-list-wrap:has(> .news-title:has-text(/^\s*인기 뉴스/))
+quasarzone.com##:is(.v2-view-head__meta-left > .v2-meta,.aio-view-head__meta-item):has-text(/^\s*(?:추천|조회)\s*[\d,.]+/)
+quasarzone.com##:is(.rrp-col-recommended,.rrp-col-popular,.v2-best-side,.aio-best)
+quasarzone.com##:is(.v2-list-row__hit,.qz-mcolumn__count--hits,.v2-card__overlay-stat--good,.v2-card__overlay-stat--hit)
+quasarzone.com##.v2-list-row__line2 > span:has(> .qc-count-hit)
+quasarzone.com##.v2-list-row__line2 > .v2-sep:has(+ span > .qc-count-hit)
+quasarzone.com##.aio-row__meta-item:has(.qc-count-hit,.qc-count-good)
+quasarzone.com##.v2-list-row__num.qc-count-good:style(visibility:hidden!important)
 
 ! web.humoruniv.com
 web.humoruniv.com,m.humoruniv.com##:is(span.nick, span[onclick^="pong2("]) > span.hu_nick_txt
@@ -4037,3 +4080,19 @@ m.bobaedream.co.kr##.main-article.id-rank
 
 ! inven rank
 www.inven.co.kr##:is(.group-hotgame,.imt_banner)
+
+! theqoo.net
+theqoo.net##.theqoo_board_table :is(th,td).m_no:last-child
+theqoo.net##:is(:is(.theqoo_document_header,.btm_area) > .count_container,.list-element > li.hit)
+
+! investing.com
+investing.com##[class^="MostPopularArticles_container__"]
+investing.com##[data-test="popular-screens-widget"]
+investing.com##div:has(> h2 > a:has-text(/^\s*인기 주식/))
+
+! enuri.com
+danawa.com,saramin.co.kr###nestads_ads_iframe_container
+
+! www.saramin.co.kr
+www.saramin.co.kr##[id^="hot100-top10-list"]
+www.saramin.co.kr##.list_meta > li:has-text(/^\s*조회수/)
