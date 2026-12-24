@@ -2027,6 +2027,7 @@ www.teamblind.com##.wrap-info > .like:style(font-size:0!important)
 www.teamblind.com##.category-label.now
 www.teamblind.com##.article-list-pre:has(h3:has-text(/^\s*\[\s*blind\s*x\s/i))
 www.teamblind.com##:is(.topic-list.only-app,.tad-footer-banner,.lst-hrside.ctside)
+www.teamblind.com##.article:has(> .topic > a[href^="https://link.coupang.com/"])
 
 ! fmkorea.com
 fmkorea.com##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
