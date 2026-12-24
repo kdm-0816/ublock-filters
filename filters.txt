@@ -4005,6 +4005,7 @@ place.naver.com##li[data-laim-exp-id$="*e"]
 place.naver.com##li:has(a[href*="//ader.naver.com/"])
 place.naver.com##li[data-laim-exp-id] ~ li:not([data-laim-exp-id]):has(li,[data-nlog-area])
 place.naver.com##li[data-laim-exp-id] :is([data-nlog-area$=".posmenu"],[data-nlog-area$="coupon"],[data-nlog-area$=".cntcard"])
+place.naver.com##li[data-laim-exp-id] a > span:has-text(/^\s*주간\s*인기\s*급상승\s*$/)
 place.naver.com##[data-nlog-area*=".hsbnr"]
 place.naver.com##.place_section:has([data-nlog-area*=".hsbnr"],[data-nlog-area^="plc_aib."],[data-nlog-area^="plc_cpr."],[data-nlog-area^="plc_rbp."],[data-nlog-area="mpl_qsa.list"])
 place.naver.com##[data-nlog-area="plc_aib.agentfloat"]
