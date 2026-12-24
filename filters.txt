@@ -478,6 +478,7 @@ biz.chosun.com##article.layout__article-main > .flex-chain-wrapper.box--bg-grey-
 biz.chosun.com##article.layout__article-main > .separator-container
 biz.chosun.com##.arcad-wrapper
 biz.chosun.com##body > div[id^="mobonDivBanner"]
+biz.chosun.com##.layout-main-aside .flex-chain-wrapper:has(:is(.flex-chain__heading-title,.font--size-md-18):has-text(/많이 본 뉴스/))
 
 ! health.chosun.com
 health.chosun.com##.hranking
@@ -581,6 +582,7 @@ premium.sbs.co.kr##.hotissueList_w > .mainContent > .mainListGroup > .mainConten
 premium.sbs.co.kr##.airclassList_w > .mainContent > .mainListGroup > .mainContent-inner > .boxModuleList_w
 premium.sbs.co.kr##.buttonLine_w
 premium.sbs.co.kr##.hotissueList_w > .mainContent > .contTitle
+premium.sbs.co.kr##.subscriptionCorner_w
 
 ! stock.mk.co.kr
 stock.mk.co.kr##.top_bar.stock_flow_sec
@@ -591,6 +593,7 @@ stock.mk.co.kr##.news_page:has(.news_detail_wrap) > :is(.news_sec.top, .news_sec
 stock.mk.co.kr##.mk_body_news_group > .set_inner:has(#news_body), .news_page .main_col:has(#news_body):style(float: none !important; max-width: var(--mixdog-width) !important; width: auto !important; margin-inline: auto !important; padding-inline: 0 !important)
 stock.mk.co.kr##.news_page .grid_custom:has(#news_body):style(display: block !important; margin-inline: 0 !important)
 stock.mk.co.kr##.news_page .news_detail_wrap:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+stock.mk.co.kr##.top_news_sec:has(> header:has-text(/많이 본 뉴스/))
 
 ! v.daum.net
 v.daum.net##.main-etc
@@ -713,6 +716,7 @@ www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,ww
 www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 www.donga.com##.view_head_setting :is(.feedback_info_wrap, .btn_reply)
 www.donga.com###search_wrap .inner > :is(.search_txt, .search_txt02)
+www.donga.com##:is(.daily_news_sec,.recommend_video)
 
 ! www.etnews.com
 www.etnews.com##.topnews
@@ -721,6 +725,7 @@ www.etnews.com##.wrap > .fullmenu
 www.etnews.com##.company_info
 www.etnews.com##.reporter_info > ul > li
 www.etnews.com##.ad_text > .related_news
+www.etnews.com##.shortform3
 
 ! www.hani.co.kr
 www.hani.co.kr###articleAdBottomWrap
@@ -740,6 +745,7 @@ www.hani.co.kr##[class*="ArticleAdTop_topAdWrapper__"]
 www.hani.co.kr##[class*="ArticleDetailView_googleBtn__"]
 www.hani.co.kr##[class*="article_taboolaWrap__"]
 www.hani.co.kr##[class*="BaseProgressBar_progress__"]
+www.hani.co.kr###articleBottomMostReadList
 
 ! www.hankookilbo.com
 www.hankookilbo.com##.no-print.py-8.text-center.justify-center.flex-col.flex
@@ -779,6 +785,7 @@ www.hankookilbo.com##.z-550
 www.hankookilbo.com##div.fixed.transition-discrete
 www.hankookilbo.com###article-view-content .no-print.ad
 www.hankookilbo.com###article-view-content > p.editor-p:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+www.hankookilbo.com##section:has(h2:has-text(/^\s*(?:많이 본 뉴스|뉴스레터)\s*$/))
 
 ! www.hankyung.com
 www.hankyung.com##.aside
@@ -803,6 +810,7 @@ www.hankyung.com##.article-wrap :is(.login-help, .google-preferences-wrap, .rela
 www.hankyung.com##.article-wrap .utility-wrap .tool-list > li:has(> button.tool.btn-comment)
 www.hankyung.com##.subscribe-banner
 www.hankyung.com##.inner > article.article-wrap:has(#articletxt) ~ div[id^="ad0"]
+www.hankyung.com##.promotion--newsletter
 
 ! www.joongang.co.kr
 www.joongang.co.kr##.ab_related_article
@@ -831,6 +839,9 @@ www.joongang.co.kr##.article_header .btn_subscribe
 www.joongang.co.kr##.article_header .goto-app-link
 www.joongang.co.kr##:where(:root:not([data-darkreader-mode])) .article_header .subhead a:style(color: inherit !important)
 www.joongang.co.kr##.sticky_menu .body > :is(.btn_comment, .reader_area)
+www.joongang.co.kr##section.chain_wrap:has(.sub_title:has-text(/^\s*(?:많이 본|공감 많은) 순/))
+www.joongang.co.kr##section.chain_wrap:has(> .aisearch_wrap)
+www.joongang.co.kr##[id^="articleMostViewed"]
 
 ! www.khan.co.kr
 www.khan.co.kr##.article-wrap > .list-wrap
@@ -862,6 +873,7 @@ www.khan.co.kr###articleBody > p.content_text:style(font-size: max(18px, 1em) !i
 www.khan.co.kr##[id^="aceplanet_"]
 www.khan.co.kr###articleBody > div:has(> iframe[src*="PelicanC"])
 www.khan.co.kr##:is(.function-wrap, header.scroll .mobile) li.reply
+www.khan.co.kr##.aside-wrap > li:has(> h2:has-text(/많이 본 뉴스|^\s*뉴스레터/))
 
 ! www.kmib.co.kr
 www.kmib.co.kr##.hidden_xs.hidden_sm.hidden_md.lline_lgnor.col_sm12.col_md12.aside
@@ -878,6 +890,7 @@ www.kmib.co.kr###view:has(#articleBody) :is(.article_top > .aside, .article_reco
 www.kmib.co.kr###view .article_top:has(#articleBody):style(display: block !important)
 www.kmib.co.kr###view .article_top > .article_view:has(#articleBody):style(width: auto !important; max-width: var(--mixdog-width) !important; padding-inline: 0 !important; margin-inline: auto !important)
 www.kmib.co.kr###articleBody:style(line-height: var(--mixdog-news-leading, 1.8) !important)
+www.kmib.co.kr##section:has(> .title_wrap:has-text(/많이 본 기사/))
 
 ! www.mk.co.kr
 www.mk.co.kr##.g-3col
@@ -927,6 +940,7 @@ www.mt.co.kr##.article-container :is(#articleMain, #articleBody, #articleTitle, 
 www.mt.co.kr###articleView, #articleView p:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.mt.co.kr##:where(:root:not([data-darkreader-mode])) li#menu-category.active:style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
 www.mt.co.kr##:where(:root:not([data-darkreader-mode])) .point:style(color: inherit !important)
+www.mt.co.kr##.category_ranking .rank
 
 ! www.munhwa.com
 www.munhwa.com##.t-none.top-banner-area
@@ -938,6 +952,7 @@ www.munhwa.com##.article-view > .article-header:style(max-width: var(--mixdog-wi
 www.munhwa.com##.article-content:has(#article-body):matches-media((min-width: 1024px)):style(display: grid !important; grid-template-columns: 100px minmax(0, var(--mixdog-width)) 100px !important; max-width: calc(var(--mixdog-width) + 200px) !important; margin-inline: auto !important)
 www.munhwa.com##.article-content > section.article-body:has(#article-body):style(max-width: 100% !important; min-width: 0 !important)
 www.munhwa.com###article-body .article-photo-wrap.align-c:style(max-width: 100% !important; margin-inline: auto !important)
+www.munhwa.com##.card:has(> h2:has-text(/^\s*(?:가장 많이 읽은 기사|뉴스레터)/))
 
 ! www.news1.kr
 www.news1.kr##.gx-0.me-lg-2.ps-lg-4.col-lg-3
@@ -951,6 +966,9 @@ www.news1.kr###articleBodyContent:style(width: auto !important; margin-inline: 0
 www.news1.kr##:where(:root:not([data-darkreader-mode])) :is(:is(.n1-fw6-title-1, .n1-fw6-title-1-1) > span, li.ticker-news-item span[class*="ticker-news"]):style(background-color: rgba(128, 128, 128, 0.25) !important; color: inherit !important)
 www.news1.kr##:where(:root:not([data-darkreader-mode])) :is(.text-info, .header-title *, .header-title2 *, .fixed-height-110 *):style(color: inherit !important)
 www.news1.kr##:where(:root:not([data-darkreader-mode])) .ticker-news-link > span:style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.news1.kr##:is(.col-lg-3,.col-6):has(> div > .n1-aside-header-title:has-text(/^\s*많이 본 뉴스/))
+www.news1.kr##.d-sm-none > div:has(> .n1-aside-header-title:has-text(/^\s*많이 본 뉴스/))
+www.news1.kr##.d-sm-none > div:has(> .n1-aside-header-title:has-text(/^\s*많이 본 뉴스/)) + .slick-slider
 
 ! www.newsis.com
 www.newsis.com##.fix
@@ -992,6 +1010,10 @@ www.ohmynews.com##.atc_view2025 .at_contents:style(font-size: max(18px, 1em) !im
 www.ohmynews.com##:where(:root:not([data-darkreader-mode])) :is(.at_contents font, .at_contents blockquote, .at_contents blockquote *, .at_contents a, a#News.gnb.on):style(color: inherit !important)
 www.ohmynews.com##:where(:root:not([data-darkreader-mode])) :is(.slick-slide span.num, span.source, .subs-btn, .subs-btn *, .link_tree *):style(color: inherit !important)
 www.ohmynews.com##:where(:root:not([data-darkreader-mode])) :is(span.name01, p.btn_list):style(background: transparent !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.5) !important)
+www.ohmynews.com##.g_box:has(.popular_title)
+m.ohmynews.com###best
+m.ohmynews.com##.txt_article:has(> h2:has-text(/^\s*인기기사/))
+m.ohmynews.com##.mov_list:has(h2:has-text(/^\s*추천 영상뉴스/))
 
 ! www.sedaily.com
 www.sedaily.com##.right-area.article-side > .theiaStickySidebar
@@ -1043,6 +1065,7 @@ www.yna.co.kr##.aside-top-bnr01
 www.yna.co.kr##:is(.aside-sticky01, .aside-sticky02)
 www.yna.co.kr##aside.bottom-banner
 www.yna.co.kr##html > ins[id^="gpt_unit_"]
+www.yna.co.kr##.main-most-news01
 
 ! www.yonhapnewstv.co.kr
 www.yonhapnewstv.co.kr##.cont-item02.article-aside
@@ -1065,6 +1088,7 @@ news.kbs.co.kr##.contents-main :is(.view-headline, .view-article, .view-reporter
 news.kbs.co.kr##.contents-layout:has(#cont_newstext) > .contents-side
 news.kbs.co.kr##:is(.view-article-like, .view-hot-click, #comment-area, .view-like, .today-hotclick, .most-viewed-news, #reply, .ad-banner, .progress-bar)
 news.kbs.co.kr###cont_newstext:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+news.kbs.co.kr##:is(.box.most-viewed,.k-recommend-news)
 
 ! imnews.imbc.com
 imnews.imbc.com##:is(#wrap, .wrap_view):style(overflow-x: clip !important)
@@ -1076,6 +1100,7 @@ imnews.imbc.com##.wrap_title:has(~ .news_cont):style(padding-inline: 0 !importan
 imnews.imbc.com##:is(.wrap_next_news, .wrap_playall, .section_mid, #commentLoc, .ad_dablebelowimoji, #commentBox, .s_ad)
 imnews.imbc.com##[class^="section_bottom_dable"]
 imnews.imbc.com##.news_cont > .news_txt:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+imnews.imbc.com##.news_theme .news_rank
 
 ! mnews.sbs.co.kr
 mnews.sbs.co.kr##:is(.end_footcont_w, .btn_float_shorts, #sbsi_bottom_sticky_ad, #page-scroll-progress, .layer-side-comment)
@@ -1091,6 +1116,8 @@ m.entertain.naver.com,m.sports.naver.com###comp_news_article ._article_content:s
 m.entertain.naver.com,m.sports.naver.com##.article_head_info [class*="ReactionButtonGroup_article_head_reaction_group"]
 m.entertain.naver.com##[class*="NewsEnd_aside_group__"]
 m.entertain.naver.com##[class*="NewsEnd_main_group__"] > [class*="_comp_feed_renderer_"]
+m.entertain.naver.com##[class*="Home_comp_main_ranking__"]
+m.sports.naver.com##.template_feed_most_viewed
 
 ! webnews --mixdog-width
 www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
@@ -1120,6 +1147,7 @@ www.nocutnews.co.kr##.con_l :is(.content, #pnlViewBox, #pnlContent):style(float:
 www.nocutnews.co.kr###pnlContent:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.nocutnews.co.kr##:where(:root:not([data-darkreader-mode])) :is(#pnlViewTop a#lbIssueTop, #divBottomByline *, #pnlContent *):style(color: inherit !important)
 www.nocutnews.co.kr##:where(:root:not([data-darkreader-mode])) :is(a#lbIssueTop, .now_b h3 a, .r_reporter_b a.name):style(color: inherit !important)
+www.nocutnews.co.kr##.r_most_b
 
 ! m.nocutnews.co.kr
 m.nocutnews.co.kr##:is(.cmost_n_layer, #divCommonRelated, #pnlIssueBottom, .most_b, .ct2, #pnlSnsView, #ifrLogin, .btn_subscribe, .footer)
@@ -1143,6 +1171,7 @@ m.edaily.co.kr##:is(.aisearchbtn, .aichat_banner, .gnb_v2_ai_search_fixedcontain
 m.edaily.co.kr##span:has(> div > iframe):not(.article_body *)
 m.edaily.co.kr##header#header:style(position: static !important)
 m.edaily.co.kr##.newsdetail > .article_body:style(line-height: var(--mixdog-news-leading, 1.8) !important)
+m.edaily.co.kr##.w_box:has(> .box_tlt:has-text(/^\s*랭킹뉴스/))
 
 ! www.asiae.co.kr
 www.asiae.co.kr##:is(.article-body__aside__wrap, #ae-chatbot-root, .user_views, .swiper-slide:has(.service-tit), [class*="recommend"], [class*="related"], footer)
@@ -1165,6 +1194,9 @@ www.dailian.co.kr##.news-contents .article:style(width: auto !important; font-si
 www.dailian.co.kr##:where(:root:not([data-darkreader-mode])) :is(.categoryLabel *, div#sort_by_recent, .news-contents .article *):style(color: inherit !important)
 www.dailian.co.kr##:where(:root:not([data-darkreader-mode])) .itemTitle *:style(color: inherit !important)
 www.dailian.co.kr##:where(:root:not([data-darkreader-mode])) .itemContainer.roundBorderContainer > div.flex:style(background-color: transparent !important)
+www.dailian.co.kr##.itemContainer:has(> .itemTitle:has-text(/^\s*추천 Shorts/))
+m.dailian.co.kr##:is(.naverRankingContainer,#ranking_5)
+m.dailian.co.kr##.photoBoxFullContainer:has(> .label:has-text(/^\s*추천 Shorts/))
 
 ! m.dailian.co.kr
 m.dailian.co.kr##:is([id^="adm-banner-"], .appraise, .rankingContainer, .rank, #comments, #btn_load_more, #sort_by_recent, .navergudock, .divtag, footer)
@@ -1183,6 +1215,7 @@ newstapa.org##:where(:root:not([data-darkreader-mode])) :is(.main-title-new, .ma
 ! www.theguardian.com
 www.theguardian.com##.top-banner-ad-container, .top-fronts-banner-ad-container, aside.ad-slot-container
 www.theguardian.com##main > section[id^="most-viewed-in-"][data-component^="most-viewed-in-"]
+www.theguardian.com###most-viewed
 
 ! www.theverge.com
 www.theverge.com##.m-ad.m-ad__dynamic_ad_unit
@@ -1193,6 +1226,7 @@ www.theverge.com##.duet--layout--rail > div:has(> .duet--layout--header-pattern)
 
 ! m.etnews.com
 m.etnews.com##main > .topnews
+m.etnews.com##section.shortform
 
 ! m.ytn.co.kr
 m.ytn.co.kr###popularArea.bx_popular_news
@@ -1211,6 +1245,7 @@ m.seoul.co.kr##.mobile-bg > article:has(.viewContent) + .view-layout-wrapper
 m.seoul.co.kr##.mobile-bg > .mobile-layout-wrapper:has(iframe[src*="tadapi.info"])
 m.seoul.co.kr###rollingAdDiv
 m.seoul.co.kr##.mobile-bg > article:has(.viewContent):style(max-width: calc(var(--mixdog-width) + 36px) !important; margin-inline: auto !important)
+m.seoul.co.kr##section:has(> .layoutBorder > .layoutTitle:has-text(/^\s*많이 본 뉴스/))
 
 ! www.segye.com
 www.segye.com##body:has(#article_txt) :is(#wps_layout1_box4, #wps_layout3_box9, #wps_layout2, .gn-bannerCC)
@@ -1218,6 +1253,22 @@ www.segye.com###contMain2:has(#article_txt), #wps_layout1:has(#article_txt) > #w
 www.segye.com,m.segye.com##:is(.viewBox2, .viewCont #contents) > :is(#outerDiv, #id_div_main)
 www.segye.com,m.segye.com##:is(.viewBox2, .viewCont #contents) > div:has(iframe[src*="white.contentsfeed.com"])
 www.segye.com,m.segye.com##:is(.viewBox2, .viewCont #contents) > p:style(line-height: var(--mixdog-news-leading, 1.8) !important)
+www.segye.com##.topNewsHead > :is(.newsHot,.newsRecom)
+
+! asiae.co.kr
+asiae.co.kr##.sec_bx02 > section:has(> h2:has-text(/^\s*많이 본 뉴스/))
+
+! sedaily.com
+sedaily.com##.card:has(> header:has-text(/^\s*많이 본 뉴스/))
+
+! ytn.co.kr
+ytn.co.kr##:is(.pop_news,.bx_popular_news)
+
+! newsis.com
+mobile.newsis.com##.listStyle03:has(> h2:has-text(/^\s*많이 본 뉴스/))
+
+! yonhapnewstv.co.kr
+yonhapnewstv.co.kr##.hot-news
 
 ! ===== 블로그·문서 =====
 
@@ -1258,6 +1309,7 @@ brunch.co.kr###ArticleView p.item_type_text:not(:has(br:only-child)) + p.item_ty
 brunch.co.kr##.wrap_cover .cover_cell > h1.cover_title:not([style*="font-size" i]):style(font-size:max(1em,var(--mixdog-blog-title,30px))!important;line-height:1.25!important)
 brunch.co.kr###ArticleView h3.item_type_text:not([style*="font-size" i],[style*="line-height" i]):style(font-size:max(1em,var(--mixdog-blog-heading,22px))!important;line-height:1.35!important)
 brunch.co.kr##.article_contents .wrap_aside:has(> .list_related > li > .link_related)
+brunch.co.kr##:is(.books-section,.writers-section,.recommended-section)
 
 ! dict.naver.com
 dict.naver.com##.gnb_mail > .gnb_ico_num
@@ -1307,6 +1359,7 @@ m.blog.naver.com##[class*="nudge_wrap__"]
 m.blog.naver.com##[class*="search__"][class*="trend_keyword__"]
 m.blog.naver.com##:is(ul[class*="masonry-infinite-grid"] > div > div:not(.virtual-column),.virtual-column > div):has([data-click-area^="fed.rp"],[data-click-area="fed.banner"],[data-click-area^="fed.trk"],[data-click-area="fed.hottopic"],[data-click-area^="fed.age"],[class^="buddy_recommend_"],[class^="feed_carousel__"],button[class^="add_btn__"]):style(height:8px!important;min-height:0!important;max-height:8px!important;margin:0!important;padding:0!important;overflow:hidden!important;visibility:hidden!important;pointer-events:none!important)
 m.blog.naver.com##.virtual-column > div:has-text(/당신을 위한 추천글|블로그씨의 추천글|내 이웃이 반응한 글|HOT TOPIC/):style(height:8px!important;min-height:0!important;max-height:8px!important;margin:0!important;padding:0!important;overflow:hidden!important;visibility:hidden!important;pointer-events:none!important)
+m.blog.naver.com##:matches-path(/^\/(?:Recommendation|PopularBlog|ClipHome)/) [class^="content__"]
 ! 2026. 11. 13. https://m.blog.naver.com/FeedList.naver — 탐색 탭, HOT TOPIC 등 묶음, 추천·이웃반응 카드 숨김
 m.blog.naver.com##nav [class^="item__"]:has(> a[href^="/Recommendation.naver"])
 m.blog.naver.com##nav [class^="nudge_wrap__"]:has(a[href^="/Recommendation.naver"])
@@ -1425,6 +1478,7 @@ sangminpark.wordpress.com##article.post #jp-relatedposts.jp-relatedposts
 section.blog.naver.com##.wrap_thumbnail_post_list > .heading.is_not_updated ~ [ng-if="!blogHomeCtrl.isBuddyPost"]
 section.blog.naver.com##.nothing_updatedpost > .category_home
 section.blog.naver.com##.nothing_updatedpost > .title:style(max-height:1lh!important;overflow:hidden!important)
+section.blog.naver.com##:matches-path(/^\/(?:ThemePost|HotTopic|thisMonth)/i) #content
 ! .header_service와 자식 .inner 유지: 조상 예외에 따라 중복 여부가 달라짐.
 section.blog.naver.com##.hot_topic
 section.blog.naver.com##div.area_guide > .title
@@ -1606,6 +1660,10 @@ bbs.ruliweb.com,m.ruliweb.com##:is(.ti_wrapper, .mo_ad_main_ti_wrapper):has(.adr
 bbs.ruliweb.com##.user_view_target > .type_i:has(.profile_image)
 bbs.ruliweb.com##.user_view_target .user_info > p:has(> a.nick, > .attend, > .exp_text)
 bbs.ruliweb.com##.user_view > .user_view_target:style(min-height: 0 !important)
+bbs.ruliweb.com,m.ruliweb.com##:is(th,td,span):is(.recomd,.hit)
+bbs.ruliweb.com,m.ruliweb.com##.info > .recomd + .text_bar
+bbs.ruliweb.com,m.ruliweb.com##.user_info > p:has-text(/^\s*(?:추천|조회)/)
+bbs.ruliweb.com,m.ruliweb.com##footer .flex > div:has(> h3:has-text(/인기/))
 
 ! cafe.naver.com
 cafe.naver.com##.CommentBox
@@ -1688,6 +1746,8 @@ gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkm
 gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) :is(table.gall_list, table.gall_list th, .comment_box, .cmt_write_box, .imgwrap > .num):style(border-color: rgba(128, 128, 128, 0.5) !important)
 gall.dcinside.com##:is(.sp_img, .icon_img, .checkmark):style(filter: grayscale(100%) !important)
 gall.dcinside.com##.gall_writer[data-uid=""][data-ip]:not([data-ip=""]) .nickname > em
+gall.dcinside.com##:is(td,span):is(.gall_count,.gall_recommend,.gall_reply_num)
+gall.dcinside.com##.gall_list th:has-text(/^\s*(?:조회|추천)\s*$/)
 
 ! m.cafe.naver.com
 m.cafe.naver.com##.type_mini.subscribe_layer_wrap
@@ -1741,6 +1801,7 @@ m.dcinside.com##li.list-nick > span:only-child:not(.sp-nick)
 m.dcinside.com##.ginfo-area > button.nick:has(+ span.ip, + span:not([class])):style(font-size: 0 !important; min-width: 24px !important; --mixdog-guest-menu: "⋯" !important)
 m.dcinside.com##.ginfo-area > button.nick::after:style(content: var(--mixdog-guest-menu, normal) !important; font-size: 14px !important)
 m.dcinside.com##section.grid:has(> .view-btm-con)
+m.dcinside.com##:is(.ginfo,.ginfo2) > li:not(.list-nick):has-text(/^\s*(?:조회|추천)/)
 
 ! m.ppomppu.co.kr
 m.ppomppu.co.kr##div.thumb_sec span.names
@@ -1749,6 +1810,7 @@ m.ppomppu.co.kr###m_view_bottom_f_1:has(> ins.adsbygoogle)
 m.ppomppu.co.kr##.bbs.view .info > .info_profile
 m.ppomppu.co.kr##:is(.bbs.view .info > .info_profile + span.ct, .cmAr .com_name_writer) > a:has(> .nlevel)
 m.ppomppu.co.kr##.cmAr .com_name:has(.com_name_writer > a > .nlevel):style(display: flow-root !important)
+m.ppomppu.co.kr##:is(.best-board,.board-consult)
 
 ! m.ruliweb.com
 m.ruliweb.com##:where(:root:not([data-darkreader-mode])) header#header > div.top_wrapper:style(background-color: rgb(85, 85, 85) !important)
@@ -1763,6 +1825,8 @@ mlbpark.donga.com##:is(.tbl_type01, .view_head, .reply_list, .lists) .photo:has(
 mlbpark.donga.com##:is(#left_ad_chg, #left_ad_chg2, .contents > .naver_power, .contents > .naver_place, .contents .hotdeal_slot, .view_context > :is(.view_adtop, #naverTrendM), #wrap > :is(.addDsp, .ad_con01))
 mlbpark.donga.com##.view_context > .burning:has(> .burning_cont)
 mlbpark.donga.com###container .contents > .left_cont:has(.tbl_type01, .view_context):style(float: none !important; margin-inline: auto !important)
+mlbpark.donga.com##td > .viewV
+mlbpark.donga.com##table :is(th,td):has-text(/^\s*조회\s*$/)
 
 ! msign.dcinside.com
 msign.dcinside.com##div.ft-util > [href]
@@ -1896,6 +1960,7 @@ www.ppomppu.co.kr##.exchange-rates-header
 www.ppomppu.co.kr##.agent
 www.ppomppu.co.kr##.topTitle-profile
 www.ppomppu.co.kr##:is(a.baseList-name, div.list_name, li.topTitle-name)
+ppomppu.co.kr##:is(.baseList-views,.baseList-rec,.rec_view)
 
 ! www.reddit.com
 www.reddit.com##.nd-visible.pt-\[var\(--page-y-padding\)\].overflow-visible > faceplate-tracker
@@ -1973,6 +2038,10 @@ fmkorea.com##:where(:root:not([data-darkreader-mode])) :is(.bd :is(a, span, td, 
 fmkorea.com##:is(.bd_lst .fm_popular, .fm_vote > .use_new_voted_count)
 fmkorea.com##.fdb_itm.re .xe_content > a.findParent:first-child:style(display: inline-block !important; font-size: 0 !important; line-height: 1 !important)
 fmkorea.com##.fdb_itm.re .xe_content > a.findParent:first-child::before:style(content: "↩" !important; font-size: 16px !important)
+fmkorea.com##.bd_lst td.m_no
+fmkorea.com##.bd_lst th:has-text(/^\s*(?:조회|추천)\s*$/)
+fmkorea.com##.info > span:has(> .fa-eye,> .fa-star)
+fmkorea.com##.btm_area > .side > span:has-text(/^\s*(?:조회|추천) 수/)
 
 ! m.fmkorea.com
 m.fmkorea.com##:where(:root:not([data-darkreader-mode])) :is(.hd, footer > ul.ft):style(background-color: rgb(85, 85, 85) !important)
@@ -1988,6 +2057,24 @@ arca.live##.nav-channel-search-wrapper input::placeholder:style(opacity: 0 !impo
 
 ! 빈 검색창 추천 목록
 arca.live##.nav-channel-search-wrapper:has(input:placeholder-shown) > .nav-channel-search-result
+
+! bbs.ruliweb.com nav
+bbs.ruliweb.com###nav h4:has-text(/^\s*많이 본/)
+m.ruliweb.com##:is(.hot_list,#m_hit_photo)
+m.ruliweb.com##.native_visited_game_board_item:has(.native_visited_game_board_badge)
+fmkorea.com##.li .voted_count
+
+! section.cafe.naver.com
+section.cafe.naver.com##:is(.editors_pick,.home_theme)
+section.cafe.naver.com##.btn_gnb:has(.gnb_name:has-text(/^\s*인기글/))
+section.cafe.naver.com##.btn_snb:has-text(/^\s*(?:인기 팬카페|카페 랭킹)/)
+m.cafe.naver.com##article:has([class*="_recommendBadgeAnchor_"])
+m.cafe.naver.com##section:has(> div > h2:has-text(/^\s*주제별 인기 카페/))
+m.cafe.naver.com##[class*="_tabList_"] > li:has-text(/^\s*인기글/)
+m.cafe.naver.com##.WebArticle span.no:has-text(/^\s*조회/)
+
+! mlbpark.donga.com best
+mlbpark.donga.com##.today_layer_obj
 
 ! ===== 쇼핑 =====
 
@@ -3172,6 +3259,7 @@ claude.ai##.max-w-2xl.max-md\:pt-4.gap-7.items-center.flex-col.w-full.flex.mx-au
 ! cnutoday.jnu.ac.kr
 cnutoday.jnu.ac.kr##.sticky
 cnutoday.jnu.ac.kr##.banner-zone.msc
+cnutoday.jnu.ac.kr,today.jnu.ac.kr##.notice-rank
 
 ! coinness.com
 coinness.com##.pb-\[36px\].pt-\[24px\].px-\[43px\].border-exchange-line2.border-t.justify-center.items-center.min-w-\[1040px\].flex
@@ -3191,12 +3279,16 @@ comic.naver.com##[class*="GlobalNavigationBar__creators_area--"]
 ! community.linkareer.com
 community.linkareer.com##.ad-container
 community.linkareer.com##:is(tr.rc-table-row:not(.rc-notice), .post-author-info, .cmt-header-root) button.nickname-text
+community.linkareer.com##.best-story-wrapper
 
 ! community.weport.co.kr
 community.weport.co.kr##[src="https://next.weport.co.kr/weport/banner/community-right-random-banner"]
+community.linkareer.com,community.weport.co.kr##.post-info-wrapper :is(.views,.likes)
 
 ! contents.premium.naver.com
 contents.premium.naver.com##.container_aside_inner > :is(.ranking_content_card_wrap,.viewer_channel_list_wrap)
+contents.premium.naver.com##:is(.premiumhome_channel_top,.premiumhome_pick_content,.premiumhome_ranking)
+contents.premium.naver.com##.premiumhome_single_content:has-text(/^\s*이번 주 많이 판매된/)
 
 ! discord.com
 discord.com##.scrollerBase_d125d2.thin_d125d2.scroller__7d20c
@@ -3297,6 +3389,8 @@ linkareer.com##[class*="PageLayout-desktop__StyledWrapper"]:has([class*="ScreenH
 linkareer.com##[class*="ScreenHome-desktop__"] > aside:has(> [class*="RecruitmentWarningBanner__"]):matches-media((max-width: 1499px)):style(display: flex !important; align-items: center !important; gap: 20px !important)
 linkareer.com##[class*="ScreenHome-desktop__"] > aside > :is([class*="RecruitmentWarningBanner__"],[class*="RightBanner__"]):matches-media((max-width: 1499px)):style(position: static !important)
 community.linkareer.com##.appInstall
+linkareer.com##:is(.view-count,.hot-tag,a.popular-list,[class*="FamousActivities__"])
+linkareer.com##.right-section > article:has(> [class*="RecommendEducationTitle"])
 
 ! litomi.cc
 litomi.cc##.pb-0.p-2.gap-2.flex-col.flex > .gap-2.flex-col.flex
@@ -3330,6 +3424,7 @@ map.naver.com##.around_wrap
 map.naver.com##.list_bubble_keyword
 map.naver.com##[class*="StyledMapsBlogNotice-sc-"]:has(.notice_btn_wrap)
 map.naver.com##.home_scroll > :is(.promotion_roundup,[class*="StyledSmartAround-sc-"])
+map.naver.com##[class*="StyledNudgeDot-sc-"]
 
 ! mbiz.heraldcorp.com
 mbiz.heraldcorp.com##.index_series
@@ -3403,6 +3498,7 @@ orbi.kr##:is(.author-text, .author-wrap, .author-action-wrap, .depth .meta-wrap)
 orbi.kr##:is(.author-text, .author-wrap, .author-action-wrap, .depth .meta-wrap) a.nickname:not(:has(.grade_name.admin)) + span.imin
 orbi.kr##.post-li .meta > .member-label:not(:has(.grade_name.admin))
 orbi.kr##:is(.author-wrap, .depth, .post-li) > .global-avatar-wrap
+orbi.kr##.author-wrap dt:has-text(/^\s*조회수/)
 
 ! parcel.epost.go.kr
 parcel.epost.go.kr##.chat_floating
@@ -3483,6 +3579,7 @@ www.aitimes.kr##.reply-comment > .cmt-header
 ! www.ajunews.com
 www.ajunews.com##aside
 www.ajunews.com##.view_bottom_cont
+www.ajunews.com##section:has(> h3:has-text(/^\s*랭킹 뉴스/))
 
 ! www.economytalk.kr
 
@@ -3490,6 +3587,8 @@ www.ajunews.com##.view_bottom_cont
 www.electimes.com##.side.grid
 www.electimes.com###article-view-content-div > div.ad-template
 www.electimes.com###article-view .float-center > .clearfix > article.box-skin
+www.aitimes.kr,times.kaist.ac.kr,weekly.chosun.com,www.economytalk.kr,www.electimes.com,www.s-journal.co.kr##.box-skin:has(> header:has-text(/많이 본 뉴스|인기기사|인기뉴스|인기 TOP|BEST TOP/))
+www.kpanews.co.kr###emoji-for
 
 ! www.epost.go.kr
 www.epost.go.kr##.m_slide_wrap
@@ -3542,6 +3641,7 @@ www.jejutwn.com##.m_arv_008
 www.jejutwn.com##.m_radius.m_ext_005
 www.jejutwn.com##.m_radius.m_arv_002
 www.jejutwn.com##.f_box > .aside_box:has(.art_list)
+www.jejutwn.com##.stkw > div:has-text(/^\s*랭킹뉴스/)
 
 ! www.jobplanet.co.kr
 www.jobplanet.co.kr##.space-y-\[20px\].w-\[300px\].min-h-\[50px\]
@@ -3572,6 +3672,7 @@ www.kyeongin.com##.article > .comment-wrap
 www.kyeongin.com##.m-none.footer-sitemap
 www.kyeongin.com##.footer-top
 www.kyeongin.com###svcad_37
+www.kyeongin.com##.bottom-newsletter-box
 
 ! www.lec.co.kr
 www.lec.co.kr##article.design-7.box-skin:nth-of-type(1)
@@ -3661,9 +3762,11 @@ www.urijob.co.kr###fSearch > .Container a:has(img[alt="MainFreepassImg"])
 
 ! www.veritas-a.com
 www.veritas-a.com##div.row > div.col > .ad-view
+www.veritas-a.com###bestView-box
 
 ! www.wikitree.co.kr
 www.wikitree.co.kr##.content_right_wrap
+www.wikitree.co.kr##section:has(> h2:has-text(/네이티브 광고/))
 
 ! www.yogiyo.co.kr
 www.yogiyo.co.kr##.signupbox
@@ -3727,6 +3830,9 @@ m.series.naver.com##.book_end_info > :is(.scu_star,.scu_num,.scu_num + .info_v2,
 
 ! m.series.naver.com
 m.series.naver.com###header_search_area ._suggest_layer
+m.series.naver.com##.lego_banner_main:has(.BookStoreAppLauncher)
+m.series.naver.com##.genrePopularProduct-ct
+m.series.naver.com##.more_content > .end_tit:has-text(/인기 웹소설/)
 
 ! ridibooks.com
 ridibooks.com##form[role="search"] div:has(> ul a[href*="_s=instant"]) > :is(hr,span,ul)
@@ -3794,6 +3900,7 @@ stackoverflow.com###answers > .zone-container-main:has(> #dfp-bmlb)
 stackoverflow.com##.zone-container-native-comment:has(> [id^="dfp-nativecomment-"].everyoneloves__native-comment)
 stackoverflow.com###hot-network-questions
 stackoverflow.com###left-sidebar .nav-links > li:has(> div > a[href^="https://stackoverflow.co/lp/stack-internal-signup?"])
+stackoverflow.com,superuser.com###hot-network-questions
 
 ! letterboxd.com
 letterboxd.com###pw-oop-bottom_rail
@@ -3810,6 +3917,7 @@ www.rottentomatoes.com##[data-qa="trending-bar-list"] > li:has(> a[href^="https:
 myanimelist.net###D_300x250_1.ad-sas[data-ad-id]
 myanimelist.net###D_300x250_2.ad-sas[data-ad-id]
 myanimelist.net##div.widget-content:has(> .widget.mxj.right):has(> h2 a[href="https://mxj.myanimelist.net/"])
+myanimelist.net##:is(.popular_ranking,.footer-ranking)
 
 ! www.melon.com
 www.melon.com###mainPop.d_main_pop2:has(> .main_baner a[href^="https://www.melon.com/buy/"]):not(:has(a:not([href^="https://www.melon.com/buy/"],[href^="https://ticket.melon.com/performance/"])))
@@ -3828,6 +3936,7 @@ today.jnu.ac.kr##.banner-zone.msc
 ! www.ekn.kr
 www.ekn.kr##.right-wrap > .sub-cont-right-area:has(.live-news)
 www.ekn.kr##.right-wrap > aside:has(.live-top-wrap)
+www.ekn.kr##[class*="ekn-global-hotnews"]
 
 ! biz.heraldcorp.com
 biz.heraldcorp.com##.section_view > :is(.sympathy, .thistime_news)
@@ -3837,6 +3946,7 @@ biz.heraldcorp.com##body:has(#articleText) .hbanner_right_wing_following:has(.ho
 
 ! m.news.nate.com
 m.news.nate.com##.news_point > .section:has(> .rankingModule.sports)
+m.news.nate.com##:is(.rank_list,.pann_list)
 
 ! m.etoday.co.kr
 m.etoday.co.kr##.rankNewsWrap
@@ -3850,9 +3960,14 @@ m2.melon.com##.main_home > .top-banner:has(a.top-banner-item[href="https://m.app
 ! www.clien.net
 www.clien.net,m.clien.net##:is(.list_author > :is(.nickname, .list_nickname, .nickimg), :is(.post_contact, .comment_info) .contact_name > .nickname)
 www.clien.net,m.clien.net##:is(.content_list, .view_list) > :is(.list_item.hongbo, .hongbo_list)
+clien.net##:is(.list_hit,.view_count:not(.date,.ip),span.view_symph,.symph_count)
+m.clien.net##.list_symph
+www.clien.net##.list_symph.view_symph:style(visibility:hidden!important)
 
 ! www.bobaedream.co.kr
 www.bobaedream.co.kr##:is(td.author02 > :is(.author, .author_level), td.author > span.author, .writerProfile .proCont > a.nickName, dt > span.name > span.author)
+www.bobaedream.co.kr##td:is(.recomm,.count)
+www.bobaedream.co.kr##th:has-text(/^\s*(?:조회|추천)\s*$/)
 
 ! m.bobaedream.co.kr
 m.bobaedream.co.kr##.article-tit .util2 > .info > span:has(+ button)
@@ -3863,12 +3978,60 @@ m.bobaedream.co.kr##ul.rank .info > a[href*="/board/bbs_view/"] > .txt2 > span.b
 www.inven.co.kr##td.user:has(> .layerNickName):style(visibility: hidden !important)
 www.inven.co.kr##:is(.articleInfo > .articleWriter, .articleContent .inventory-section .txt_info > p.nickname)
 www.inven.co.kr,m.inven.co.kr##.cmtMain .cmtOne .title > span.nickname
+www.inven.co.kr##.board-list td:is(.view,.reco)
+www.inven.co.kr##.board-list th:has-text(/^\s*(?:조회|추천)\s*$/)
 
 ! m.inven.co.kr
 m.inven.co.kr##:is(.bbs-top .info > div.nick, .li-wrap .user_info > span.nick, .inventory-mobile-content > p.nickname)
+www.inven.co.kr##.emoji_area
+m.inven.co.kr##:is(.webzine-article-rank,.hot-recom,.emoji_area)
 
 ! quasarzone.com
 quasarzone.com##:is(.aio-view-head__nick, .aio-row__nick).user-nick-wrap
 
 ! web.humoruniv.com
 web.humoruniv.com,m.humoruniv.com##:is(span.nick, span[onclick^="pong2("]) > span.hu_nick_txt
+web.humoruniv.com##td.li_und
+web.humoruniv.com##td.pd_t3:has-text(/^\s*(?:조회|추천|반대)\s*$/)
+
+! m.map.naver.com
+m.map.naver.com##[class^="_app_link_layer_"]
+m.map.naver.com##[class*="_btn_go_app_"]
+m.map.naver.com##[class^="_btn_like_"]
+
+! place.naver.com
+place.naver.com##li[data-laim-exp-id$="*e"]
+place.naver.com##li:has(a[href*="//ader.naver.com/"])
+place.naver.com##li[data-laim-exp-id] ~ li:not([data-laim-exp-id]):has(li,[data-nlog-area])
+place.naver.com##li[data-laim-exp-id] :is([data-nlog-area$=".posmenu"],[data-nlog-area$="coupon"],[data-nlog-area$=".cntcard"])
+place.naver.com##[data-nlog-area*=".hsbnr"]
+place.naver.com##.place_section:has([data-nlog-area*=".hsbnr"],[data-nlog-area^="plc_aib."],[data-nlog-area^="plc_cpr."],[data-nlog-area^="plc_rbp."],[data-nlog-area="mpl_qsa.list"])
+place.naver.com##[data-nlog-area="plc_aib.agentfloat"]
+
+! news.daum.net
+news.daum.net##:is(.box_board_best,.box_trendranking)
+
+! orbi.kr main
+orbi.kr##.panel:has(> .panel-head h2:has-text(/오늘의 추천 글/))
+
+! comic.naver.com recommend
+comic.naver.com##.component_wrap:has(> [class*="ComponentHead__component_head--"]:has-text(/추천|취향 저격|실시간 인기/))
+m.comic.naver.com##.section_rising
+
+! www.clien.net gallery
+www.clien.net##.section_list.gallery:has(> h2:has-text(/추천 갤러리/))
+
+! hackers.co.kr
+www.hackers.co.kr###ranking_header
+m.hackers.co.kr##.rank-sch-wrap
+www.hackers.co.kr##:is(th.hit_hover,td.hit)
+
+! www.alba.co.kr
+m.alba.co.kr##:is(#RankingJob,.hot-brand)
+
+! bobaedream.co.kr
+www.bobaedream.co.kr##:is(.main-section.best,.side-section.community)
+m.bobaedream.co.kr##.main-article.id-rank
+
+! inven rank
+www.inven.co.kr##:is(.group-hotgame,.imt_banner)
