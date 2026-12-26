@@ -10,10 +10,6 @@
 ! 전체 사이트
 ##[class^="RankMark_rank"]
 
-! 빈 검색창 추천 목록
-##[role="search"]:has(:is(input:not([type]),input[type="text"],input[type="search"],textarea):placeholder-shown) [role="listbox"]
-##form:has(input[type="search"]:placeholder-shown) [role="listbox"]
-
 ! ===== 네트워크 =====
 
 ! ac-p1.namu.la
@@ -236,6 +232,7 @@ m.naver.com##.type_round_card.comp_menu_container
 m.naver.com##.brick-vowel
 m.naver.com##.section_service
 m.naver.com##.section_notice
+m.naver.com###MM_logo .sha_service > .sha_tooltip:has(> .sha_btn_close[data-nlog-area="header.aside.tooltip_close"])
 
 ! m.search.naver.com
 m.search.naver.com##.fds-clip-nx-header-sizing.sds-comps-full-layout.sds-comps-vertical-layout
@@ -422,7 +419,11 @@ m.daum.net###daumHead > .d_trendrank
 m.daum.net###daumHead .aside_feed > :is(.item_plus,.item_loop)
 m.daum.net###channel_news_top > .out_ibox > :is(.box_personal.box_rtnews, .box_shorts, .box_trendrank, .box_shoppingtab.box_trendsp, .box_most, .box_today)
 m.daum.net###channel_news_top > .out_ibox > .box_g:has(> axz-ad-widget:only-child)
-m.daum.net###channel_news_top > .out_ibox > div:has(> .mtop-diy-doc > [data-tiara-layer="community-board-popular"])
+m.daum.net###channel_news_top > .out_ibox > div:has(.mtop-diy-doc > [data-tiara-layer="community-board-popular"])
+m.daum.net###daumSearch #wrapDaumSearchInput.type_ai .btn_ai
+m.daum.net###daumSearch #wrapDaumSearchInput.type_ai .inner_search:style(padding-right: 87px !important)
+m.daum.net###daumSearch #wrapDaumSearchInput.type_ai .btn_sch:style(right: 10px !important)
+m.daum.net###daumSearch #wrapDaumSearchInput.type_ai .btn_reset:style(right: 60px !important)
 m.daum.net###daumSearch .box_suggest
 
 ! 다음 통합검색
@@ -1351,10 +1352,12 @@ ko.wikipedia.org##.banner-container
 m.blog.naver.com##[class^="buddy_recommend_list__"] > ul
 m.blog.naver.com##[class^="buddy_recommend_list__"] > [class^="recommend_list_title__"] > p
 m.blog.naver.com##.popup_da_wrap
-m.blog.naver.com###blog_fe_feed [class^="recommend_section__"]
+m.blog.naver.com###blog_fe_feed :is([class^="recommend_section__"],[class^="PostBlockBase__recommend_section--"],[class^="PostBlock__recommend_section--"])
+m.blog.naver.com###blog_fe_feed #ad-bottom-banner-slot
 m.blog.naver.com##[class^="banner_wrap__"]
 m.blog.naver.com##[class^="feed_banner_wrap__"]
-m.blog.naver.com##[class^="interact_section__"] [class^="num__"]
+m.blog.naver.com##:is([class^="interact_section__"],[class^="Interact__interact_section--"]) :is([class^="num__"],[class^="Interact__num--"])
+m.blog.naver.com###blog_fe_feed button[data-click-area="fed.bpreply"] > [class^="num__"]
 m.blog.naver.com##[class*="search_recent_keyword_wrap__"]
 m.blog.naver.com##button[class^="sort_wrap__"]
 m.blog.naver.com##[class*="nudge_wrap__"]
@@ -1529,8 +1532,12 @@ tistory.com###entry-view article.mobile-article > .blogview_content > p:is([data
 ! 빈 검색창 추천 문구
 namu.wiki###searchInput::placeholder:style(opacity: 0 !important)
 
-! 빈 검색창 추천 목록
-namu.wiki###searchInput:placeholder-shown + .v-autocomplete-list
+! 검색창과 연결된 제안 목록
+~wikipedia.org##:is(input[type="search"],input[role="searchbox"],input[name="q"],textarea[name="q"],input[name="query"],input[name="search"],input[name="keyword"]):is(:focus,:placeholder-shown) + [role="listbox"]:not(select,[aria-multiselectable],:has(input,textarea,select,button[type="submit"]))
+~wikipedia.org##:is(search,[role="search"],form):has(:is(input[type="search"],input[role="searchbox"],input[name="q"],textarea[name="q"],input[name="query"],input[name="search"],input[name="keyword"]):is(:focus,:placeholder-shown)) :is([role="listbox"][id*="suggest" i],[role="listbox"][id*="autocomplete" i],[class~="autocomplete-suggestions"],[class~="autocomplete-results"],[class~="search-suggestions"],[class~="search-suggest"],[id="search-suggestions"],[id="search-autocomplete"],[data-testid="search-suggestions"]):not(select,[aria-multiselectable],:has(input,textarea,select,button[type="submit"]))
+~wikipedia.org##:is(search,[role="search"],form[action*="/search" i]) :is(input:not([type]),input[type="text"],input[type="search"],textarea):focus + [role="listbox"]:not(select,[aria-multiselectable],:has(input,textarea,select,button[type="submit"]))
+~wikipedia.org##:is(search,[role="search"],form[action*="/search" i]):has(:is(input,textarea):focus:is([aria-autocomplete="list"],[aria-autocomplete="both"])[aria-controls]) [role="listbox"]:not(select,[aria-multiselectable],:has(input,textarea,select,button[type="submit"])):has(> [role="option"][id*="suggest" i],> [role="option"][id*="autocomplete" i])
+namu.wiki###searchInput + .v-autocomplete-list
 
 ! www.merriam-webster.com
 www.merriam-webster.com##.adthrive-ad, #main-banner-ad-container, [id^="mw-ad-slot-"]
@@ -1620,6 +1627,7 @@ arca.live##:where(:root:not([data-darkreader-mode])) :is(.article-info .body, .a
 arca.live##:where(:root:not([data-darkreader-mode])) :is(.alert, .pagination .page-item.active > .page-link, .btns-board .btn-danger):style(background: transparent !important; color: inherit !important; border-color: rgba(128, 128, 128, 0.5) !important)
 arca.live##.pagination .page-item.active > .page-link:style(font-weight: bold !important)
 arca.live##span.user-info
+arca.live##.vrow :is(.vcol.col-view,.vcol.col-rate,.col-title .comment-count)
 
 ! bbs.ruliweb.com
 bbs.ruliweb.com##.side_wrapper
@@ -1751,6 +1759,8 @@ gall.dcinside.com##:is(.sp_img, .icon_img, .checkmark):style(filter: grayscale(1
 gall.dcinside.com##.gall_writer[data-uid=""][data-ip]:not([data-ip=""]) .nickname > em
 gall.dcinside.com##:is(td,span):is(.gall_count,.gall_recommend,.gall_reply_num)
 gall.dcinside.com##.gall_list th:has-text(/^\s*(?:조회|추천)\s*$/)
+gall.dcinside.com##.gall_list .gall_tit > a.reply_numbox > .reply_num:style(font-size: 0 !important)
+gall.dcinside.com##.gall_list .gall_tit > a.reply_numbox > .reply_num::after:style(content: "댓글" !important; font-size: 12px !important)
 
 ! m.cafe.naver.com
 m.cafe.naver.com##.type_mini.subscribe_layer_wrap
@@ -1782,7 +1792,6 @@ m.dcinside.com##div.ft-util > [href]
 m.dcinside.com##.swiper-wrapper.menu-scroll-lst
 m.dcinside.com##.blue.lt
 m.dcinside.com##.reco-cicle-lst
-m.dcinside.com##section.grid > .md-tit-box > .md-tit
 m.dcinside.com##.reco-icon-lst
 m.dcinside.com##.ft-color.tab-basic > .tab-lst
 m.dcinside.com##.cbg_b4b4e1.txtdccon.written_dccon
@@ -1804,7 +1813,11 @@ m.dcinside.com##li.list-nick > span:only-child:not(.sp-nick)
 m.dcinside.com##.ginfo-area > button.nick:has(+ span.ip, + span:not([class])):style(font-size: 0 !important; min-width: 24px !important; --mixdog-guest-menu: "⋯" !important)
 m.dcinside.com##.ginfo-area > button.nick::after:style(content: var(--mixdog-guest-menu, normal) !important; font-size: 14px !important)
 m.dcinside.com##section.grid:has(> .view-btm-con)
+m.dcinside.com##section.grid:not(:has(> .sch-lst,> .flex-gall-lst,> .outside-search-box)) > .md-tit-box > .md-tit
+m.dcinside.com##section.grid.clkhigh:has(> #topNaverAD)
 m.dcinside.com##:is(.ginfo,.ginfo2) > li:not(.list-nick):has-text(/^\s*(?:조회|추천)/)
+m.dcinside.com##.gall-detail-lst a.rt[href$="#comment_box"] > span.ct:style(font-size: 0 !important)
+m.dcinside.com##.gall-detail-lst a.rt[href$="#comment_box"] > span.ct::after:style(content: "댓글" !important; font-size: 12px !important)
 m.dcinside.com##:matches-path(/^\/(?:\?.*)?$/) section.grid:is(.rank-group,.rtb10,.gall-group,.media-group)
 
 ! m.ppomppu.co.kr
@@ -2075,8 +2088,16 @@ dcinside.com,reddit.com,arca.live,cafe.naver.com,ruliweb.com,ppomppu.co.kr,fmkor
 reddit.com##input[name="q"]::placeholder:style(opacity: 0 !important)
 arca.live##.nav-channel-search-wrapper input::placeholder:style(opacity: 0 !important)
 
-! 빈 검색창 추천 목록
-arca.live##.nav-channel-search-wrapper:has(input:placeholder-shown) > .nav-channel-search-result
+! 검색창과 연결된 제안 목록
+arca.live##.nav-channel-search-wrapper > .nav-channel-search-result
+
+! 디시인사이드 검색
+www.dcinside.com,gall.dcinside.com,search.dcinside.com##.top_search + .auto_wordwrap
+www.dcinside.com,gall.dcinside.com###search_wrap > form.sch_smit + .auto_wordwrap
+search.dcinside.com##.small_searchbox > .auto_wordwrap.small
+search.dcinside.com##.power_link.ad_premium
+search.dcinside.com##.right_content .content_box:is(.r_timebest,.r_dcmedia,.r_recommend)
+m.dcinside.com###search_wrap3 #search_resultLayer
 
 ! bbs.ruliweb.com nav
 bbs.ruliweb.com###nav h4:has-text(/^\s*많이 본/)
@@ -2572,6 +2593,7 @@ www.coupang.com##.gw_promotion.carousel-widget-container
 www.coupang.com##.also-view
 www.coupang.com##.product-btf-container :is(.also-bought,#brandOtherProducts,.sdp-bottom-banner,.sc-item-list-widget)
 www.coupang.com##:is(.product-review,.sdp-review,#sdpReview,#prod-review-nav-link,.rating-count-txt,.rating-star-container,a[data-navbar-value="review"])
+www.coupang.com##:is(#btf-qna,#navigation-tabs > a[data-navbar-value="qna"])
 www.coupang.com###navigation-tabs:has(> a[data-navbar-value="review"]) > a[data-navbar-value]:not([data-navbar-value="review"]):style(flex-grow: 1 !important; min-width: max-content !important)
 www.coupang.com##.seller-info > div:has-text(/^판매자\s*평가/)
 www.coupang.com##.prod-atf-contents > div:has(> strong:first-child):has-text(/^PC에서도 간편한 결제/)
@@ -2582,7 +2604,7 @@ www.coupang.com##.price-layout-normal > .twc-flex:has(> .twc-cursor-pointer):has
 www.coupang.com##:is([class*="ProductUnit_productName"],h1.product-title):style(word-break: keep-all !important; overflow-wrap: anywhere !important)
 www.coupang.com##h1.product-title:style(font-weight: 600 !important; margin-block-end: 8px !important)
 www.coupang.com##[class*="PriceArea_priceArea__"] div.custom-oos.fw-font-bold:has-text(/^\s*\d{1,3}%\s*$/)
-www.coupang.com##.option-table-list__nudges:has(> .option-table-nudges__item--most_purchased:only-child)
+www.coupang.com##.option-table-nudges:has(> :is(.option-table-nudges__item--discount_ends_soon,.option-table-nudges__item--most_purchased))
 www.coupang.com##:is([class*="PriceArea_priceArea__"] div.custom-oos.fw-font-bold > span:only-child,.price-container-v2 .price-layout-container .twc-text-nowrap:not(.twc-line-through),.option-table-list__option-price > span:not([class])):style(color: light-dark(#000, #fff) !important; font-variant-numeric: tabular-nums !important)
 www.coupang.com##[class*="ProductUnit_productInfo__"] > [class*="RankMark_rank"]
 www.coupang.com##:is([class*="PriceInfo_discountRate__"],[class*="PriceInfo_discountText__"],[class*="PriceInfo_basePrice__"])
@@ -2770,6 +2792,8 @@ m.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(a#tab-btf-0.c-tab__l
 m.11st.co.kr##:where(:root:not([data-darkreader-mode])) :is(.c-include-fixed button, ul.c-compare-list span[class*="c-button"], ul.c-graph span.c-graph__data):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
 
 ! item.gmarket.co.kr
+item.gmarket.co.kr##.vip-detailinfo_banner:has(a[href^="https://rpp.gmarket.co.kr/"]):not(:has(a[href*="help.gmarket.co.kr/"]))
+item.gmarket.co.kr###vipSmileFreshPromotionAdsLayer
 item.gmarket.co.kr##:is(.price_original .text__discount-rate, .box__membership-reward, #coreGiftToolTip, .box__rating-information, .box__item-score, #footer, .box__footer)
 item.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(.box__price, .box__vip-notice, .box__item-information, .vip-detailinfo, .location-navi, .shoptit, #box__schedule-contents, .box__txt-information, .vip-detailinfo_banner, .vip-detailarea, .vip-detailarea_productinfo) *:style(color: inherit !important)
 item.gmarket.co.kr##:where(:root:not([data-darkreader-mode])) :is(#coreInsOrderBtn, #wingInsOrderBtn, div#vip-tab_detail div.vip-detailinfo, .box__detail-view button, .box__graph > span, #skip-navigation a):style(background-color: rgba(128, 128, 128, 0.2) !important; color: inherit !important; border: 1px solid rgba(128, 128, 128, 0.6) !important)
@@ -2861,7 +2885,7 @@ m.ypbooks.co.kr###header .box--keyword-result
 ! 빈 검색창 추천 문구
 www.yes24.com##input#query::placeholder:style(opacity: 0 !important)
 
-! 빈 검색창 추천 목록
+! 검색창과 연결된 제안 목록
 www.yes24.com###keywordAd
 coupang.com##.header-searchForm input.headerSearchKeyword::placeholder:style(opacity: 0 !important)
 coupang.com##.header-searchForm:has(input.headerSearchKeyword:placeholder-shown) .popularity-words.headerPopupWords
@@ -2893,11 +2917,41 @@ amazon.com,amazon.co.jp###nav-flyout-searchAjax
 amazon.com,amazon.co.jp###navbar:has(#twotabsearchtextbox:focus):has(#nav-flyout-searchAjax .s-suggestion-container) #nav-cover
 
 ! www.ssg.com
-www.ssg.com###lp_gnbTopBanr
+www.ssg.com,emart.ssg.com,shinsegaemall.ssg.com###lp_gnbTopBanr
 www.ssg.com###content.display_main > #_ssghero24_swiper
+
+! emart.ssg.com
+emart.ssg.com###content.emall_main_new > :is(.emall_layout_visual,#smile-club-banner-section,#smile-club-item-section,#sale-item-section,#frequent-purchase-section,#historyRecomItemSection,.emall_section_new_product,#food-essay-section,.emall_section_news,#membership-item-section,.emall_section_taste,#themeCurationSection,#category-best-section)
+emart.ssg.com###skip_gnb #giftBanrCornr
+emart.ssg.com###skip_gnb .emgnb_menu_item:has(> a:is([href^="/sale/"],[href^="/page/pc/obanjang.ssg"],[href^="/best/"],[href^="/service/newarrival.ssg"],[href^="/event/eventMain.ssg"]))
+
+! shinsegaemall.ssg.com
+shinsegaemall.ssg.com###content > :is(#_smhero_swiper,.smmain_section_happylounge,#smmain_section_mmbrsevnt,#department-best,#best-plan-shop,#category-best)
+shinsegaemall.ssg.com###skip_gnb .smgnb_banner_holiday
+shinsegaemall.ssg.com###skip_gnb li.menu_item:has(> a:is([href^="/page/pc/happybuy.ssg"],[href^="/page/pc/best.ssg"],[href^="/page/pc/newarrival.ssg"],[href^="/page/pc/plan_index.ssg"],[href^="/event/eventMain.ssg"]))
+
+! emart.ssg.com,shinsegaemall.ssg.com
+emart.ssg.com,shinsegaemall.ssg.com###mall-auto_word
+emart.ssg.com,shinsegaemall.ssg.com###content h2:has-text(/^연관검색어$/):upward(1)
+emart.ssg.com,shinsegaemall.ssg.com##:matches-path(/search.ssg) #content h2:has-text(/(?:함께 보면 좋은 추천상품$|^알뜰하게 장보기$|^기획전$)/):upward(3)
+emart.ssg.com,shinsegaemall.ssg.com##:matches-path(/search.ssg) #content h2:has-text(/(?:함께 보면 좋은 추천상품$|^알뜰하게 장보기$|^기획전$)/):upward(3) + div:has(a:is([href*="/item/itemView.ssg"],[href*="/plan/planShop.ssg"]))
+emart.ssg.com,shinsegaemall.ssg.com##:matches-path(/search.ssg) #content h2:has-text(/^기획전$/):upward(3) + div:has(a[href*="/plan/planShop.ssg"]) + div:has-text(/^\s*\d+개 더보기\s*$/)
+emart.ssg.com,shinsegaemall.ssg.com###content div:has(> div > a.chakra-link[href*="/item/itemView.ssg"]):has(> div > div button[aria-label="AD란? 툴팁"])
+emart.ssg.com,shinsegaemall.ssg.com##.cdtl_cm_detail :is(.cdtl_review_wrap,#cdtl_ItemComment,#cdtl_ItemRecom,#recom_product_div,.cdtl_club_bn,.cdtl_mmbr_accumulate.ssgclub)
+emart.ssg.com,shinsegaemall.ssg.com##.cdtl_tab > li:has(> :is(#itemCommentTabLabel,#itemRecomTabLabel))
+emart.ssg.com,shinsegaemall.ssg.com##.cdtl_optprice_wrap :is(.cdtl_new_per,.old_price > del)
+emart.ssg.com,shinsegaemall.ssg.com##.cdtl_new_price .ssg_price:style(color: light-dark(#151515, #f5f5f5) !important; font-variant-numeric: tabular-nums !important)
+
+! emart.ssg.com,shinsegaemall.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com
+emart.ssg.com,shinsegaemall.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com###content a.chakra-link[href*="/item/itemView.ssg"] ~ .chakra-stack:has-text(/^리뷰 별점/)
+emart.ssg.com,shinsegaemall.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com###content a.chakra-link[href*="/item/itemView.ssg"] del:has-text(/^정상가격/)
+emart.ssg.com,shinsegaemall.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com###content a.chakra-link[href*="/item/itemView.ssg"] em:has-text(/^할인율/)
+emart.ssg.com,shinsegaemall.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com###content a.chakra-link[href*="/item/itemView.ssg"] em:has-text(/^판매가격/):style(color: light-dark(#151515, #f5f5f5) !important; font-variant-numeric: tabular-nums !important)
+emart.ssg.com,shinsegaemall.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com###content a.chakra-link[href*="/item/itemView.ssg"] ~ div .chakra-stack > span:has-text(/^지금 인기$/)
 
 ! www.oliveyoung.co.kr
 www.oliveyoung.co.kr###Wrapper:has(> #Gnb.main) > .banUpperBox:has(#top_banner_image)
+www.oliveyoung.co.kr##:matches-path(/^\/store\/main\/main\.do(?:\?|$)/) #Contents > :is(.main_full_banner,.curation_wrap,.main_plan_banner)
 
 ! www.auction.co.kr
 www.auction.co.kr###body > .hp_bot_ad > .chance_ad
@@ -3000,8 +3054,22 @@ prdm.daisomall.co.kr##.prod-label:has-text(/^\s*(?:(?:구매 [\d.]+[천만]?\+|\
 prdm.daisomall.co.kr##.label-text-wrap:has(.text__track)
 
 ! m.ssg.com
-m.ssg.com##.gnb-banner:has(a[href*="/comm/app/appLinkOpenUrl.ssg"])
-m.ssg.com##.template-grid-item[data-unit-type="SRCHWDRL"]
+m.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com##.gnb-banner:has(a[href*="/comm/app/appLinkOpenUrl.ssg"])
+m.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com##.template-grid-item[data-unit-type="SRCHWDRL"]
+
+! m-emart.ssg.com,m-shinsegaemall.ssg.com
+m-emart.ssg.com,m-shinsegaemall.ssg.com###gnbNav li:has(> a:is([href*="/page/brandStore/ssggiftshop/"],[href*="/page/obanjang.ssg"],[href*="/page/ranking.ssg"],[href*="/page/newarrival.ssg"],[href*="/event/eventMain.ssg"],[href*="/page/happybuy.ssg"],[href*="/page/best.ssg"]))
+m-emart.ssg.com,m-shinsegaemall.ssg.com##:matches-path(/^\/(?:page\/home\.ssg)?(?:\?|$)/) main [data-testid="virtuoso-item-list"] > .template-grid:has(> [data-unit-type]:is([data-unit-type="ROLLING_BANNER_EMART"],[data-unit-type="CENTER_ROLLING_BANR"],[data-unit-type="TEXT_BANNER"],[data-unit-type="TRIPLE_IMG_ITEM"],[data-unit-type="TITLE_UNIT"],[data-unit-type="CATEGORY_TAB"],[data-unit-type="IMG_ITEM_SWIPE"])):style(height: 1px !important; min-height: 0 !important; overflow: hidden !important; visibility: hidden !important)
+m-emart.ssg.com,m-shinsegaemall.ssg.com##.template-grid-item:is([data-unit-type="KEYIN_RECOM_ITEM"],[data-unit-type="KEYIN_TREND_WORD"])
+m-emart.ssg.com,m-shinsegaemall.ssg.com##.chakra-dialog__content > div > div:has(#search-layer-input:not(:placeholder-shown)) + div:has(ul.chakra-list__root > li > a.chakra-link):not(:has(input,select,button[aria-label="검색"]))
+m-emart.ssg.com,m-shinsegaemall.ssg.com##.chakra-dialog__content:has(#search-layer-input) a[href*="/plan/planShop.ssg"]
+m-emart.ssg.com,m-shinsegaemall.ssg.com###content .template-grid-item[data-unit-type="ITEM_UNIT"]:has(button[aria-label="AD란? 툴팁"])
+m-emart.ssg.com,m-shinsegaemall.ssg.com###content [data-testid="virtuoso-item-list"] > .template-grid:has([data-unit-type="TITLE_UNIT"]):has-text(/함께 보면 좋은 추천상품|^알뜰하게 장보기/):style(height: 1px !important; min-height: 0 !important; overflow: hidden !important; visibility: hidden !important)
+m-emart.ssg.com,m-shinsegaemall.ssg.com###content [data-testid="virtuoso-item-list"] > .template-grid:has([data-unit-type="TITLE_UNIT"]):has-text(/함께 보면 좋은 추천상품|^알뜰하게 장보기/) + .template-grid:has(> .template-grid-item:not([data-unit-type]) a[href*="/item/itemView.ssg"]):style(height: 1px !important; min-height: 0 !important; overflow: hidden !important; visibility: hidden !important)
+m-emart.ssg.com,m-shinsegaemall.ssg.com###m_header_app_down.ty_appdown
+m-emart.ssg.com,m-shinsegaemall.ssg.com##.mndtl_wrap :is(.mndtl_grade,#_detailreview,#_detailgoods .mndtl_recommend,.mndtl_mmbr_accumulate.ssgclub,.mndtl_club_bn_v1,.mndtl_prd_per,.mndtl_prd_oldpr .old_price > del)
+m-emart.ssg.com,m-shinsegaemall.ssg.com##.mndtl_prdtab_list > li:has(> a[data-cont-target="#_detailreview"])
+m-emart.ssg.com,m-shinsegaemall.ssg.com##.mndtl_prd_price .new_price .ssg_price:style(color: light-dark(#151515, #f5f5f5) !important; font-variant-numeric: tabular-nums !important)
 
 ! m.oliveyoung.co.kr
 m.oliveyoung.co.kr##[class^="search-result-page_content__"] > [class^="moloco-products_moloco_products__"]
@@ -3193,10 +3261,17 @@ www.disneyplus.com##:matches-path(/^\/(?:[a-z]{2}(?:-[a-z0-9]+)?\/)?home\/?(?:\?
 www.disneyplus.com##:matches-path(/^\/(?:[a-z]{2}(?:-[a-z0-9]+)?\/)?home\/?(?:\?|$)/i) div[data-testid="set"]:has(section[data-testid="set-section"][data-set-style]):has(h4):not(:has([data-set-style="continue_watching"],[data-set-style="top_ranked"],[data-set-style="watchlist"],img[src*="label=top_ranked_"],img[srcset*="label=top_ranked_"])):not(:has(h4:has-text(/시청\s*중|이어\s*보기|관심\s*(?:콘텐츠|목록)|찜한|내\s*목록|(?:TOP|톱)\s*\d+|랭킹|순위|Watchlist|My List|Continue Watching/i)))
 
 ! watcha.com
+watcha.com##main > div:has(> section[aria-label^="인기 검색어"]:only-child)
+watcha.com##main > div:has(> section[aria-label="인기"]:only-child a[href*="/popular_list/"])
 watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main > div > section:has(.watcha-react-slider-wrap[aria-roledescription="carousel"])
 watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main > div > div:is(:has(> div[style*="--aio-column-gap"] a[href*="/staffmades/"]),:has(> section > ul > li > a[href*="/coupon/register"]))
 watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main > div > div > div > section:not(:has(a[href*="/browse/all/rank"])) > header:not(:has-text(/이어\s*보기|시청\s*중|보던\s*(?:작품|콘텐츠)|보고\s*싶어요|찜한|내\s*(?:목록|리스트)|(?:TOP|톱)\s*\d+|랭킹|순위|Continue Watching|Watchlist|My List/i)):upward(2)
 watcha.com##:matches-path(/^\/ko\/browse\/all\/?(?:\?|$)/) main section:has(a[href*="/browse/all/rank"]) :is(header,a[href*="/browse/all/short"])
+
+! pedia.watcha.com
+pedia.watcha.com##nav [class^="_dropdown_"]:has(> section > #desktop-search-autocomplete)
+pedia.watcha.com##main [class^="_modalLikeChildren_"]:has(#mobile-search-autocomplete)
+pedia.watcha.com##main [class^="_defaultContentBody_"] > [class*="_exploreRanking_"]
 
 ! www.tving.com
 www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section:is([data-band-type],.has-order):not([data-band-type*="_RANKING"]):not([data-band-type="VOD_LASTS"]):not([data-band-type="MY_WATCH_LIST"]):not(:has([class*="ShortcutSwiper_wrap__"]))
@@ -3843,9 +3918,9 @@ zdnet.co.kr##.right_hit_news_box
 naver.com,google.com,google.co.kr,duckduckgo.com,startpage.com,chosun.com,donga.com,hani.co.kr,joongang.co.kr,khan.co.kr,newsis.com,mk.co.kr,ytn.co.kr,yna.co.kr,hankyung.com,bbc.com,ohmynews.com,news1.kr,edaily.co.kr,seoul.co.kr,hankookilbo.com,kmib.co.kr,sedaily.com,mt.co.kr,munhwa.com,daum.net,yonhapnewstv.co.kr,segye.com,etnews.com,asiae.co.kr,sbs.co.kr,kormedi.com,kbs.co.kr,imbc.com,pressian.com,nocutnews.co.kr,dailian.co.kr,newstapa.org,brunch.co.kr,tistory.com,medium.com,wordpress.com,substack.com,namu.wiki,dictionary.cambridge.org,reddit.com,dcinside.com,arca.live,ruliweb.com,ppomppu.co.kr,fmkorea.com,dogdrip.net,teamblind.com,instiz.net,clien.net,orbi.kr,muko.kr,theqoo.net,inven.co.kr,bobaedream.co.kr,quasarzone.com,humoruniv.com,linkareer.com,coupang.com,gmarket.co.kr,aladin.co.kr,amazon.co.jp,amazon.com,yes24.com,kyobobook.co.kr,daisomall.co.kr,musinsa.com,11st.co.kr,ypbooks.co.kr,bunjang.co.kr,joongna.com,youtube.com,netflix.com,wavve.com,coupangplay.com,x.com,twitter.com,steampowered.com##:is(input[type="search"],[role="searchbox"],[role="search"] input,[role="search"] textarea,input[aria-label="검색"],input[aria-label="Search"],textarea[aria-label="검색"],textarea[aria-label="Search"])::placeholder:style(opacity: 0 !important)
 annas-archive.gd,annas-archive.pk,artmu.co.kr,blogs.nvidia.co.kr,cbt.youngjin.com,chatgpt.com,claude.ai,cnutoday.jnu.ac.kr,coinness.com,community.weport.co.kr,discord.com,dreamrail.co.kr,economist.co.kr,helloprice.co.kr,k-hentai.org,kitpa.org,kookbang.dema.mil.kr,kr.shop.battle.net,kream.co.kr,ktmmarket.co.kr,litomi.cc,lms.mokpo.ac.kr,m.ekn.kr,mangadex.org,mbiz.heraldcorp.com,modulabs.co.kr,news.einfomax.co.kr,news.unn.net,newtoki1.org,open.spotify.com,parcel.epost.go.kr,recruit.kepco.co.kr,sazo.kr,shop.wisely.store,sports.news.nate.com,times.kaist.ac.kr,toki31.com,tvmon.site,univ100.kr,video2.nimi.wiki,wikipedia.org,www.aitimes.com,www.aitimes.kr,www.ajunews.com,www.economytalk.kr,www.electimes.com,www.epost.go.kr,www.etoday.co.kr,www.facebook.com,www.g2g.com,www.gov.kr,www.hackers.co.kr,www.historyexam.go.kr,www.hyundaiilbo.com,www.instagram.com,www.jejutwn.com,www.jobplanet.co.kr,www.korea.kr,www.koreancenter.or.kr,www.kpanews.co.kr,www.kyeongin.com,www.lec.co.kr,www.millie.co.kr,www.nongmin.com,www.perplexity.ai,www.popcornnews.net,www.readersnews.com,www.s-econ.kr,www.s-journal.co.kr,www.snujn.com,www.thecolumnist.kr,www.tossinvest.com,www.twidouga.net,www.ubob.com,www.uniqlo.com,www.urijob.co.kr,www.veritas-a.com,www.wikitree.co.kr,www.yogiyo.co.kr,z-lib.sk,z-library.sk,zdnet.co.kr##:is(input[type="search"],[role="searchbox"],[role="search"] input,[role="search"] textarea,input[aria-label="검색"],input[aria-label="Search"],textarea[aria-label="검색"],textarea[aria-label="Search"])::placeholder:style(opacity: 0 !important)
 
-! 빈 검색창 추천 목록
+! 검색창과 연결된 제안 목록
 naver.com##:is(#sb-kh-recomm-header,#sb-kh-recomm-list,#sb-kh-recomm-toggle-wrapper)
-store.steampowered.com##form:has(input[name="term"]:placeholder-shown) + div:has([id^="searchSuggestions_"])
+store.steampowered.com##form:has(input[name="term"]) + div:has([id^="searchSuggestions_"])
 
 ! series.naver.com
 series.naver.com###acfield :is(.ly_atcmp,#ac_button1)
@@ -4084,6 +4159,7 @@ www.inven.co.kr##:is(.group-hotgame,.imt_banner)
 ! theqoo.net
 theqoo.net##.theqoo_board_table :is(th,td).m_no:last-child
 theqoo.net##:is(:is(.theqoo_document_header,.btm_area) > .count_container,.list-element > li.hit)
+theqoo.net##:is(footer.main-footer .theqoo-counter,.notice-list .notice-el > .reply_count)
 
 ! investing.com
 investing.com##[class^="MostPopularArticles_container__"]
