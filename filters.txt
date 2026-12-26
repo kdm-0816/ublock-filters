@@ -1757,10 +1757,8 @@ gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkm
 gall.dcinside.com##:root:where(:not([data-darkreader-mode])):not(:has(#css-darkmode)) :is(table.gall_list, table.gall_list th, .comment_box, .cmt_write_box, .imgwrap > .num):style(border-color: rgba(128, 128, 128, 0.5) !important)
 gall.dcinside.com##:is(.sp_img, .icon_img, .checkmark):style(filter: grayscale(100%) !important)
 gall.dcinside.com##.gall_writer[data-uid=""][data-ip]:not([data-ip=""]) .nickname > em
-gall.dcinside.com##:is(td,span):is(.gall_count,.gall_recommend,.gall_reply_num)
+gall.dcinside.com##:is(td,span):is(.gall_count,.gall_recommend)
 gall.dcinside.com##.gall_list th:has-text(/^\s*(?:조회|추천)\s*$/)
-gall.dcinside.com##.gall_list .gall_tit > a.reply_numbox > .reply_num:style(font-size: 0 !important)
-gall.dcinside.com##.gall_list .gall_tit > a.reply_numbox > .reply_num::after:style(content: "댓글" !important; font-size: 12px !important)
 
 ! m.cafe.naver.com
 m.cafe.naver.com##.type_mini.subscribe_layer_wrap
@@ -1816,8 +1814,6 @@ m.dcinside.com##section.grid:has(> .view-btm-con)
 m.dcinside.com##section.grid:not(:has(> .sch-lst,> .flex-gall-lst,> .outside-search-box)) > .md-tit-box > .md-tit
 m.dcinside.com##section.grid.clkhigh:has(> #topNaverAD)
 m.dcinside.com##:is(.ginfo,.ginfo2) > li:not(.list-nick):has-text(/^\s*(?:조회|추천)/)
-m.dcinside.com##.gall-detail-lst a.rt[href$="#comment_box"] > span.ct:style(font-size: 0 !important)
-m.dcinside.com##.gall-detail-lst a.rt[href$="#comment_box"] > span.ct::after:style(content: "댓글" !important; font-size: 12px !important)
 m.dcinside.com##:matches-path(/^\/(?:\?.*)?$/) section.grid:is(.rank-group,.rtb10,.gall-group,.media-group)
 
 ! m.ppomppu.co.kr
