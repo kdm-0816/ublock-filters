@@ -3180,7 +3180,12 @@ ohou.se##:matches-path(/^\/(?:[?#]|$)/) header nav a:is([href^="https://store.oh
 store.ohou.se##:matches-path(/^\/(?:[?#]|$)/) header nav a:is([href^="/exhibitions"],[href^="/today_deals"],[href^="/ranks"])
 store.ohou.se##main [data-element="ContentArea"][data-source-file="ShoppingHomeV2.tsx"] > div > div:has(a[href*="/promotion-pages/"],a[href*="/exhibitions/"],a[href*="/today_deals"],a[href*="/productions/"][href*="/selling"],a[href*="/goods/"]):not(:has(nav,form,input,a[href*="/store/category"],a[href*="/cart"]))
 store.ohou.se##main [data-element="ContentArea"][data-source-file="ShoppingHomeV2.tsx"] > div > div:has(section > header:has-text(/^\s*추천상품\s*$/))
-ohou.se##:matches-path(/^\/(?:[?#]|$)/) .layout--app-shell > div > section:has(a[href*="/goods/"],a[href*="/exhibitions/"],a[href*="/promotion-pages/"]):not(:has(input,form,nav))
+ohou.se##:matches-path(/^\/(?:[?#]|$)/) .layout--app-shell > header + div > :is(div,section):has(a[href^="https://contents.ohou.se/projects/"],a[href^="https://contents.ohou.se/contents/card_collections/"],a[href^="https://store.ohou.se/goods/"],a[href^="/experts/review/"],a[href^="/exhibitions/"],a[href*="/promotion-pages/"]):not(:has(input,form,nav,a[href*="/store/category"],a[href*="/cart"],a[href="https://store.ohou.se"],a[href^="https://store.ohou.se?"]))
+ohou.se##:matches-path(/^\/(?:[?#]|$)/) .layout--app-shell > header + div > section:first-child:has(a img):has-text(/^\s*\d+\s*\/\s*\d+\s*$/)
+ohou.se##:matches-path(/^\/(?:[?#]|$)/) .layout--app-shell > header + div > div:has(a[href^="/search/index"]):has-text(/^\s*인기\s*검색어/):not(:has(input,form,nav))
+ohou.se##:matches-path(/^\/(?:[?#]|$)/) .layout--app-shell > header + div:has(a[href^="/store/category"]) > hr
+ohou.se##:matches-path(/^\/(?:[?#]|$)/) .layout--app-shell > header + div > div > div > div:has(> a:is([href^="https://store.ohou.se/today_deals"],[href^="https://store.ohou.se/exhibitions/"]):only-child)
+ohou.se##:matches-path(/^\/(?:[?#]|$)/) .layout--app-shell > header + div > div > div > div:has(> a:only-child:has-text(/^\s*(?:행운출첵|챌린지참여)\s*$/))
 ohou.se##a[href*="/productions/feed?"]:is([href*="search_affect_type=Related"],[href*="search_affect_type=Recommend"],[href*="search_affect_type=Autocomplete"])
 
 ! 오늘의집 상품·검색
