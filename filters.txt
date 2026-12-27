@@ -482,14 +482,14 @@ biz.chosun.com##.layout-main-aside .flex-chain-wrapper:has(:is(.flex-chain__head
 
 ! health.chosun.com
 health.chosun.com##.hranking
-health.chosun.com,weekly.chosun.com,www.segye.com,m.segye.com,plus.hankyung.com,stock.mk.co.kr,view.asiae.co.kr,www.kmib.co.kr,www.munhwa.com,www.sedaily.com,m.sedaily.com,www.seoul.co.kr,m.seoul.co.kr##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
+health.chosun.com,weekly.chosun.com,www.segye.com,m.segye.com,plus.hankyung.com,stock.mk.co.kr,view.asiae.co.kr,www.kmib.co.kr,www.munhwa.com,www.sedaily.com,m.sedaily.com,www.seoul.co.kr,m.seoul.co.kr##:root:style(--mixdog-width: min(580px, 100vw - 40px) !important)
 health.chosun.com,weekly.chosun.com,www.segye.com,m.segye.com,plus.hankyung.com,stock.mk.co.kr,view.asiae.co.kr,www.kmib.co.kr,www.munhwa.com,www.sedaily.com,m.sedaily.com,www.seoul.co.kr,m.seoul.co.kr##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 health.chosun.com###csContent:has(#news_body_id) :is(.left_banner, #news_aside_id, .reaction-btns, .news_relArt, .latest-video, .sub_Banner, [id^="taboola-below-article"], .google-auto-placed)
 health.chosun.com##:is(#news_body_id, section.article-body) .news_keywords_area
 health.chosun.com##main:has(.arti-header) > :is(.google-preferences2, .related-articles)
 health.chosun.com##section.article-body :is(#new-top-ad, #content-mid-ad)
 health.chosun.com###csContent:has(#news_body_id), #csContent:has(#news_body_id) :is(.title_area, #sticky_wrapper_id, .news_article, .news_body_all, #news_body_id, .par):style(width: auto !important; min-width: 0 !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: 0 !important; float: none !important)
-health.chosun.com##main > article:has(.arti-header):style(max-width: var(--mixdog-width) !important; margin-inline: auto !important)
+health.chosun.com##main > article:has(.arti-header):style(max-width: calc(var(--mixdog-width) + 40px) !important; margin-inline: auto !important)
 health.chosun.com##:is(#news_body_id .par, section.article-body) > div:not([class]):style(line-height: var(--mixdog-news-leading, 1.8) !important)
 
 ! kormedi.com
@@ -501,7 +501,7 @@ kormedi.com##:is(.km2-rank,#newsletter)
 m.ohmynews.com##.list_article
 m.ohmynews.com##.sns_article
 m.ohmynews.com##:is(.shorts-inner-container, .club_project, footer, .gnb_btns_r .club, ol:has(.number.red))
-m.ohmynews.com##main#article:style(padding-inline: 16px !important; box-sizing: border-box !important)
+m.ohmynews.com##main#article:style(max-width: calc(var(--mixdog-width) + 40px) !important; margin-inline: auto !important; padding-inline: 20px !important; box-sizing: border-box !important)
 m.ohmynews.com##main#article > :is(.article_header, .article_body):style(width: auto !important; margin-inline: 0 !important; padding-inline: 0 !important)
 m.ohmynews.com##main#article > .article_body:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 m.ohmynews.com##:where(:root:not([data-darkreader-mode])) .article_body :is(font, blockquote, blockquote *, a):style(color: inherit !important)
@@ -634,8 +634,7 @@ weekly.chosun.com##.is-at-bottom.is-anchored.sticky
 weekly.chosun.com###article-view :is(#articleViewCon > aside.side, [id^="AD"], .wrapper > .box-skin, .wrapper > .box-margins, .wrapper > ins.adsbygoogle)
 weekly.chosun.com###user-container:has(#article-view) > #wingBanner
 weekly.chosun.com###article-view :is(.article-view-header, #articleViewCon, #articleViewCon > article.grid.body, #snsAnchor):style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; float: none !important)
-weekly.chosun.com###snsAnchor:style(position: relative !important)
-weekly.chosun.com###snsAnchor > .article-sns:matches-media((min-width: 880px)):style(position: absolute !important; right: calc(100% + 12px) !important)
+weekly.chosun.com###snsAnchor:has(#article-view-content-div):matches-media((min-width: 768px)):style(display: block !important)
 weekly.chosun.com###snsAnchor > .article-body:style(padding-inline: 0 !important; min-width: 0 !important; width: 100% !important)
 weekly.chosun.com###article-view-content-div > p:style(line-height: var(--mixdog-news-leading, 1.8) !important)
 
@@ -675,6 +674,7 @@ www.chosun.com##[id^="dablewidget"]
 www.chosun.com###ad_innerView
 www.chosun.com##html > ins[id^="gpt_unit_"]
 www.chosun.com##.article-related-content
+www.chosun.com##article.layout__article-main .slick-container:has(img.raw_article_banner):not(:has(figure,video,form))
 www.chosun.com,biz.chosun.com##:where(:root:not([data-darkreader-mode])) .summary-3line-title:style(color: inherit !important)
 
 ! www.donga.com
@@ -713,7 +713,7 @@ www.donga.com##.view_body > .inner.inner_aside:matches-media((max-width: 699px))
 www.donga.com##.main_view > .news_view:style(width: auto !important; max-width: 100% !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 www.donga.com##.main_view:not([data-fz="m"], [data-fz="l"], [data-fz="xl"]) > .news_view:style(font-size: max(18px, 1em) !important)
 www.donga.com##.main_view > .news_view > p:not(:last-child):style(margin-block-end: var(--mixdog-news-gap, 1.2em) !important)
-www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com,namu.wiki##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
+www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net,blog.naver.com,brunch.co.kr,tistory.com,medium.com,substack.com##:root:style(--mixdog-width: min(580px, 100vw - 40px) !important)
 www.donga.com,www.chosun.com,biz.chosun.com,www.joongang.co.kr,www.hani.co.kr,www.khan.co.kr,www.hankookilbo.com,www.yna.co.kr,news.kbs.co.kr,imnews.imbc.com,news.sbs.co.kr,mnews.sbs.co.kr,www.mk.co.kr,www.hankyung.com,n.news.naver.com,m.entertain.naver.com,m.sports.naver.com,v.daum.net##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 www.donga.com##.view_head_setting :is(.feedback_info_wrap, .btn_reply)
 www.donga.com###search_wrap .inner > :is(.search_txt, .search_txt02)
@@ -949,7 +949,7 @@ www.munhwa.com,www.sedaily.com,m.sedaily.com##body:has(#article-body) :is([id^="
 www.munhwa.com,www.sedaily.com,m.sedaily.com###article-body > p:style(line-height: var(--mixdog-news-leading, 1.8) !important)
 www.munhwa.com##.article-view :is(.wing-left, .wing-right, .btn-sponsor, .view-arl-001, .bottom-emoticon-select, .google-link)
 www.munhwa.com##.article-view > .article-header:style(max-width: var(--mixdog-width) !important; margin-inline: auto !important)
-www.munhwa.com##.article-content:has(#article-body):matches-media((min-width: 1024px)):style(display: grid !important; grid-template-columns: 100px minmax(0, var(--mixdog-width)) 100px !important; max-width: calc(var(--mixdog-width) + 200px) !important; margin-inline: auto !important)
+www.munhwa.com##.article-content:has(#article-body):matches-media((min-width: 1024px)):style(display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important)
 www.munhwa.com##.article-content > section.article-body:has(#article-body):style(max-width: 100% !important; min-width: 0 !important)
 www.munhwa.com###article-body .article-photo-wrap.align-c:style(max-width: 100% !important; margin-inline: auto !important)
 www.munhwa.com##.card:has(> h2:has-text(/^\s*(?:가장 많이 읽은 기사|뉴스레터)/))
@@ -1020,7 +1020,7 @@ www.sedaily.com###footer > .sitemap
 www.sedaily.com##.footer-content
 www.sedaily.com,m.sedaily.com##.article-area :is(.art-recommend, .top-news-wrap, .wing-banner, .horizontal-ad, .art-bottom-ad)
 www.sedaily.com###container:has(#article-body) ~ .bottom-ad
-www.sedaily.com###container.view-page .article-content:has(#article-body):style(display: grid !important; grid-template-columns: 70px minmax(0, var(--mixdog-width)) 70px !important; justify-content: center !important)
+www.sedaily.com###container.view-page .article-content:has(#article-body):style(display: block !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important)
 www.sedaily.com##.article-content > section.article-area:has(#article-body):style(width: auto !important; margin-inline: 0 !important; min-width: 0 !important)
 
 ! www.seoul.co.kr
@@ -1055,6 +1055,7 @@ www.yna.co.kr##.style01.active.pop-campaign.popup-type52
 www.yna.co.kr##.hide-appview.wrap-header21:style(position: static !important)
 www.yna.co.kr##.container591 > :is(.content90, .content03):has(#articleWrap, .title-article01):style(display: block !important; width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; padding-inline: var(--mixdog-news-gutter, 16px) !important; box-sizing: content-box !important)
 www.yna.co.kr##.content03 > .scroll-article-zone01:has(#articleWrap):style(float: none !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important)
+www.yna.co.kr##.container591 > .content90 > header.title-article01:style(width: auto !important; max-width: 100% !important)
 www.yna.co.kr###articleWrap .story-news > :is(p, .tit-sub, .comp-box):style(margin-inline: 0 !important; padding-inline: 0 !important)
 www.yna.co.kr###articleWrap .story-news > p:not(.txt-copyright):style(line-height: var(--mixdog-news-leading, 1.8) !important)
 www.yna.co.kr###articleWrap aside
@@ -1099,7 +1100,7 @@ imnews.imbc.com##.news_cont > :is(.news_txt, .wrap_title, .section_copyright):st
 imnews.imbc.com##.wrap_title:has(~ .news_cont):style(padding-inline: 0 !important; margin-inline: 0 !important)
 imnews.imbc.com##:is(.wrap_next_news, .wrap_playall, .section_mid, #commentLoc, .ad_dablebelowimoji, #commentBox, .s_ad)
 imnews.imbc.com##[class^="section_bottom_dable"]
-imnews.imbc.com##.news_cont > .news_txt:style(font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
+imnews.imbc.com##.news_cont > .news_txt:style(width: auto !important; font-size: max(18px, 1em) !important; line-height: var(--mixdog-news-leading, 1.8) !important)
 imnews.imbc.com##.news_theme .news_rank
 
 ! mnews.sbs.co.kr
@@ -1120,7 +1121,7 @@ m.entertain.naver.com##[class*="Home_comp_main_ranking__"]
 m.sports.naver.com##.template_feed_most_viewed
 
 ! webnews --mixdog-width
-www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
+www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:style(--mixdog-width: min(580px, 100vw - 40px) !important)
 www.ohmynews.com,m.ohmynews.com,www.pressian.com,m.pressian.com,www.nocutnews.co.kr,m.nocutnews.co.kr,www.news1.kr,www.newsis.com,mobile.newsis.com,www.mt.co.kr,www.edaily.co.kr,m.edaily.co.kr,www.asiae.co.kr,www.dailian.co.kr,m.dailian.co.kr,newstapa.org##:root:matches-media((max-width: 699px)):style(--mixdog-news-leading: 1.7 !important; --mixdog-news-gap: 1em !important; --mixdog-news-gutter: 20px !important)
 
 ! www.pressian.com
@@ -1249,6 +1250,7 @@ m.seoul.co.kr##section:has(> .layoutBorder > .layoutTitle:has-text(/^\s*많이 �
 
 ! www.segye.com
 www.segye.com##body:has(#article_txt) :is(#wps_layout1_box4, #wps_layout3_box9, #wps_layout2, .gn-bannerCC)
+www.segye.com##body:has(#article_txt) :is(#left_wingBanner,#right_wingBanner):not(:has(form,input,nav,select))
 www.segye.com###contMain2:has(#article_txt), #wps_layout1:has(#article_txt) > #wps_layout1_box1:style(width: auto !important; max-width: var(--mixdog-width) !important; margin-inline: auto !important; float: none !important)
 www.segye.com,m.segye.com##:is(.viewBox2, .viewCont #contents) > :is(#outerDiv, #id_div_main)
 www.segye.com,m.segye.com##:is(.viewBox2, .viewCont #contents) > div:has(iframe[src*="white.contentsfeed.com"])
@@ -1323,6 +1325,53 @@ m.dailian.co.kr###innerLineBanner:has(iframe[src*="//io1.innorame.com/"])
 
 ! 종합·지역·스포츠
 www.pressian.com##:is(.article_view_top_ad,.article_ad,.article_ad2,.article_view .related_articles,ins.adsbygoogle)
+
+! 기사 상세 · 공통 지면
+news.sbs.co.kr##.w_end .w_inner:has(article.w_article) > .w_side_wing_util,.w_end .w_side_wing_util > .w_wing_util:matches-media((min-width: 768px)):style(position: static !important; width: auto !important; max-width: 580px !important; height: auto !important; margin-inline: auto !important)
+news.sbs.co.kr##.w_end .w_side_wing_util > .w_wing_util:matches-media((min-width: 768px)):style(display: flex !important; flex-wrap: wrap !important)
+www.khan.co.kr##section.article-wrap:has(#articleBody):matches-media((min-width: 768px)):style(display: block !important)
+www.khan.co.kr##section.article-wrap:has(#articleBody) > aside.function-wrap,section.article-wrap:has(#articleBody) > aside.function-wrap > ul:matches-media((min-width: 768px)):style(position: static !important; display: flex !important; flex-flow: row wrap !important; align-items: center !important; width: auto !important; max-width: 100% !important; margin-inline: auto !important; height: auto !important; transform: none !important)
+www.newsis.com##.articleView .viewer :is(.article_photo,img,iframe,video),.articleView iframe.lazy_iframe:style(max-width: 100% !important)
+www.newsis.com##.articleView .viewer img:style(height: auto !important)
+www.hankyung.com##body:has(#articletxt) div[id^="mobonDivBanner_"]
+www.news1.kr##main.article-page article.col-lg-7 section.row:has(> #articleBodyContent):matches-media((min-width: 768px)):style(margin-inline: 0 !important)
+www.mt.co.kr###articlePage #content > header#articleTitle:matches-media((min-width: 768px)):style(max-width: var(--mixdog-width) !important; margin-inline: auto !important)
+www.asiae.co.kr,view.asiae.co.kr##body:has(#txt_area) aside.article-quick:matches-media((min-width: 768px)):style(position: static !important; max-width: 580px !important; width: auto !important; height: auto !important; margin-inline: auto !important)
+www.sedaily.com,www.munhwa.com###container.view-page .article-content:has(#article-body) :is(.article-sticky-wrap,.article-sticky-wrap > .theiaStickySidebar,.article-sticky-bar,.article-sticky-bar > ul):matches-media((min-width: 1024px)):style(display: flex !important; position: static !important; flex-flow: row wrap !important; height: auto !important; max-width: 580px !important; width: 100% !important; margin-inline: auto !important; padding: 0 !important; transform: none !important)
+www.sedaily.com###container.view-page .article-sticky-bar > :is(.btn-naver-ch,.btn-daum-ch)
+www.sedaily.com###container.view-page .article-content:has(#article-body) .article-sticky-bar > ul > li:matches-media((min-width: 1024px)):style(width: auto !important; flex: 0 1 auto !important; margin-block: 0 !important)
+www.sedaily.com###container.view-page .article-content:has(#article-body) .art-report-slide .art-reporter:style(max-width: min(580px, 100%) !important; box-sizing: border-box !important)
+
+! 경제·기술
+www.nocutnews.co.kr##.con_col2th:has(#pnlContent):style(display: block !important)
+
+! 본문 사진과 캡션
+health.chosun.com###news_body_id img:style(max-width: 100% !important; height: auto !important)
+health.chosun.com###csContent:has(#news_body_id) #sticky_wrapper_id:style(display: block !important)
+health.chosun.com###news_body_id :is(.sub_tit,.news_imgbox):style(padding-inline: 0 !important; max-width: 100% !important; margin-inline: auto !important)
+health.chosun.com##main > article:has(.arti-header) > section.article-body p.sub_tit:style(padding-inline: 0 !important)
+v.daum.net##.inner-main > .main-content > #mArticle.box_view:matches-media((min-width: 768px)):style(padding-inline: 0 !important)
+
+! 국내 언론 · 기사 본문 너비와 가운데 정렬
+news.kbs.co.kr###cont_newstext.detail-body .anchor-report > .report-text:style(padding-inline: 16px !important)
+www.joongang.co.kr##main#container:has(#article_body) > .sticky_menu:matches-media((min-width: 1024px)):style(position: relative !important; inset: 60px auto auto !important; transform: none !important; display: flex !important; align-items: center !important; width: auto !important; max-width: 580px !important; height: auto !important; margin-inline: auto !important)
+www.joongang.co.kr##main#container:has(#article_body) > .sticky_menu > .body:matches-media((min-width: 1024px)):style(display: flex !important; width: auto !important; align-items: center !important; flex-wrap: wrap !important)
+www.mk.co.kr##.grid-3col > .g-2col:has(.news_cnt_detail_wrap):matches-media((min-width: 768px)):style(grid-column: 1 / -1 !important)
+mnews.sbs.co.kr##article#newsContentHtmlP .ec_cont_w:has(#contentText):style(padding-inline: max(5px, (100% - var(--mixdog-width)) / 2) !important)
+www.ytn.co.kr###czone:has(#CmAdContent) :is(.news_title_wrap,#zone1,.news_view_wrap,.news_view_wrap > .content):style(float: none !important; max-width: 580px !important; width: auto !important; margin-inline: auto !important)
+m.ytn.co.kr##.bx_newsview :is(.news_title,.paragraph):style(max-width: min(580px, 100vw - 40px) !important; margin-inline: auto !important)
+www.yonhapnewstv.co.kr##.article-view:has(#articleBody) :is(#ad-right-side,[id^="mobonDivBanner_"])
+www.yonhapnewstv.co.kr##.article-view:has(#articleBody) :is(.article-left,#articleHeader,.article-inheader,#articleBody):style(float: none !important; padding-inline: 0 !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.yonhapnewstv.co.kr,m.yonhapnewstv.co.kr###articleBody .ynvideoWrap .mejs__container:not(.mejs__container-fullscreen,:fullscreen):style(width: 100% !important; height: auto !important; aspect-ratio: 16 / 9 !important)
+www.yonhapnewstv.co.kr,m.yonhapnewstv.co.kr###articleBody .ynvideoWrap .mejs__container:not(.mejs__container-fullscreen,:fullscreen) :is(.mejs__inner,.mejs__mediaelement,#videoPlayer,#videoPlayer_html5):style(width: 100% !important; height: 100% !important)
+m.yonhapnewstv.co.kr###articleBody:style(max-width: min(580px, 100vw - 40px) !important; margin-inline: auto !important)
+www.edaily.co.kr##.article_news .newscontainer:has(.news_body):style(width: auto !important; max-width: 100% !important; margin-inline: auto !important)
+www.edaily.co.kr##.article_news .news_body:style(width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.edaily.co.kr##.article_news .news_body img:style(max-width: 100% !important; height: auto !important)
+www.edaily.co.kr##.article_news .news_body table:has(img):style(width: 100% !important; table-layout: fixed !important)
+www.edaily.co.kr##.article_news .news_titles a.aichat_banner_md
+m.etnews.com##article#article_wrap:has(#articleBody) :is(.article_header,#articleBody.article_body):style(max-width: 580px !important; margin-inline: auto !important)
+www.ohmynews.com##main#content_news2025 article.newswrap:has(.at_contents):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
 
 ! ===== 블로그·문서 =====
 
@@ -1601,6 +1650,9 @@ tistory.com###tt-body-page .tt_article_useless_p_margin > p:not(:has(> :is(br,im
 tistory.com###entry-view .content-aside.cont_popular
 tistory.com###entry-view article.mobile-article > .blogview_content > p:is([data-ke-size="size14"],[data-ke-size="size16"],[data-ke-size="size18"]):not([style*="font-size" i],[style*="line-height" i],:has(img,iframe,video,embed,object,figure)):style(font-size:max(18px,1em)!important;line-height:var(--mixdog-blog-leading,1.8)!important)
 
+! www.donga.com
+namu.wiki##:root:style(--mixdog-width: min(760px, 100vw - clamp(32px, 10vw, 40px)) !important)
+
 ! 빈 검색창 추천 문구
 namu.wiki###searchInput::placeholder:style(opacity: 0 !important)
 
@@ -1645,6 +1697,48 @@ w3schools.com###right > #stickypos:has(> #stickyadcontainer)
 
 ! www.auction.co.kr
 sangminpark.wordpress.com###secondary > aside.widget_top-posts
+
+! 브런치 글 본문과 표지
+brunch.co.kr##.article_contents:has(#ArticleView) :is(.wrap_article,.wrap_author):style(min-width:0!important;max-width:100%!important)
+brunch.co.kr##body:has(#ArticleView) .gnb.article:style(min-width:0!important)
+brunch.co.kr##.article_contents:has(#ArticleView) .cover_item:has(> #wrapArticleInfo) > :is(.cover_cell,#wrapArticleInfo):style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+brunch.co.kr##.article_contents:has(#ArticleView) .cover_item:has(> #wrapArticleInfo) > :is(.cover_cell,#wrapArticleInfo):matches-media((max-width: 780px)):style(inset-inline:0!important)
+brunch.co.kr##.article_contents:has(#ArticleView) .cover_item:has(> .author_and_date) > :is(.cover_cell,.author_and_date):style(inset-inline:0!important;max-width:calc(var(--mixdog-width) + 40px)!important;margin-inline:auto!important)
+brunch.co.kr##.article_contents:has(#ArticleView) :is(.info_keyword,.info_state,.inner_author):style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+brunch.co.kr##.article_contents:has(#ArticleView) .inner_author .link_author_name:style(max-width:100%!important)
+brunch.co.kr##.article_contents:has(#ArticleView) .wrap_page_article > .link_page:matches-media((max-width: 1000px)):style(display:flex!important;flex-direction:column!important;justify-content:center!important;width:50%!important;padding-inline:12px!important)
+brunch.co.kr##.article_contents:has(#ArticleView) .wrap_page_article > .link_page > .txt_page:matches-media((max-width: 1000px)):style(order:-1!important;line-height:1.5!important;margin-inline:0!important)
+brunch.co.kr##.article_contents:has(#ArticleView) .wrap_page_article > .link_page > .tit_page:matches-media((max-width: 1000px)):style(max-width:100%!important;line-height:1.5!important)
+brunch.co.kr###ArticleView .wrap_item.item_type_bullet:style(min-width:0!important;box-sizing:border-box!important)
+brunch.co.kr###ArticleView .wrap_item > .inner_wrap:style(max-width:100%!important;box-sizing:border-box!important)
+brunch.co.kr###ArticleView .item_type_opengraph > a.inner_wrap:style(display:flex!important)
+brunch.co.kr###ArticleView .item_type_opengraph .inner_wrap_text:style(min-width:0!important;flex:1!important)
+brunch.co.kr###ArticleView .item_type_opengraph .inner_wrap_text .url:style(max-width:100%!important)
+brunch.co.kr###ArticleView .item_type_img :is(.wrap_content,.wrap_img_inner_float,.wrap_img_float,.text_caption):style(max-width:100%!important;box-sizing:border-box!important;margin-inline:auto!important)
+
+! 네이버 블로그 글 보기
+blog.naver.com##:matches-path(/PostView) #head-skin:style(max-width:100%!important)
+blog.naver.com##:matches-path(/PostView) #head-skin > #body:style(max-width:100%!important)
+blog.naver.com##:matches-path(/PostView) #postListBody :is(#ssp-adcontent,#ssp-adpost)
+m.blog.naver.com###viewTypeSelector .se-documentTitle .se-section-documentTitle:style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+
+! 티스토리 글 보기
+psat-bamdori.tistory.com###tt-body-page #bd-dock:has(> #bd-promo):has(> #bd-why)
+tistory.com###tt-body-page article > #article.page-limit-width,#tt-body-page article:has(> #article.page-limit-width) > #global-header .gh-headline:style(width:var(--mixdog-width)!important;max-width:100%!important;margin-inline:auto!important)
+tistory.com###tt-body-page article:has(> #article.page-limit-width) > aside.recommendation:has(> .recommendation-link)
+tistory.com###tt-body-page #content_wrap:has(> aside.sidebar_wrap):has(> main#content .content_article .tt_article_useless_p_margin):style(flex-direction:column!important;align-items:center!important)
+tistory.com###tt-body-page #content_wrap:has(> aside.sidebar_wrap) > main#content:has(.content_article .tt_article_useless_p_margin):style(order:0!important;width:var(--mixdog-width)!important)
+tistory.com###tt-body-page #content_wrap > aside.sidebar_wrap .sidebar_element > :is(.sidebar_banner,.sidebar_think.skin,.sidebar_think.book)
+tistory.com###tt-body-page #content > .inner:has(> #article-view.entry-content > .tt_article_useless_p_margin) > .hgroup:style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+tistory.com###entry-view article.mobile-article > :is(.blogview_tit,.blogview_info,.blogview_content,.postbtn_ccl):style(max-width:calc(var(--mixdog-width) + 40px)!important;margin-inline:auto!important)
+
+! 미디엄 글 제목과 작성자
+medium.com##article section div:has(> div > h1.pw-post-title):style(max-width:var(--mixdog-width)!important;margin-inline:auto!important)
+medium.com##article section div:has(> div > h1.pw-post-title) .speechify-ignore > div:has(button):matches-media((max-width: 620px)):style(margin-inline:0!important)
+
+! 워드프레스 개별 글
+sangminpark.wordpress.com##body.single-post #primary #content:matches-media((max-width: 699px)):style(margin-inline:20px!important)
+sangminpark.wordpress.com##body.single-post #content > article.post > :is(.entry-header,.entry-content,.entry-meta):style(width:min(580px, 100%)!important;margin-inline:auto!important)
 
 ! ===== 커뮤니티 =====
 
@@ -4411,6 +4505,13 @@ m.koreaherald.com###articleText iframe[src*="//ad.aceplanet.co.kr/"]
 www.koreajoongangdaily.com##.bodytext .kjd-mid-ad-shell
 www.koreajoongangdaily.com##section.related.fullwidthTarget
 www.ajupress.com,m.ajupress.com###main-content > :is(.ad_block,.ajp_ad,.ajp_ad2)
+www.koreatimes.co.kr##main.article-main .detail-layout:has(article.article-root):matches-media((min-width: 768px)):style(display: block !important; padding-inline: 0 !important; max-width: 580px !important; margin-inline: auto !important)
+www.koreatimes.co.kr##main.article-main .detail-layout:has(article.article-root) > [class*="homeLayoutWrapper_aside-contents-wrap__"]:not(:has(nav,form,input,textarea))
+www.koreaherald.com##main.view_area article.news_content:has(#articleText), .series_view_top > article.series_view:style(max-width: 580px !important; margin-inline: auto !important)
+www.koreajoongangdaily.com###mainArticleSection .k5a-article .bodytext:matches-media((min-width: 768px)):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.koreajoongangdaily.com###mainArticleSection .k5a-article .bodytext > :is(p,figure):matches-media((min-width: 768px)):style(float: none !important; width: auto !important; margin-inline: auto !important; padding-inline: 0 !important; max-width: 100% !important)
+www.ajupress.com##main.article-layout:has(.article-main .article-content) > aside.sub-side:not(:has(input,textarea,nav,form))
+www.ajupress.com##main.article-layout > .article-main:has(.article-content):style(flex: none !important; width: 100% !important; max-width: 580px !important; margin-inline: auto !important)
 
 ! 뉴스 기사·목록 공통 지면
 www.sejungilbo.com,kr.aving.net,www.dailysecu.com,www.boannews.com,www.sisunnews.co.kr,www.epnc.co.kr,www.e2news.com,www.kidok.com,www.bloter.net,www.fntoday.co.kr,www.itbiznews.com,www.itdaily.kr,www.enetnews.co.kr,www.dkilbo.com,www.forbeskorea.co.kr,www.sisajournal.com,www.daejonilbo.com,www.incheonilbo.com,www.kado.net,www.idomin.com,www.kihoilbo.co.kr##article.box-skin:has(> header.header:has-text(/^\s*(?:(?:가장\s*|최근\s*)?(?:많이\s*본|인기|추천|랭킹)\s*(?:기사|뉴스)|독자들이\s*많이\s*찾아\s*본\s*기사|지금\s*뜨는\s*뉴스|Most Popular)\s*$/i))
@@ -4483,6 +4584,44 @@ www.ibabynews.com##section.hl-rank:has(> #pop-h)
 www.jjan.kr##.jb-sidebar > .jb-sec-title:has(+ ul.jb-rank-list)
 www.jjan.kr##:is(.jb-sidebar > ul.jb-rank-list,.pop_poli_news,.floating_banner,.ad_banner,.under_ad,.right_widjet_ad,.related_article_container > .popular_list.article,.banner_ad_01[id^="ad_wrap_group"],div[id^="div-gpt-ad-"])
 www.kbmaeil.com##:is(.main_right > .section.popular,.section.popular_box,.article_top_ad,.ad_area_01,.ad_area_03,.ad_box_01,.ad_box_02,.ad_box_05,.ad_box_07,ins.adsbygoogle)
+www.sportsseoul.com##.sub-float-wrap:has(article.article-wrap #article-body) > .float-right.col-lg3
+www.sportsseoul.com##.sub-float-wrap > .float-left.col-lg9:has(article.article-wrap #article-body):style(float: none !important; flex: none !important; width: 100% !important; max-width: 580px !important; margin-inline: auto !important; padding-inline: 0 !important)
+www.sportsseoul.com##.sub-float-wrap article.article-wrap:has(#article-body), .sub-float-wrap article.article-wrap #article-body:style(max-width: 100% !important)
+www.sportsseoul.com##.bodyside-ad-left01
+www.kookje.co.kr###topArea:has(#news_textArea .news_article) > .rightArea > :is(#todayIssue,#mediclub,.sub_issue)
+www.kookje.co.kr###topArea:has(#news_textArea .news_article) > .rightArea:style(float: none !important; display: block !important; margin-inline: auto !important)
+www.kookje.co.kr###topArea .leftArea:has(#news_textArea .news_article),#topArea .leftArea :is(#news_topArea,.news_title,#news_textArea,.news_article):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important; padding-inline: 0 !important)
+www.kyeongin.com##.article-inner article.article:has(#article-body):style(max-width: 580px !important; margin-inline: auto !important)
+www.kyeongin.com##.article-inner article.article #article-body:style(max-width: 100% !important)
+www.kyeongin.com###article-body :is(.article-photo-wrap,figure.article-img,figure.article-img img):style(max-width: 100% !important; height: auto !important)
+www.kyeongin.com##.article-inner:has(#article-body) > aside.wing-left, .article-inner:has(#article-body) > aside.wing-left .wing-box:matches-media((min-width: 768px)):style(display: flex !important; flex-flow: row wrap !important; position: static !important; width: auto !important; max-width: 580px !important; height: auto !important; margin-inline: auto !important)
+www.dongascience.com##section:has(> header.article-header) > div:has(> #articleSection):matches-media((min-width: 768px)):style(display: block !important)
+www.dongascience.com###articleSection:has(#article_body),section:has(> div > #articleSection) > header.article-header:style(max-width: 580px !important; margin-inline: auto !important)
+www.dongascience.com##section:has(> div > #articleSection) > header.article-header:style(display: flex !important; width: 100% !important)
+www.dongascience.com###articleSection > div > div:has(> #articleActionBar),#articleActionBar:matches-media((min-width: 768px)):style(position: static !important; width: auto !important)
+www.dongascience.com###articleActionBar > .flex, #articleActionBar > .flex > div:matches-media((min-width: 768px)):style(flex-flow: row wrap !important; width: auto !important; padding-block: 0 !important)
+www.dongascience.com###articleSection > div:has(> .print-hide + div article.prose):style(display: block !important)
+www.dongascience.com###articleSection + .print-hide:has(aside .article-summary-briefing-shell):style(max-width: 580px !important; margin-inline: auto !important)
+www.kwnews.co.kr##.top_container:has(> #article_view .post-body-area) > .right_contents:not(:has(form,nav,textarea))
+www.kwnews.co.kr##.top_container > #article_view:has(.post-body-area):style(flex: none !important; width: 100% !important; max-width: 580px !important; padding-inline: 0 !important; margin-inline: auto !important)
+www.joongdo.co.kr##.view-main:has(.view-left-wrap #font) > .right_content > :is(.public_tit_box,.bk_news):not(:has(select))
+www.joongdo.co.kr##.view-main:has(.view-left-wrap #font) > .right_content:style(float: none !important; margin-inline: auto !important)
+www.joongdo.co.kr##.view:has(.view-main #font) :is(.view-left-wrap,.view-title,#font.left_text_box):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.nongmin.com##.news_view .inr_cont:has(.news_txt) > .right_cont:not(:has(form,nav,textarea))
+www.nongmin.com##.news_view .inr_cont:has(.news_txt) :is(.left_cont,.news_content_box,.news_txt):style(max-width: 580px !important; width: 100% !important; min-width: 0 !important; margin-inline: auto !important)
+www.ibabynews.com##body.is-article .article-page:has(.art-main article.article):matches-media((min-width: 768px)):style(display: block !important)
+www.ibabynews.com##body.is-article .article-page > :is(.art-main,aside.art-rail):matches-media((min-width: 768px)):style(max-width: 580px !important; margin-inline: auto !important)
+www.ibabynews.com##body.is-article .art-main article.article:matches-media((min-width: 768px)):style(min-width: 0 !important; max-width: 100% !important; padding-inline: 0 !important)
+www.ibabynews.com##body.is-article :is(#kakao-fab,aside.art-rail > .ad-roll,aside.art-rail > .rank-photo,aside.art-rail > .hot-issue)
+www.ibabynews.com##body.is-article > aside.art-tools.home-tools:matches-media((min-width: 768px)):style(position: static !important; height: auto !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important; flex-flow: row wrap !important)
+www.jjan.kr##.top_contents_wrap:has(.article_txt_container) > :is(.side_floating,.side_right_floating):not(:has(form,textarea,nav,input,select))
+www.jjan.kr##.top_contents_wrap:has(.article_txt_container) > .top_right_container:style(float: none !important; margin-inline: auto !important)
+www.jjan.kr##.content_wrapper:has(.article_txt_container) :is(.top_left_container,.top_article_head):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.segyebiz.com###wps_layout1 > #content.site-content:has(#article_txt):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important; padding-inline: 0 !important)
+www.segyebiz.com###article_txt.article-body:style(padding-inline: 0 !important; max-width: 100% !important)
+www.segyebiz.com##.container:has(#article_txt) > #quickNav, .container:has(#article_txt) > #quickNav > ul:style(display: flex !important; position: static !important; flex-flow: row wrap !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.newstomato.com###main-top.rn_container:has(.rns_text) > :is(aside,.rc_r_bn,.rc_l_bn_n):not(:has(nav,textarea,select,form,input:not([type="hidden"])))
+www.newstomato.com###main-top.rn_container:has(.rns_text) :is(.rn_content,.rn_sontent,.rns_text),#main-top.rn_container:has(.rns_text) > .rn_container:style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
 
 ! 롯데온
 www.lotteon.com##.app-down-banner
@@ -4694,3 +4833,136 @@ weverse.io##.page-home-_-contents > :is(.recommended-dm-list-view-_-container,.a
 ! 텀블러
 tumblr.com##aside > div:has(h1:has-text(/^\s*(?:스폰서|Sponsored)\s*$/i)):has(a:is([href="/premium"],[href="https://www.tumblr.com/premium"])):not(:has(input,nav,form,article))
 tumblr.com##aside > div:has-text(/^\s*(?:요즘 뜨는 블로그|Trending blogs)/i):not(:has(input,nav,form,article))
+
+! 기사 상세 · 공통 지면
+www.epnc.co.kr###article-view-content-div > div:has(> figure.photo-layout):matches-media((min-width: 768px)):style(margin-inline: 0 !important)
+kr.aving.net,www.aitimes.com,www.aitimes.kr,www.bloter.net,www.boannews.com,www.daejonilbo.com,www.dailysecu.com,www.dkilbo.com,www.e2news.com,www.ebn.co.kr,www.electimes.com,www.enetnews.co.kr,www.epnc.co.kr,www.fntoday.co.kr,www.forbeskorea.co.kr,www.idomin.com,www.incheonilbo.com,www.itbiznews.com,www.itdaily.kr,www.kado.net,www.kidok.com,www.kihoilbo.co.kr,www.sejungilbo.com,www.sisajournal.com,www.sisunnews.co.kr###article-view:has(#article-view-content-div) #articleViewCon :is(aside.grid.side,aside.atlview-grid-side):not(:has(nav,form,textarea,input:not([type="hidden"]),[role="search"],[contenteditable="true"]))
+kr.aving.net,www.aitimes.com,www.aitimes.kr,www.bloter.net,www.boannews.com,www.daejonilbo.com,www.dailysecu.com,www.dkilbo.com,www.e2news.com,www.ebn.co.kr,www.electimes.com,www.enetnews.co.kr,www.epnc.co.kr,www.fntoday.co.kr,www.forbeskorea.co.kr,www.idomin.com,www.incheonilbo.com,www.itbiznews.com,www.itdaily.kr,www.kado.net,www.kidok.com,www.kihoilbo.co.kr,www.sejungilbo.com,www.sisajournal.com,www.sisunnews.co.kr###article-view:has(#article-view-content-div) :is(.article-view-header,.view-header,#articleViewCon,#articleViewCon > .view-wrapper,#articleViewCon article.grid.body,#articleViewCon .atlview-grid-body,#snsAnchor,.article-view-width,.article-view-body,.atlview-grid-content,.view-center,.article-body):matches-media((min-width: 768px)):style(display: block !important; float: none !important; min-width: 0 !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important; padding-inline: 0 !important; box-sizing: border-box !important)
+kr.aving.net,www.aitimes.com,www.aitimes.kr,www.bloter.net,www.boannews.com,www.daejonilbo.com,www.dailysecu.com,www.dkilbo.com,www.e2news.com,www.ebn.co.kr,www.electimes.com,www.enetnews.co.kr,www.epnc.co.kr,www.fntoday.co.kr,www.forbeskorea.co.kr,www.idomin.com,www.incheonilbo.com,www.itbiznews.com,www.itdaily.kr,www.kado.net,www.kidok.com,www.kihoilbo.co.kr,www.sejungilbo.com,www.sisajournal.com,www.sisunnews.co.kr###article-view-content-div :is(img,figure,video,iframe):style(max-width: 100% !important; box-sizing: border-box !important)
+kr.aving.net,news.einfomax.co.kr,www.aitimes.kr,www.e2news.com,www.electimes.com,www.enetnews.co.kr,www.dkilbo.com,www.kidok.com,www.itdaily.kr,www.incheonilbo.com,www.sisajournal.com,www.fntoday.co.kr,weekly.chosun.com###snsAnchor:has(#article-view-content-div) > aside.sticky-container, #snsAnchor:has(#article-view-content-div) > aside.sticky-container > .sticky:matches-media((min-width: 768px)):style(position: static !important; float: none !important; width: auto !important; height: auto !important; max-width: 100% !important; margin: 0 !important)
+kr.aving.net,news.einfomax.co.kr,www.aitimes.kr,www.e2news.com,www.electimes.com,www.enetnews.co.kr,www.dkilbo.com,www.kidok.com,www.itdaily.kr,www.incheonilbo.com,www.sisajournal.com,www.fntoday.co.kr,weekly.chosun.com###snsAnchor:has(#article-view-content-div) > aside.sticky-container > .sticky, #snsAnchor > aside.sticky-container > .sticky > :is(.social-group,.quick-tool,.tool-font,.article-tools,.tool-sns):matches-media((min-width: 768px)):style(display: flex !important; flex-flow: row wrap !important; align-items: center !important; width: auto !important; gap: 4px !important)
+kr.aving.net,news.einfomax.co.kr,www.aitimes.kr,www.e2news.com,www.electimes.com,www.enetnews.co.kr,www.dkilbo.com,www.itdaily.kr,www.incheonilbo.com,weekly.chosun.com###snsAnchor > aside.sticky-container :is(.social-group,.tool-sns) > button.sns:matches-media((min-width: 768px)):style(margin-block: 0 !important; flex: none !important)
+www.dailysecu.com,www.itdaily.kr,www.daejonilbo.com,www.sisajournal.com##body:has(#article-view-content-div) :is(#floating_banner_left,#floating_banner_right).view-aside:not(:has(input,form,nav,select))
+kr.aving.net,www.sisunnews.co.kr,www.daejonilbo.com###user-container:has(#article-view-content-div) > #wingBanner:not(:has(form,input,nav,select))
+www.electimes.com###article-view-content-div > p:matches-media((min-width: 768px)):style(padding-inline: 0 !important)
+www.fntoday.co.kr###snsAnchor > .article-aside .article-social.mobile-options:matches-media((min-width: 768px)):style(display: flex !important; flex-flow: row wrap !important; align-items: center !important; width: auto !important; height: auto !important)
+www.fntoday.co.kr###snsAnchor > .article-aside, #snsAnchor > .article-aside .article-tools:matches-media((min-width: 768px)):style(padding-block: 0 !important; margin-block: 0 !important)
+www.electimes.com,www.sisajournal.com###snsAnchor > aside > .sticky > .tool-info:matches-media((min-width: 768px)):style(display: flex !important; width: auto !important; gap: 4px !important)
+www.boannews.com###articleViewCon > aside.grid.side > article.box-skin:not(:has(form,nav,input,select,video))
+
+! 경제·기술
+www.dt.co.kr##.article-view .article-content > aside.article-side:has(.card.view-05):not(:has(input,textarea,nav))
+www.dt.co.kr##.article-view :is(header.article-header,section.article-body):matches-media((min-width: 768px)):style(width: 100% !important; max-width: 580px !important; min-width: 0 !important; margin-inline: auto !important)
+www.dt.co.kr##.article-view .article-content:has(section.article-body):matches-media((min-width: 768px)):style(display: block !important)
+www.dt.co.kr##.article-view .article-content :is(.article-sticky-wrap,.article-sticky-bar,.article-sticky-bar > ul):matches-media((min-width: 768px)):style(position: static !important; display: flex !important; flex-flow: row wrap !important; height: auto !important; width: 100% !important; max-width: 580px !important; margin-inline: auto !important; padding: 0 !important)
+www.dt.co.kr##.article-view #article-body.view > p.align-l:style(margin-inline: 0 !important)
+www.asiatoday.co.kr##.view_section:has(#font.article_body) > .view_aside_box:not(:has(nav,form,textarea))
+www.asiatoday.co.kr##.view_section:has(#font.article_body):style(display: block !important)
+www.asiatoday.co.kr##.view_section:has(#font.article_body) :is(.view_news_box,.news_head_box):style(width: 100% !important; max-width: 580px !important; padding-inline: 0 !important; margin-inline: auto !important)
+www.itworld.co.kr##section.foundry-layout-article :is(.foundry-layout-grid,.article__main,.article-column),.article-hero__main:has(h1.article-hero__title):matches-media((min-width: 768px)):style(display: block !important; min-width: 0 !important; max-width: 580px !important; padding-inline: 0 !important; margin-inline: auto !important)
+www.itworld.co.kr##main#primary:has(article .article-column__content) :is(aside.social-share-sticky-menu,.social-share-sticky-menu__wrapper):matches-media((min-width: 768px)):style(position: static !important; float: none !important; width: auto !important; height: auto !important; max-width: 580px !important; margin-inline: auto !important; transform: none !important)
+www.itworld.co.kr##main#primary:has(article .article-column__content) .social-share-sticky-menu__wrapper:matches-media((min-width: 768px)):style(display: flex !important; align-items: center !important)
+www.ddaily.co.kr###container .inner:has(> .section .article_view) > .aside:not(:has(nav,form,textarea,input))
+www.ddaily.co.kr###container .inner > .section:has(.article_view):style(float: none !important; max-width: 580px !important; margin-inline: auto !important)
+www.viva100.com,www.kbmaeil.com,www.catholictimes.org##.article_detail_area:has(.news_content) > .right_wrap:not(:has(form,nav,textarea))
+www.viva100.com,www.kbmaeil.com,www.catholictimes.org##.article_detail_area > .left_wrap:has(.news_content), .article_wrap:has(.article_detail_area .news_content) > .news_tit_wrap:style(float: none !important; flex: none !important; width: 100% !important; max-width: 580px !important; margin-inline: auto !important)
+www.catholictimes.org##.article_detail_wrap:has(.news_content) .news_tit_wrap:style(max-width: 580px !important; margin-inline: auto !important)
+www.tokenpost.kr##.article_view_inner:has(article.article_view_article) > aside.article_view_side
+www.tokenpost.kr##.article_view_inner:has(article.article_view_article):matches-media((min-width: 768px)):style(display: block !important; max-width: 580px !important; margin-inline: auto !important)
+www.tokenpost.kr##.v3_site_grid:has(.article_view_article) > aside.v3_sky_wrap > .v3_sky_item:not(:has(form,nav,select))
+www.tokenpost.kr##.article_view_inner:has(article.article_view_article) .article_rail:matches-media((min-width: 768px)):style(position: static !important; flex-flow: row wrap !important; height: auto !important; width: auto !important; align-items: center !important)
+www.ekn.kr##.view-wrap:has(#news_body_area_contents) > .right-wrap:not(:has(form,input,nav,textarea))
+www.ekn.kr##.view-wrap:has(#news_body_area_contents) > :is(.view-title,.left-wrap):style(float: none !important; max-width: 580px !important; margin-inline: auto !important)
+www.ekn.kr##.view-wrap:has(#news_body_area_contents) > .right-wrap:style(float: none !important; margin-inline: auto !important)
+www.hellot.net##.column.col73 > div:has(#news_body_area) + div:has(a[href*="article.html"]):not(:has(form,input,nav,textarea))
+www.hellot.net##.column.col73 > div:has(#news_body_area):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.vegannews.co.kr##.article_box:has(#news_body_area) .art_lay:matches-media((min-width: 768px)):style(display: block !important)
+www.vegannews.co.kr##.article_box:has(#news_body_area) .art_lay :is(.util_wrap,ul.util):matches-media((min-width: 768px)):style(display: flex !important; flex-flow: row wrap !important; width: auto !important; max-width: 580px !important; height: auto !important; margin-inline: auto !important; padding: 0 !important; position: static !important)
+www.vegannews.co.kr##.article_box:has(#news_body_area) :is(.cnt_view,.art_top):matches-media((min-width: 768px)):style(width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+
+! 본문 사진과 캡션
+www.asiatoday.co.kr###font.article_body table:has(img):style(width: 100% !important; max-width: 100% !important; table-layout: fixed !important)
+www.asiatoday.co.kr###font.article_body table img:not(.zoom_btn):style(max-width: 100% !important; height: auto !important)
+www.ddaily.co.kr##.article_view .article_content img:style(max-width: 100% !important; height: auto !important)
+www.kookje.co.kr###news_textArea .news_article > table:has(img), #news_textArea .news_article > table:has(img) td:style(width: 100% !important; max-width: 100% !important; table-layout: fixed !important)
+www.kookje.co.kr###news_textArea .news_article img:style(max-width: 100% !important; height: auto !important)
+www.joongdo.co.kr###font.left_text_box table.table_LSize:style(width: 100% !important; table-layout: fixed !important)
+www.joongdo.co.kr###font.left_text_box table.table_LSize img:style(max-width: 100% !important; height: auto !important)
+
+! 국내 언론 · 기사 본문 너비와 가운데 정렬
+www.fnnews.com##main.page--view .page__layout--sub:has(article.article-view):matches-media((min-width: 768px)):style(grid-template-columns: minmax(0, 580px) !important; justify-content: center !important)
+www.fnnews.com##article.article-view :is(aside.article-side-tools,.article-side-tools__nav,.article-side-tools__list):matches-media((min-width: 768px)):style(position: static !important; width: auto !important; height: auto !important; margin-inline: auto !important; transform: none !important; display: flex !important; flex-flow: row wrap !important; align-items: center !important)
+biz.heraldcorp.com##main.div_layout:has(#articleText),main.div_layout > .section_view:has(#articleText):style(display: block !important; float: none !important; width: auto !important; padding-inline: 0 !important; margin-inline: auto !important)
+biz.heraldcorp.com##main.view .view_top > .news_title:has(h1):style(float: none !important; padding-inline: 0 !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+zdnet.co.kr##.container > .left_cont:has(#articleBody.view_cont):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+zdnet.co.kr###articleBody.view_cont :is(figure,figure .img,figure img):style(max-width: 100% !important; height: auto !important)
+zdnet.co.kr##body:has(#articleBody.view_cont) :is(#mtMenu,#mtMenu2):not(:has(nav,form,button,input,select))
+www.newspim.com##.inwrap:has(> .left article.bodynews #news-contents):style(display: block !important)
+www.newspim.com##.inwrap > .left:has(article.bodynews #news-contents):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.newspim.com##article.bodynews:has(#news-contents),article.bodynews:has(#news-contents) > .contents:style(padding-inline: 0 !important)
+www.newspim.com##article.bodynews :is(.header,#news-contents figure,#news-contents img,#news-contents iframe):style(max-width: 100% !important; box-sizing: border-box !important)
+biz.heraldcorp.com,mbiz.heraldcorp.com###articleText.article-body:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+www.newspim.com##article.bodynews #news-contents:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+m.newspim.com##section#viewcontents.viewcontents:style(max-width: 580px !important; margin-inline: auto !important; padding-inline: 5px !important)
+www.newdaily.co.kr##.area.article #article_conent:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+www.imaeil.com,www.mydaily.co.kr##.article_view > .article_content:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+www.imaeil.com###container .inner .section:has(.article_view > .article_content),.article_view > .article_content:has(#articlebody):style(padding-inline: 0 !important)
+m.imaeil.com##.article_view > .article_content:style(max-width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; padding-inline: 0 !important)
+m.imaeil.com##.article_view > .article_content figure.img_center:style(margin-inline: 0 !important)
+www.newdaily.co.kr##.area.article:has(#article_conent) .news_zone:matches-media((min-width: 768px)):style(display: block !important)
+www.newdaily.co.kr##.area.article:has(#article_conent) :is(.news_zone_01,.article-header):matches-media((min-width: 768px)):style(float: none !important; width: auto !important; max-width: 580px !important; padding-inline: 0 !important; margin-inline: auto !important)
+www.newdaily.co.kr###article_conent :is(.center_img,dl.img-zoom,dl.img-zoom dd,img):style(max-width: 100% !important; height: auto !important; box-sizing: border-box !important)
+www.wikitree.co.kr##article.content_section:has(#wikicon) :is(.content_left_wrap,.article_head):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.wikitree.co.kr###wikicon.wikitree_content img:style(max-width: 100% !important; height: auto !important)
+www.g-enews.com##.vcon:has(.vtxt.detailCont) :is(.v_lt,.vincon1,.mi_lt,.v1d,.vtxt,.vtop):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.g-enews.com##.vtxt.detailCont :is(.article_con_img,figure,figure img):style(max-width: 100% !important; height: auto !important)
+www.g-enews.com##.vtxt.detailCont > div > table:has(td > [id^="genews_inarticle"]):has(td > #AnyMindavs):not(:has(form,nav,input,textarea,select))
+www.g-enews.com##.vcon:has(.vtxt.detailCont) .vlt_share:matches-media((min-width: 768px)):style(position: static !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important; height: auto !important; display: flex !important; flex-flow: row wrap !important)
+news.jtbc.co.kr##.splitted-wrapper:has([data-sentry-component="ArticleBody"]) > aside:has(> [data-sentry-component="AsideArticlesWrapper"]):not(:has(nav,textarea,input,form))
+news.jtbc.co.kr##.splitted-wrapper:has([data-sentry-component="ArticleBody"]) > hr:has(+ aside > [data-sentry-component="AsideArticlesWrapper"])
+news.jtbc.co.kr##.splitted-wrapper:has([data-sentry-component="ArticleBody"]),[data-sentry-component="ArticleTaboolaWrapper"] [data-sentry-element="UIFlex"]:has(> [data-sentry-component="TitleBlock"]):matches-media((min-width: 768px)):style(width: 100% !important; max-width: 580px !important; margin-inline: auto !important)
+news.jtbc.co.kr##.splitted-wrapper > div:has([data-sentry-component="ArticleBody"]):matches-media((min-width: 768px)):style(max-width: 100% !important; min-width: 0 !important; width: auto !important; flex: 1 1 auto !important)
+www.starnewskorea.com##div:has(> div > #article-body):matches-media((min-width: 768px)):style(display: block !important; max-width: 580px !important; margin-inline: auto !important)
+www.wikitree.co.kr##div#wikicon.wikitree_content:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+m.wikitree.co.kr##article.article_wrap > .article_body:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+www.starnewskorea.com##article #article-body:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+www.starnewskorea.com##body:has(article #article-body) .w-full > h1:matches-media((min-width: 768px)):style(max-width: 580px !important; margin-inline: auto !important)
+www.kyeonggi.com###article_wrap .article_view > .article_cont_wrap:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+www.sportschosun.com##article#articleBody.article-Box:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+news.einfomax.co.kr,www.hankooki.com###article-view:has(#article-view-content-div) :is(.article-view-header,.view-header,#articleViewCon,#articleViewCon > .view-wrapper,#articleViewCon article.grid.body,#articleViewCon .atlview-grid-body,#snsAnchor,.article-view-width,.article-view-body,.atlview-grid-content,.view-center,.article-body):matches-media((min-width: 768px)):style(display: block !important; float: none !important; min-width: 0 !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important; padding-inline: 0 !important; box-sizing: border-box !important)
+news.einfomax.co.kr,www.hankooki.com###article-view-content-div :is(img,figure,video,iframe):style(max-width: 100% !important; box-sizing: border-box !important)
+www.hankooki.com###article-view:has(#article-view-content-div) .article-view-header .float-center > h3.heading:matches-media((min-width: 768px)):style(padding-inline: 0 !important; margin-inline: auto !important)
+www.sportschosun.com##main:has(#articleBody.article-Box) :is(.Article-Content,.article_top),main:has(#articleBody.article-Box):matches-media((min-width: 768px)):style(width: auto !important; max-width: 580px !important; margin-inline: auto !important; float: none !important; padding-inline: 0 !important)
+www.fomos.kr##.two_content .left_side:has(.board_view .view_text):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.fomos.kr##.board_view .view_area:has(.view_text):style(width: auto !important; padding-inline: 0 !important; margin-inline: auto !important)
+www.fomos.kr##.board_view .view_text img:style(max-width: 100% !important; height: auto !important)
+www.fomos.kr##body:has(.board_view .view_text) #banner_left.banner-left
+www.bntnews.co.kr##main.pe2-page .pe2-sec:has(.ab-content):matches-media((min-width: 768px)):style(display: block !important; max-width: 580px !important; margin-inline: auto !important)
+www.bntnews.co.kr##main.pe2-page .pe2-sec:has(.ab-content) > .pe2-cell:has(.ah-title,.ab-content):style(width: auto !important; max-width: 100% !important; padding-inline: 0 !important)
+www.bntnews.co.kr##main.pe2-page .pe2-sec:has(.ab-content) .pe2-fixed:has(.pe2-ad-gate):not(:has(button,form,nav,input))
+www.bntnews.co.kr##main.pe2-page .pe2-sec:has(.ab-content) :is(.pe2-adslot,.pe2-ad-gate):has(ins.adsbygoogle):not(:has(nav,form,input,button))
+www.bntnews.co.kr##main.pe2-page .ab-content img:style(max-width: 100% !important; height: auto !important)
+www.xportsnews.com##.article_main:has(.news_contents) :is(.big_area,.at_header,.at_header > div):style(float: none !important; padding-inline: 0 !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.xportsnews.com##.news_contents video:style(max-width: 100% !important; height: auto !important)
+www.xportsnews.com##.news_contents #aniBox avp-player-ui :is(div[id^="aniplayer_"],.avp-body,.avp-main,avp-content,avp-video-ad):style(max-width: 100% !important)
+www.imaeil.com,www.mydaily.co.kr###container .inner:has(.article_view > .article_content) :is(.section,.article_head):matches-media((min-width: 768px)):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.xportsnews.com##.article_main .news_contents:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+www.spotvnews.co.kr##.article_wide:has(.detail_layer > div.article):style(margin-inline: auto !important; max-width: 580px !important)
+www.spotvnews.co.kr##.detail_layer > div.article:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; padding-inline: 0 !important; box-sizing: border-box !important)
+www.spotvnews.co.kr##.article_wide:has(.detail_layer > div.article) .detail_layer:matches-media((min-width: 768px)):style(padding-inline: 0 !important)
+news.ikbc.co.kr##.newsview > div:has(.box.view #body_wrap):matches-media((min-width: 768px)):style(float: none !important; width: auto !important; max-width: 580px !important; padding-inline: 0 !important; margin-inline: auto !important)
+www.etoday.co.kr##article.containerWrap:has(.articleView) :is(.l_content_module,.news_dtail_view_top_wrap):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
+www.etoday.co.kr##.l_content_module:has(.articleView) :is(.sticky-body-spacer,.sticky-body-spacer_sub,.view_contents):style(max-width: 100% !important; box-sizing: border-box !important)
+www.etoday.co.kr##.articleView :is(.img_box_C,.img_box_C > div,.iframe_img,img):style(max-width: 100% !important; height: auto !important; box-sizing: border-box !important)
+www.etoday.co.kr##article.containerWrap:has(.articleView) :is(#quick_left,#quick_right):not(:has(input,select,nav,form,button))
+www.etoday.co.kr##body:has(article.containerWrap .articleView) div[id^="mobonDivBanner_"]
+www.etoday.co.kr##.view_contents > .articleView:style(width: min(580px, 100vw - 40px) !important; margin-inline: auto !important; box-sizing: border-box !important)
+m.etoday.co.kr###contents_body.contents_body:style(max-width: 580px !important; margin-inline: auto !important)
+
+! 국내 언론 · 기사 옆 광고
+www.sportschosun.com##.row:has(#articleBody.article-Box) > aside.col-lg-3:not(:has(nav,form,input,button,textarea))
+www.fomos.kr##.two_content:has(.board_view .view_text) > .right_side:not(:has(nav,form,input,button,textarea))
+www.imaeil.com,www.mydaily.co.kr###container .inner:has(.article_view > .article_content) .aside:has(.wcms_side):not(:has(nav,form,input,button,textarea))
+www.newdaily.co.kr##.area.article:has(#article_conent) aside.news_zone_02:not(:has(form,input,nav,textarea,button))
+www.starnewskorea.com##div:has(> div > #article-body) > aside:not(:has(form,input,nav,textarea,button))
+www.kyeonggi.com###article_wrap .article_view > .side_ad01 > :is(.left_top_floating, .right_top_floating)
