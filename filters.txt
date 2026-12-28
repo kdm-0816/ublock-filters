@@ -175,6 +175,9 @@
 ||coupangcdn.com/image/ccm/banner/$image
 ||static.coupangcdn.com/*/cmg_paperboy/image/$image
 
+! LG전자 홈 행사 팝업
+||apiv2.lge.co.kr/displaysvc/ajax/v1/home-main/popup^$xhr,from=www.lge.co.kr
+
 ! ===== 검색 =====
 
 ! duckduckgo.com
@@ -453,6 +456,10 @@ start.duckduckgo.com##[class*="__errorBrowserCta"]
 ! 스타트페이지 첫 화면
 www.startpage.com###home #home-hide-promo-container
 www.startpage.com###home > #home-below-the-fold-container
+
+! 홍보용 고정 배너와 행사 슬라이드
+search.naver.com##.ban_bud_wrap._fe_whale_banner_top, .ban_bud_download._fe_whale_banner_bottom
+search.naver.com###header_wrap.type_bud_banner.type_fixed:has(> .api_floating_header > .ban_bud_wrap._fe_whale_banner_top):style(height: 134px !important)
 
 ! ===== 언론 =====
 
@@ -1373,6 +1380,58 @@ www.edaily.co.kr##.article_news .news_titles a.aichat_banner_md
 m.etnews.com##article#article_wrap:has(#articleBody) :is(.article_header,#articleBody.article_body):style(max-width: 580px !important; margin-inline: auto !important)
 www.ohmynews.com##main#content_news2025 article.newswrap:has(.at_contents):style(float: none !important; width: auto !important; max-width: 580px !important; margin-inline: auto !important)
 
+! 디지털데일리·코메디닷컴
+kormedi.com##.km2-ad.km-main-ad-01:has([id^="adins-main_pc-after-headline-"] a picture img)
+kormedi.com##.km2-main > .km2-ad.km-main-ad-01-M
+
+! 머니투데이·중앙일보
+www.mt.co.kr###HM_L_MO.cms_banner:has(a[href*="shinsegaegroupnewsroom.com"] img)
+www.joongang.co.kr###wrapper > .plotting_popup.login_proposal.plotting_mini:has-text(/중앙일보 회원이 되어 주시겠어요/):not(:has(input,form,textarea))
+
+! 뉴스 홈 공지와 분리된 행사 배너
+www.hankyung.com##:is(header.hk-header,.header-utility) .promotion-nav-wrap:has(.promotion-nav.slick-vertical a[href*="/premium9/open-event"]):not(:has(nav,form,input))
+plus.hankyung.com##body > .layerPopupBox[id^="popup_"]:has(> iframe[src*="/popup/261102.html"])
+m.ohmynews.com###dvBody > .swiper-container.cssBanner:has(a[href*="/NWS_Web/Sch/Lecture"] img)
+m.ytn.co.kr###main_bn1:has(a.main-evt_bn[href*="/event/"] img.main_banner)
+premium.sbs.co.kr###container > .topBanner_w:has(a.topBanner_inner[href*="/appinstall"])
+www.asiae.co.kr,view.asiae.co.kr##a.btn_naver_subs.main[href*="media.naver.com/channel/promotion"]
+m.sedaily.com###svc_81.banner-slide.swiper:has(a[href*="/newsletter/dailybrief"]):has(a[href*="golfmonthlykorea.com"])
+www.sedaily.com##.wing-right > #svc_26.banner-slide.swiper:has(a[href*="/newsletter/dailybrief"]):has(a[href*="golfmonthlykorea.com"])
+kmib.co.kr###mobile_mission_bnr_swiper.bnr_slider:has(img.mission-banner):not(:has(nav,form,video,input))
+health.chosun.com###banner_m1.main_ad1:has(> a[href*="vitatour.co.kr/home/goods_view/"] > img):not(:has(.js-copy-email))
+kmib.co.kr##.header_rgt > [id^="ad_wrap_group"].banner_count:has(> a.banner_area > img[alt="배너"]):not(:has(input,nav,form,video,button))
+edaily.co.kr###edailywrap > .special_area:has(.special_banner > .btn_close):has(.bannerTop a[href*="forms.gle/"] img[alt="그랜드배너"]):not(:has(input,form,nav))
+www.munhwa.com##body > #bottom-sticky:has(> #close-bottom-sticky):has(> #gpt-passback):not(:has(input,form,nav))
+kormedi.com##.entry-content .code-block > .banner_4th:has(> .banner_4th_tdn):has(> #AnyMindAvs):not(:has(p,form,video,figure))
+v.daum.net##.box_floating:has(> .inner_floating > button.btn_floating + button.btn_close):has-text(/다음 앱에서 확인하세요/)
+
+! 한겨레 지면보기
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"]:has(a[href*="newsviews.hani.co.kr/"]) .swiper-wrapper > .swiper-slide:not(:has(a[href*="newsviews.hani.co.kr/"]))
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"]:has(a[href*="newsviews.hani.co.kr/"]) .swiper-wrapper > .swiper-slide-duplicate
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"]:has(a[href*="newsviews.hani.co.kr/"]) .swiper-wrapper:style(transform: none !important; transition: none !important)
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"]:has(a[href*="newsviews.hani.co.kr/"]) .swiper-pagination-bullets
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"] .swiper-slide > a[href*="newsviews.hani.co.kr/"] > [class*="MainBannerSlider_item__"]
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"] .swiper-slide > a[href*="newsviews.hani.co.kr/"]::before:style(content: "한겨레 지면보기" !important; display: block !important; padding-block: 12px !important; text-decoration: underline !important)
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"]:has(a[href*="newsviews.hani.co.kr/"]) :is(.swiper,.swiper-wrapper,.swiper-slide):style(height: auto !important)
+www.hani.co.kr##[class*="MainBannerSlider_wrap__"]:has(a[href*="newsviews.hani.co.kr/"]):style(height: auto !important)
+
+! 방송사 홈의 자동 전환 홍보
+www.kbs.co.kr##section#main-promo.main-promo:has(.main-promo__btn-autoplay)
+www.kbs.co.kr###section1[data-component="promotion01v2"]:has(#main-promo.main-promotion)
+www.kbs.co.kr###wrap.wrap-main:has(#section1[data-component="promotion01v2"] #main-promo.main-promotion) > #header-main > #header:not(.sticky):style(position: relative !important)
+www.kbs.co.kr###chatbot-btn > .chatbot-btn__bubble
+www.kbs.co.kr###chatbot-btn > button.chatbot-btn__icon:style(animation: none !important)
+www.kbs.co.kr##body:has(#main-promo.main-promo .main-promo__btn-autoplay) header#header.header:style(position: relative !important)
+www.sbs.co.kr###container.contents_main > .topSwiperWrap:has(.slideAutoPlayControl .btnSlideAutoPlay)
+www.sbs.co.kr###container.contents_main .adBanner_w:has(> iframe[title="배너광고"])
+www.imbc.com##.main-wrap #container > .visual-area:has(> .visual > .visual-slide.slick-vertical iframe[src*="playvod.imbc.com/Vod/PopupMainTopPlayer"]):not(:has(nav,form,.onair-area))
+www.imbc.com##.main-wrap #container > .visual-area:has(> .visual > .visual-slide.slick-vertical iframe[src*="playvod.imbc.com/Vod/PopupMainTopPlayer"]):not(:has(nav,form,.onair-area)) + .onair-area:style(margin-top: 0 !important; padding-top: 120px !important)
+m.imbc.com##footer#footer .fix-area > .flt-ad:has(.flt-ad-close):not(:has(nav,form,input,video))
+m.imbc.com##footer#footer .fix-area .wrap-appdown:has(#appBtn > button.btn-applayer)
+
+! 중앙일보 행사 홍보 슬라이드
+www.joongang.co.kr##section.chain_wrap.mainnews_wrap > .jswiper.index_random.house_banner:has(a[href*="/events/reserve"] img):has(a[href*="www.folin.co/2027promo"] img):not(:has(form,input,nav,video,a[href*="/article/"]))
+
 ! ===== 블로그·문서 =====
 
 ! blog.naver.com
@@ -1739,6 +1798,9 @@ medium.com##article section div:has(> div > h1.pw-post-title) .speechify-ignore 
 ! 워드프레스 개별 글
 sangminpark.wordpress.com##body.single-post #primary #content:matches-media((max-width: 699px)):style(margin-inline:20px!important)
 sangminpark.wordpress.com##body.single-post #content > article.post > :is(.entry-header,.entry-content,.entry-meta):style(width:min(580px, 100%)!important;margin-inline:auto!important)
+
+! 홍보용 고정 배너와 행사 슬라이드
+wordpress.com##main.lp-root > .lp-floating-promo-banner
 
 ! ===== 커뮤니티 =====
 
@@ -2285,6 +2347,14 @@ mlbpark.donga.com##.today_layer_obj
 ! 레딧
 reddit.com##:is(advertise-button,#sticky-community-header-open-app-cta,span[data-part="get-app-btn"])
 reddit.com##div.promotedlink,div.dfp-ad-container
+
+! 홍보용 고정 배너와 행사 슬라이드
+m.cafe.naver.com##section[class*="_promotionBanner_"]:has(a[href*="event.cafe.naver.com/"])
+m.cafe.naver.com##[class*="_toast_"]:has(> a[class*="_toastPopup_"]):has-text(/인기글 랭킹탑/)
+m.cafe.naver.com##div[class*="_slot_"]:has(> [id^="sc_home_feed_ad_wrap_"])
+
+! 다모앙 광고 제거 멤버십
+www.teamblind.com##.sticky-inner-wrapper > div > div:not(:has(nav,form,input,button)) > h2:first-child:has-text(/^sponsored$/i):upward(1)
 
 ! ===== 쇼핑 =====
 
@@ -3431,6 +3501,54 @@ m.auction.co.kr##.index-container .section__main-banner
 ! 올리브영
 m.oliveyoung.co.kr##.cornerGroup section[class^="MainBannerSwiper_main-banner__"]
 
+! 교보문고 앱 설치
+www.kyobobook.co.kr,store.kyobobook.co.kr###kds-app-banner:has(a[href*="apps.kyobobook.co.kr/"])
+www.kyobobook.co.kr##.docker_wrapper > div:has(> div > a[href*="event.kyobobook.co.kr/"] > img):has-text(/^\s*AD\b/)
+www.kyobobook.co.kr##header.header_wrapper .seasonal_box, header.header_wrapper .seasonal_box .scean:style(animation: none !important)
+search.kyobobook.co.kr###contents.search_v2 > .search_event:has(.swiper-wrapper > li[id^="mobile-banner-"] a[href*="event.kyobobook.co.kr/"])
+ebook.kyobobook.co.kr##.wingbanner[aria-label="우측 윙 배너"] a[href*="event.kyobobook.co.kr/"]:has(img[alt*="우측윙상단배너"])
+
+! 오늘의집 선물 안내
+store.ohou.se##:matches-path(/^\/goods\/\d+\/?(?:[?#]|$)/) [role="dialog"]:not(:has(input,form,button,a,select,textarea)):has-text(/^\s*이 상품으로 마음을 전해보세요\s*$/)
+
+! 다이소몰 상품 상세 이벤트
+www.daisomall.co.kr,prdm.daisomall.co.kr##body > iframe[id^="blux-inapp-"]:matches-css(position: fixed)
+
+! 알리익스프레스 모바일 행사
+m.11st.co.kr###wrap > .c-floating:has(.c-floating__banner > a.c-floating__link[href*="plan.11st.co.kr/plan/mobile/exhibitions"] > img):has(button.c-floating__close)
+m.11st.co.kr##.c-tabbar > .c-tabbar-lottie:has(.c-tabbar__link--11festa .lottie-image)
+m.11st.co.kr##body:has(#banner-gnb) #wrap.header-fixed.header-fixed--banner:has(.c-product-image):has(header.b-fixed .c-gnb--sub):style(padding-top: 57px !important)
+m.11st.co.kr##body:has(#banner-gnb) #wrap.header-fixed.header-fixed--banner:has(.c-product-image) header.b-fixed:has(.c-gnb--sub):style(top: 0 !important)
+
+! 컬리 메인 행사
+www.kurly.com##main div:has(> div > div > .swiper-slide-active img[alt$="메인배너 이미지"]):not(:has(form,input,nav,textarea))
+www.kurly.com##body > .ab-iam-root.ab-effect-html:has(> iframe.ab-in-app-message[srcdoc*="멤버스"][srcdoc*="혜택"])
+www.kurly.com##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-html > iframe.ab-in-app-message[srcdoc*="멤버스"][srcdoc*="혜택"]):not(:has([role="dialog"],dialog[open])):style(overflow-y: auto !important; touch-action: auto !important)
+
+! 쇼핑몰 행사 배너와 자동 전환 광고
+event.yes24.com###divBigBanner:has(#topBnSwiper)
+event.yes24.com##.yesServLi a.promotion:has(.txt_promotion)
+m.oliveyoung.co.kr##section[class*="BandBannerTopSection_band-banner__"]:has([class*="MolocoBannerItem_banner-text-"])
+www.musinsa.com##[class^="_gateway-brand-ad_"]:has([class^="_brand-ad__label-ad_"])
+www.11st.co.kr##section[class^="_billboard-slide_"]:has(ul[class^="_billboard-slide__list_"])
+11st.co.kr##section[class^="_billboard-slide_"]:has([class^="_billboard-counter__button_"])
+m.11st.co.kr###blckSn-34799 .w-swiper.swiper-container-horizontal:has(a.w-swiper__item[href*="plan.11st.co.kr/plan/mobile"]):has(a.w-swiper__item[href*="action.adoffice.11st.co.kr/act/click"]):has(a.w-swiper__item[href*="promo.11st.co.kr/view/m"])
+www.enuri.com##.main-banner-area:has(#nestads-main-banner), #nestads-band-banner
+mobile.enuri.com###nestads-main-banner
+mobile.enuri.com##body > [role="dialog"][aria-label="앱 설치 안내"] > div:has(> img[alt="에누리 앱"][src*="/images/app-install-icon.png"]):not(:has(button,input,a))
+mobile.enuri.com##body > [role="dialog"][aria-label="앱 설치 안내"]:has(img[alt="에누리 앱"]) > div > button:first-child:has(+ button):has-text(/^앱에서 보기$/)
+mobile.enuri.com##div[class*="--app-install-top-banner-height"] > div.fixed.inset-x-0.top-0:has(> div > div > img[class$="_appIcon"]):has(> div > button[class$="_action"] + button[class$="_close"]):not(:has(nav,form,input,header))
+mobile.enuri.com##div[class*="--app-install-top-banner-height"]:has(> div.fixed.inset-x-0.top-0 > div > div > img[class$="_appIcon"]):has(> div.fixed.inset-x-0.top-0 > div > button[class$="_action"] + button[class$="_close"]):style(--app-install-top-banner-height: 0px !important)
+
+! 쇼핑몰 판촉 팝업과 앱 설치 유도
+kream.co.kr###modal-layer > .web-to-app-modal
+kream.co.kr##body:has(#modal-layer > .web-to-app-modal):style(overflow: auto !important)
+m.11st.co.kr###web2appPopup
+m.11st.co.kr##body:has(#web2appPopup.slideInBottom) > .dim.animated.fadeIn
+m.auction.co.kr##.section_smileday_floating
+m.gmarket.co.kr##.box__smilehome-bubble .box__bubble
+www.halfclub.com##main.home .toast-banner-outer:has(.toast-banner-content)
+
 ! ===== 동영상 =====
 
 ! m.youtube.com
@@ -3571,6 +3689,19 @@ www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"]
 www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section [class*="ShortcutSwiper_wrap__"] .swiper-slide:style(width: auto !important; margin: 0 !important; height: auto !important)
 www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section [class*="ShortcutSwiper_wrap__"] .swiper-slide > a:style(min-height: 36px !important; justify-content: center !important)
 www.tving.com##html:has(link[rel="canonical"]:is([href="https://www.tving.com/"],[href="https://www.tving.com"])) main .contents_wrap > section.lists[class~="mt-[1rem]"]:not([data-band-type]):style(height:1px!important; margin:0!important; overflow:hidden!important; visibility:hidden!important)
+
+! 왓챠피디아 앱 홍보
+pedia.watcha.com##body > [class*="_backscreen_"]:has(> [role="dialog"] .AppInstallModal):not(:has(form,input,textarea,select))
+watcha.com###top_navigation > a[href*="play.google.com/store/apps"]:has(img[alt="앱으로 더 편하게 이용해 보세요"])
+
+! 스트리밍·SNS 앱 유도
+www.tving.com##header.tvl-mobile .tvl-mobile__right > button.tvl-mobile__cta:has-text(/^앱으로 보기$/)
+www.tving.com##:matches-path(/^\/onboarding\/?(?:[?#]|$)/) main > section.overflow-hidden > div.fixed.inset-0:has(> [role="dialog"][aria-modal="true"]):has-text(/앱보다 더 낮은 가격으로[^]*이용권 보러가기/)
+www.tving.com##:matches-path(/^\/onboarding\/?(?:[?#]|$)/) main > section.overflow-hidden > div.fixed.inset-0:empty:has(+ div.fixed.inset-0 > [role="dialog"][aria-modal="true"]:has-text(/앱보다 더 낮은 가격으로[^]*이용권 보러가기/))
+www.tving.com##:matches-path(/^\/onboarding\/?(?:[?#]|$)/) body:not(:has(.tvl-drawer-backdrop,dialog[open])) main > section.overflow-hidden > div.fixed.inset-0 > [role="dialog"][aria-modal="true"]:has-text(/앱보다 더 낮은 가격으로[^]*이용권 보러가기/):upward(body):style(overflow-y: auto !important)
+
+! 웨이브 모바일 앱 이용 권유
+m.wavve.com##main.cover-page-main > .mobile-to-app:has(> .mobile-to-app-background):has(> .mobile-to-app-content .button-area > button):has-text(/지금 바로 앱에서 보기\s*모바일 웹으로 보기/)
 
 ! ===== 기타 =====
 
@@ -4980,3 +5111,180 @@ www.imaeil.com,www.mydaily.co.kr###container .inner:has(.article_view > .article
 www.newdaily.co.kr##.area.article:has(#article_conent) aside.news_zone_02:not(:has(form,input,nav,textarea,button))
 www.starnewskorea.com##div:has(> div > #article-body) > aside:not(:has(form,input,nav,textarea,button))
 www.kyeonggi.com###article_wrap .article_view > .side_ad01 > :is(.left_top_floating, .right_top_floating)
+
+! 밀리의서재 구독 행사
+www.millie.co.kr###portal > [class*="ModalOverlay-"]:has(> [class*="SCmsPopupContainer-"] a[href*="/v4/event/"]):not(:has(form,input:not([type="hidden"]),textarea,select))
+www.millie.co.kr##body:has(#portal > [class*="ModalOverlay-"]:only-child > [class*="SCmsPopupContainer-"] a[href*="/v4/event/"]):not(:has(#portal :is(form,input:not([type="hidden"]),textarea,select))):style(overflow-y: auto !important; touch-action: auto !important; overscroll-behavior: auto !important)
+www.millie.co.kr##main > [class*="SnackBarContainer-"]:has(a[href*="/v4/intro"]):has-text(/구독 시작하기/)
+
+! 아트뮤 행사 배너
+artmu.co.kr##.top-banner.jsTopBanner:has(> .top-banner__list.swiper-wrapper)
+artmu.co.kr##.mpopup.df-bannermanager-popup:has(.mpopup__footer .jsMpopupClose):has(a[href*="/event/"])
+artmu.co.kr##main#contents > .main-banner-wrap:has(.main-banner__container.swiper-container)
+artmu.co.kr##main#contents > section.sub-banner.df-bannermanager:has(.jsSubBannerSlide)
+artmu.co.kr##main#contents > .main-video.df-bannermanager:has(iframe[src*="youtube.com/embed/"][src*="autoplay=1"][src*="loop=1"])
+artmu.co.kr##body#main.white header.header > .header__wrap.jsHeader:not(.fixed):style(position: relative !important)
+artmu.co.kr##:where(:root:not([data-darkreader-mode])) body#main.white header.header > .header__wrap.jsHeader:not(.fixed):style(background-color: #191919 !important)
+artmu.co.kr##body#main main#contents:has(> .main-banner-wrap) > section.xans-product-listmain[data-aos="fade-up"]:style(transform: none !important)
+artmu.co.kr##:where(:root:not([data-darkreader-mode])) body#main main#contents:has(> .main-banner-wrap) > section.xans-product-listmain[data-aos="fade-up"]:style(opacity: 1 !important)
+
+! 현대홈쇼핑 메인 행사
+www.hmall.com###modal-root > [role="dialog"][aria-label="메인 배너 팝업"]
+www.hmall.com##html#module-root:has(#modal-root > [role="dialog"][aria-label="메인 배너 팝업"]:only-child):style(overflow: auto !important; height: auto !important)
+www.hmall.com###wrap.home .infinite-scroll-component div.webcont-slide:has(.swiper-wrapper a[href*="searchSpexSectItem"]):not(:has(form,nav,textarea))
+
+! 삼성닷컴 행사와 자동 라이브 미니플레이어
+www.samsung.com###marketingPop.toast-pop:has(#marketingPopSwiper)
+www.samsung.com##body:has(#marketingPop.toast-pop.active #marketingPopSwiper):not(:has(.layer-pop.active:not([style*="display: none"]))) > #mask.type_light02
+www.samsung.com##body:has(#marketingPop.toast-pop.active #marketingPopSwiper):not(:has(.layer-pop.active:not([style*="display: none"]))):style(overflow-y: visible !important)
+www.samsung.com##:matches-path(/^\/sec\/?(?:[?#]|$)/) #sauce_live:has(iframe#sauce_iframe[src*="player.sauceflex.com/broadcast/"]):has(button[aria-label="라이브 크게 보기, 새 창"])
+
+! 한샘몰 홈 행사
+store.hanssem.com##:is(.main-wrapper,main) > div:has(img[src*="image.hanssem.com/hsimg/upload/POPUP/"]):has(button):not(:has(nav,form,input,textarea,select)):matches-css(position: fixed):has-text(/오늘\s*하루\s*보지\s*않기/)
+m.store.hanssem.com##main > div:empty:has(+ div img[src*="image.hanssem.com/hsimg/upload/POPUP/"]):matches-css(position: fixed)
+store.hanssem.com##.main-wrapper > .swiper-creative.swiper-vertical:has(a[href*="/plan/"]) > .swiper-wrapper > .swiper-slide-duplicate
+store.hanssem.com##.main-wrapper > .swiper-creative.swiper-vertical > .swiper-wrapper > .swiper-slide:has(a[href*="/plan/"],a[href*="/m/mplan/"])
+store.hanssem.com##.main-wrapper > .swiper-creative.swiper-vertical:has(a[href*="/plan/"]) > .swiper-wrapper:style(transform: none !important; transition: none !important)
+store.hanssem.com##.main-wrapper > .swiper-creative.swiper-vertical:has(a[href*="/plan/"]) > .swiper-wrapper > .swiper-slide:not(.swiper-slide-duplicate):not(:has(a[href*="/plan/"],a[href*="/m/mplan/"])):style(transform: none !important; transition: none !important; visibility: visible !important; overflow-y: auto !important; z-index: 1 !important)
+store.hanssem.com##.main-wrapper > .swiper-creative.swiper-vertical:has(a[href*="/plan/"]) + div:has(> div:empty):not(:has(a,button,input,nav,svg))
+m.store.hanssem.com##:where(:root:not([data-darkreader-mode])) .main-wrapper > .swiper-creative.swiper-vertical:has(a[href*="/plan/"]) > .swiper-wrapper > .swiper-slide:not(.swiper-slide-duplicate):not(:has(a[href*="/plan/"],a[href*="/m/mplan/"])) > div:only-child:style(background-color: #121212 !important)
+
+! 알리익스프레스 모바일 행사
+ko.aliexpress.com##:matches-path(/^\/(?:[?#]|$)/) .image-poplayer-modal:has(> .pop-content > img.pop-picture):has(img.pop-close-btn):not(:has(input,form,select,textarea))
+ko.aliexpress.com##body.faas-home-page > div > div:only-child:has(> img:last-child):not(:has(nav,input,form,textarea,select)):has-text(/사이트 알림을 등록하세요[^]*최신 할인 팁[^]*쿠폰까지/)
+ko.aliexpress.com##body.class-body.smartbanner-placeholder::before:style(display: none !important)
+
+! 리디 행사 안내
+ridibooks.com###__next > div:has(> a:is([href*="/event/"],[href*="/mega-markdown/"]) + button[aria-label="배너 닫기"])
+ridibooks.com##body > .ab-iam-root.ab-effect-html[role="complementary"]:has(> iframe.ab-in-app-message[srcdoc*="/event/"])
+ridibooks.com##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-html[role="complementary"] > iframe.ab-in-app-message[srcdoc*="/event/"]):not(:has([role="dialog"],dialog[open])):style(overflow-y: auto !important; touch-action: auto !important)
+
+! 스트리밍·SNS 앱 유도
+www.threads.com###barcelona-header a[href*="threads.net/webinstall/barcelona"]
+www.threads.com###barcelona-header div[role="button"]:has-text(/^앱 (열기|다운로드)$/)
+x.com##button.shadow-popup.bg-modal:has(> img[src^="data:image/svg+xml"]):has-text(/^앱을 받으려면 스캔하세요$/)
+www.threads.com##body > div:not(:has(#scrollview,#barcelona-header,nav,main,textarea,form,input,[contenteditable="true"])) [role="dialog"][aria-modal="true"]:has-text(/(?:Threads에서 대화하기[^]*앱에서 더 많은 기능|앱의 모든 기능을 이용해보세요)[^]*Threads 열기/):upward(body > div)
+www.threads.com##body:not(:has([role="dialog"] input,[role="dialog"] textarea,[role="dialog"] form)):has(> div [role="dialog"][aria-modal="true"]:has-text(/(?:Threads에서 대화하기[^]*앱에서 더 많은 기능|앱의 모든 기능을 이용해보세요)[^]*Threads 열기/)) #scrollview[aria-hidden="true"]:remove-attr(aria-hidden)
+
+! 넥슨·DBpia·오르비
+www.nexon.com###GNB_FullBanner.gnbFullBanner:has(.gnbFullBannerCnts #gnbFullBannerImage)
+mobile.nexon.com###mainWrapper > #eventGame:has(> .swiper-container2 .swiper-wrapper):has-text(/^진행중 이벤트/)
+www.dbpia.co.kr###dpMain > #dpMainBanner.markupBanner.swiper
+www.dbpia.co.kr###gnbNew > #topBanner:has(.stripBanner a[href*="/promotion/coupon"])
+orbi.kr##.panel-body > .home-sponsor:has(> .postList)
+
+! 홍보용 고정 배너와 행사 슬라이드
+www.lec.co.kr###layer-popups > .popup-wrap:has(a[href*="smartstore.naver.com/"] img)
+m.alba.co.kr##article.promotion-top.swiper-container:has(a[href*="/event/"])
+kr.shop.battle.net##blz-carousel-beta#page-header-carousel:has(a[href*="/sale"])
+m.hackers.co.kr###img_br.main_layer_br:has(.app_down #main_layer_banner)
+www.genie.co.kr###body-content > .banner:has(.banner-rolling a[href*="campaign.genie.co.kr/"])
+www.genie.co.kr###body-content .main-wrap > .event > .bx-wrapper:has(.bxslider img[alt*="이용권 안내"]):has(.bx-controls):not(:has(input,nav,form,video,audio))
+www.melon.com###conts .id_wrap > .promotion_wrap:has(a[href*="ticket.melon.com/performance/"])
+m2.melon.com##.melon-onboarding .wrap-contents > a.btn-float[href*="/buy/pamphlet"]:has(img[alt*="개월"])
+m.bugs.co.kr##article.pgHome > .bannerContainer:has(.bannerSlide img[alt*="할인"])
+m.bugs.co.kr##aside#goBugsAppArea:has(> button.btnGoBugsApp)
+music.bugs.co.kr###header > .topBanner:has(> a > img):has(> .btnBannerClose):not(:has(nav,form,input,video,audio))
+music.bugs.co.kr###wrap.commonHeaderTopBannerShow:has(> #header > .topBanner > a > img):has(> #header > .topBanner > .btnBannerClose):not(:has(> #header > .topBanner :is(nav,form,input,video,audio))):style(padding-top: 110px !important)
+music.bugs.co.kr###container.pgMain > aside.layer.layerPromotionBanner:has(> .closeCheck input[type="checkbox"]):has(> button.btnClose):has(> .contents a img):not(:has(form,input:not([type="checkbox"]),textarea,select,audio,video))
+music.bugs.co.kr###container.pgMain > section.banner:has(> #mainBanner > #bannerBoxDiv .btnPlay):has(#mainBanner > .bannerRight a img):not(:has(nav,input,form,video,audio))
+www.ubob.com##main#container > .bottom_floating:has(a[href*="/inquiry"])
+
+! 원티드 앱 안내
+www.wanted.co.kr##body > div[class$="_modal_dimmed"]:not(:has(form,input,textarea,select)):has-text(/원티드 앱에서[^]*오늘은 그냥 볼게요/)
+www.wanted.co.kr##body:not(:has(> div[class$="_modal_dimmed"] ~ div[class$="_modal_dimmed"],[role="dialog"],dialog[open])) > div[class$="_modal_dimmed"]:not(:has(form,input,textarea,select)):has-text(/원티드 앱에서[^]*오늘은 그냥 볼게요/):upward(1):style(position: static !important; overflow-y: auto !important)
+www.wanted.co.kr##li[class*="_MainBannerArea__slider__slide"]:has(a:is([href*="kr.trip.com/"],[href*="event.wanted.co.kr/ai-rocket-boarding"],[href$="/events/con-wanted"]))
+
+! 잡코리아·알바몬 앱 유도와 홈 배너
+m.jobkorea.co.kr,m.albamon.com##body > #smart-banner.responsive-wrapper
+m.jobkorea.co.kr,m.albamon.com##body > div:empty:has(+ #smart-banner.responsive-wrapper)
+m.jobkorea.co.kr###dev-contents.top_post > .cardSlide.listWrap.swiper-container:has(> .ad-tag)
+m.albamon.com##[class*="Tooltip_tooltip-wrap__"] > .tooltip.tooltip-bubble-type:has-text(/나와 가까운 알바 더 쉽게 찾자/)
+m.albamon.com##.full-width[class*="MainBanner_image-banner__"]:has(.image-banner__link img[alt*="이벤트"])
+
+! 사줘 메인 행사
+m.sazo.kr##.main-banner-container:has(#home_main_banner_container_pc.swiper)
+m.sazo.kr##.main-banner-container:has(#home_main_banner_container_pc.swiper) + .search-link-container:style(margin-top: 1rem !important)
+m.sazo.kr##header.top-app-banner + div.fixed.z-header:has(> button + a[href*="abr.ge/"])
+m.sazo.kr##header.top-app-banner:has(+ div.fixed.z-header > button + a[href*="abr.ge/"]):style(top: 0 !important)
+m.sazo.kr##header.top-app-banner + div.fixed.z-header:has(> button + a[href*="abr.ge/"]) + main.shell-main:style(--app-banner-height: 0px !important)
+
+! 쇼핑몰 행사 배너와 자동 전환 광고
+display.cjonstyle.com##.module_bx.mbnr01:has(.bnr01_swipe_wrap)
+display.wconcept.co.kr##section.corner-main-banner-pc, ul.main-banner-pc, section.corner-main-banner > div.area-slide:has(.items-swiper .swiper-creative)
+display.wconcept.co.kr##section.corner-main-banner:has(> div.area-slide .items-swiper .swiper-creative):has(> div.area-quick):style(height: auto !important)
+display.wconcept.co.kr##section.box:is(.ly-full,.corner-recommend):has(> .section-title > .title-enhanced > span.tag-ad):not(:has(nav,form,input,textarea,select))
+zigzag.kr##.swiper[class*="MainBannerCarousel_carousel__"]
+www.lotteon.com##.module-wrap.bn_n01:has(.banner.type-video)
+www.ikea.com##.hri-bento-box-card:has(video.hri-adaptive-video__video):has-text(앱 전용 할인)
+www.ssfshop.com##section.list-events:has(.swiper)
+www.compuzone.co.kr##.right_fix_menu > .right_bnr_slide, .left_fix_bnr:has(.left_bnr_slide)
+www.compuzone.co.kr###wrap > .left_fix_menu:has(a[href*="/event_zone/eventzone_view.htm"] img[alt="배너이미지"]):has(a.close20_FF):not(:has(nav,form,input,a[href]:not([href*="/event_zone/eventzone_view.htm"],.close20_FF)))
+www.compuzone.co.kr###wrap > .top_bnr:has(> .top_fixed_banner a[href*="/event_zone/eventzone_view.htm"]):has(> .top_fixed_banner > a.close20_FF):not(:has(nav,form,input))
+kr.iherb.com##.promo-message.persistent-pill-using-only-bannertool
+kr.iherb.com###iherb-homepage .hp-bento-container:has(.hp-bento-clip.isCarousel) > :is(.hp-banner-left-arrow, .hp-banner-right-arrow, .hp-bento-controls)
+kr.iherb.com###iherb-homepage .hp-bento-clip.isCarousel > ul.hp-bento-grid > li.hp-bento-slot:has(a.cms-banner-wrapper-root-link:is([href*="/c/categories"], [href*="/deals"], [href*="/c/vitamins"], [href*="/blog/how-to-improve-liver-health-naturally"]))
+kr.iherb.com###iherb-homepage :is(.hp-bento-banners, .hp-bento-container):has(.hp-bento-clip.isCarousel > ul.hp-bento-grid), #iherb-homepage .hp-bento-clip.isCarousel:has(> ul.hp-bento-grid):style(height: auto !important; min-height: 0 !important)
+kr.iherb.com###iherb-homepage .hp-bento-clip.isCarousel > ul.hp-bento-grid:style(display: flex !important; flex-wrap: wrap !important; justify-content: center !important; height: auto !important; width: auto !important; transform: none !important; transition: none !important; animation: none !important)
+kr.iherb.com###iherb-homepage .hp-bento-clip.isCarousel > ul.hp-bento-grid > li.hp-bento-slot-tile:style(flex: 0 1 332px !important; max-width: 100% !important; height: 247px !important)
+
+! 쇼핑몰 판촉 팝업과 앱 설치 유도
+display.cjonstyle.com##.layer_item.ly_main_pop:has(.event_wrap .lst_event)
+display.wconcept.co.kr##.modal-wrap:has(.modal-today-close-btn):has(.items-swiper)
+display.wconcept.co.kr##body:has(.modal-wrap.active.type-drawer .modal-today-close-btn):has(.modal-wrap.active.type-drawer .items-swiper):not(:has(.modal-wrap.active:not(.type-drawer), .modal-wrap.active ~ .modal-wrap.active)):style(overflow: auto !important; touch-action: auto !important)
+kr.iherb.com###welcome-modal.welcome-modal--phone-capture
+kr.iherb.com##body:has(#welcome-modal.welcome-modal--phone-capture) > .iherb-overlay
+display.wconcept.co.kr###airbridge-banner
+display.wconcept.co.kr##body.airbridge-banner-opened:has(> #airbridge-banner):style(margin-top: 0 !important)
+ko.aliexpress.com###header-float-banner:has(img[alt="Aliexpress logo"]):has(img[alt="Close button"])
+m.ssfshop.com##.main-floating:has-text(쿠폰 받기)
+www.temu.com##body:has(#main [class^="homeContainer-"]) > div[id^="modal_id_"] > div:has(> [role="dialog"] > [class^="turnableRoot-"] > [class^="turnable-"] [class^="prizeSector-"]):not(:has(input,form,textarea,select,nav))
+www.temu.com###main .loadable-container > [class^="root-"] > div > div:has(+ [class^="wrap-"]):has([class^="downloadsWrapper-"] > [class^="downloadUI-"] [class^="mainTitleText-"]):not(:has(input,form,nav,textarea)):has-text(/억만장자처럼 쇼핑하기/)
+www.g2g.com##div.w-full:has(> div.relative.bg-primary-600 > div > button[aria-label="Collapse promotion"]):has(> div.grid):not(:has(nav,form,input,select,textarea))
+
+! 네이트 모바일 상단 유니클로 광고
+m.nate.com##header.special-day .mainBgWrap > ul#rollingList.rolling-list:has(> li:only-child .rollingWrap > a[href*="www.uniqlo.com/kr/ko"]):not(:has(form,input,button,nav))
+
+! 대학백과 합격 사주 홍보 팝업
+www.univ100.kr##aside.sajufloat:has(> button.sajufloat__close):has(> a.sajufloat__link[href="/mt/saju"])
+
+! 인벤 쇼핑 할인 알림
+m.inven.co.kr,www.inven.co.kr##body > ul.inven-float-alarm.roulette-open:has(> li.has-thumb:only-child a[href*="mkt.shopping.naver.com/link/"]):not(:has(a[href]:not([href*="mkt.shopping.naver.com/link/"])))
+
+! 인크루트 앱 이용 권유
+m.incruit.com###divAppDownLayer.alert-pop.incruitApp:has(> .alert-pop__bg):has(> .alert-pop__body .pop_cont_btn > button):not(:has(form,input,nav,textarea,select)):has-text(/앱에서 보기\s*오늘은 모바일 웹에서 보기/)
+
+! 다모앙 광고 제거 멤버십
+damoang.net###app-root > .adblock-notice[role="status"][aria-label="광고 차단 안내"]:has(a[href="/ad-free"]):not(:has(form,input))
+
+! 퍼플렉시티 앱 광고를 닫아야 웹 검색 입력이 활성화됩니다
+www.perplexity.ai##div.h-headerHeight.sticky > div > div.animate-in:has(> button:only-child):has-text(/^앱에서 열기$/)
+www.perplexity.ai##[role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0:has(img[src*="/static/images/comet-grow"]):has(button[aria-label="닫기"]) > div.absolute.inset-0:not(:has(button,input,a))
+www.perplexity.ai##[role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0:has(img[src*="/static/images/comet-grow"]):has(button[aria-label="닫기"]) > div.fixed.inset-0:not(:has(input,form,textarea,select)):has-text(/이전과 다른, 새로운 검색을 경험하세요[^]*지금 다운로드/)
+www.perplexity.ai##[role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0:has(img[src*="/static/images/comet-grow"]):has(button[aria-label="닫기"]):style(--mixdog-web-close: "웹에서 계속하기" !important)
+www.perplexity.ai##:where(:root:not([data-darkreader-mode])) [role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0:has(img[src*="/static/images/comet-grow"]):has(button[aria-label="닫기"]):style(background: rgb(0 0 0 / 55%) !important)
+www.perplexity.ai##[role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0:has(img[src*="/static/images/comet-grow"]) > div.rounded-full:has(> button[aria-label="닫기"]):style(display: contents !important)
+www.perplexity.ai##[role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0:has(img[src*="/static/images/comet-grow"]) > div.rounded-full > button[aria-label="닫기"]:style(position: absolute !important; top: 24% !important; left: 50% !important; transform: translate(-50%, -50%) !important; width: max-content !important; height: 48px !important; padding-inline: 20px !important; white-space: nowrap !important)
+www.perplexity.ai##:where(:root:not([data-darkreader-mode])) [role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0:has(img[src*="/static/images/comet-grow"]) > div.rounded-full > button[aria-label="닫기"]:style(background-color: #fff !important; color: #171717 !important)
+www.perplexity.ai##[role="dialog"][aria-label="모든 것을 알아보세요"] > div.fixed.inset-0 > div.rounded-full > button[aria-label="닫기"]::before:style(content: var(--mixdog-web-close, normal) !important; font-size: 15px !important)
+
+! 디지털데일리·코메디닷컴
+www.ddaily.co.kr##.wcms_banner:has(a[href*="wcms_ad.php"] img)
+
+! 뉴스 홈 공지와 분리된 행사 배너
+m.korea.kr##main#main > section.main_banner:has(.main_bn_slide.swiper)
+www.korea.kr##.main_news_r > .main_top_banner:has(.slide.swiper-initialized):has(.control)
+www.kwnews.co.kr,m.kwnews.co.kr##[id^="ad_wrap_group"].banner_count:has(img[alt="배너"]):not(:has(input,nav,form,video))
+www.kpanews.co.kr##div:has(> iframe[title="광고"][src^="https://svc.kpanews.co.kr/banner/embed"]):not(:has(> :not(iframe,span),nav,form,button,input,a[href],video))
+www.vegannews.co.kr##.ban_005.controls.border:has(> .wrap > .banner_box.slick-slider a.items img[src*="/banner/"]):not(:has(nav,form,input,video))
+www.etoday.co.kr##article.cont_md_addWrap.evt_roll_banner:has(.slider_970Wrap a[href*="company.etoday.co.kr/business/"] img):not(:has(nav,form,input,video,a[href*="/news/"]))
+www.bntnews.co.kr##.ab-content > .pe2-adslot:has(> .pe2-ad-gate iframe[src*="delivery.pryzmads.com/delivery/ad"]):not(:has(nav,form,input,button,p,figure,video))
+www.hellot.net##.top_banner .banner_wrap :is(.fix_banner_wrap,.fix_banner_wrap02):has(a[href*="/news/banner_click.php"] img[alt="배너"]):not(:has(nav,form,input,video))
+www.viva100.com,m.viva100.com##:is(.article_area,.article_wrap) > .bottom_banner_box:not(:has(*)):matches-css(position: fixed)
+mbiz.heraldcorp.com###articleText > .article-ad-apex:has(> iframe[src*="ad.adinc.kr/cgi-bin/"]):not(:has(p,video,figure,form))
+www.tokenpost.kr##aside.v3_sky_wrap[aria-label="광고"] > .v3_sky_item:has(> .v3_ad_slot)
+www.tokenpost.kr##.app_qr_widget_wrap:has(> a.app_qr_widget_link[href*="/appdownload"])
+www.kyeongin.com##.bottom-long-bar:has(> a[href*="mas.kyeongin.com/join"]:only-child)
+
+! 이비엔 카카오 예매 광고 팝업
+www.ebn.co.kr###layer-popups > .popup-wrap.layers.layer_box:has(> section.popup-container a[href*="booking.kakao.com/detail/ticketStore/"] img):has(> footer.popup-footer > button.popup_close):not(:has(form,input,textarea,select,nav,video))
