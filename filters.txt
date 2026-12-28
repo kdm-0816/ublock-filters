@@ -3289,6 +3289,20 @@ store.ohou.se##:matches-path(/^\/today_deals(?:[?#]|$)/) :is(span,p,div):has(> e
 store.ohou.se##a[href*="/productions/"][href*="/selling"] :is(span,em,strong):has-text(/^\s*(?:리뷰\s*[\d,]+|[^ ]{1,14}\s+구매\s*[\d,]+위)\s*$/)
 contents.ohou.se##a[href*="/projects/"][href*="affect_type=ProjectSelfIndex"] span:has-text(/^\s*(?:스크랩|조회)\s*[\d,]+\s*$/)
 
+! 오늘의집 집들이 본문
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div:has(> picture > img[alt="커버 이미지"]):style(max-width: 580px !important; height: auto !important; aspect-ratio: 3 / 2 !important; margin-inline: auto !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div > div:has(h1):matches-media((max-width: 767px)):style(max-width: min(612px, 100% - 8px) !important; margin-inline: auto !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div > div:has(h1):matches-media((min-width: 768px)):style(max-width: 580px !important; margin-inline: auto !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div:has(> aside > .sticky-container [data-testid="Project-scrap-button"]):style(display: flex !important; flex-direction: column !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div > aside:has(> .sticky-container [data-testid="Project-scrap-button"]):style(position: static !important; order: -1 !important; width: 100% !important; max-width: 580px !important; height: auto !important; padding: 0 !important; margin: 16px auto 0 !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div > aside > .sticky-container:has([data-testid="Project-scrap-button"]):style(position: static !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div > aside > .sticky-container > div > div:has([data-testid="Project-scrap-button"]):style(flex-direction: row !important; justify-content: center !important; width: auto !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div > aside .sticky-container div:has(> button:is([data-testid="Project-scrap-button"],[aria-label="맨 위로"])):style(flex-direction: row !important; width: auto !important; height: auto !important; padding: 8px 16px !important; gap: 20px !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main > div > aside .sticky-container button.vertical:style(flex-direction: row !important; width: auto !important)
+contents.ohou.se##main:has(> div > aside [data-testid="Project-scrap-button"]) > div:has(> a[href*="/projects/"][href$="/use_products"]):style(position: static !important; margin: 0 auto 32px !important)
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main div:has(> a[href$="/advices/3402"] > img[alt="온라인 집들이 올리기 배너 이미지"])
+contents.ohou.se##:matches-path(/^\/projects\/\d+\/?(?:[?#]|$)/) main hr + div:not(:has(h1,section,form,textarea,[contenteditable],a[href$="/use_products"])):has(> div > div > h2:has-text(/^\s*(?:다른 집들이 둘러보기|이런 스토리는 어떠세요\?)\s*$/))
+
 ! 하프클럽 홈
 www.halfclub.com,m.halfclub.com##:is(main.home,.home-main__content) > div[class^="cont-box"]:has(> :is(#HMO_B_010,#HMO_P_059,#HMO_P_005,#HMO_P_028,#HMO_P_052,#HMO_PP_002,#HMO_P_050,#HMO_B_028))
 www.halfclub.com,m.halfclub.com##:is(main.home,.home-main__content) > div[class^="cont-box"]:has(> #HMO_B_025 a[href^="/plan/"]):not(:has(a[href^="/categories/"]))
