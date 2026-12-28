@@ -3294,7 +3294,7 @@ www.daisomall.co.kr,prdm.daisomall.co.kr##.detail-benefit > .info-item:has(.titl
 www.daisomall.co.kr,prdm.daisomall.co.kr##.da-button-group__actions button:is([aria-label="찜하기"],[aria-label="공유하기"]) .da-button__count
 www.daisomall.co.kr,prdm.daisomall.co.kr##.label-text-wrap:has(.text__track)
 www.daisomall.co.kr,prdm.daisomall.co.kr##.prod-label:has-text(/^\s*(?:(?:구매 [\d.]+[천만]?\+|\d+명 보는 중)\s*)+$/)
-www.daisomall.co.kr,prdm.daisomall.co.kr##.section:has(.da-section-header__title:has-text(/^\s*(연관 검색어|함께보는 기획전|다른 고객이 함께 본 상품|4\.5점 이상 리뷰가 좋은 상품|4점 이상 리뷰가 \d+%예요)\s*$/))
+www.daisomall.co.kr,prdm.daisomall.co.kr##.section:has(> .da-section-header .da-section-header__title:has-text(/^\s*(연관 검색어|함께보는 기획전|다른 고객이 함께 본 상품|4\.5점 이상 리뷰가 좋은 상품|4점 이상 리뷰가 \d+%예요)\s*$/))
 
 ! 다이소몰 PC: 행사 팝업, 검색 제안, 홈 상품 피드
 www.daisomall.co.kr##.top-banner .baner-cont-text
