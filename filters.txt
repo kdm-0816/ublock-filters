@@ -1489,6 +1489,13 @@ www.ytn.co.kr##.wing div[id^="aceplanet_"]:has(.ad_box iframe[src*="//ad.aceplan
 www.ytn.co.kr###aedi_container:has(.ad_box iframe[src*="//imp.aedi.ai/"]):not(:has(nav,form,video))
 www.ytn.co.kr##.ad_newsview_text:has(> iframe[src*="//ad.smartinmedia.co.kr/"])
 www.ytn.co.kr###CmAdContent iframe[src^="/inc_banner/view_middle_ad"]
+www.ytn.co.kr###container > .bnr_notice_wrap.YTN_CSA_campaign:has(button.slider_stop) :is(.control,.slick-dots,.slick-cloned)
+www.ytn.co.kr###container > .bnr_notice_wrap.YTN_CSA_campaign .slick-slide:has(a[onclick*="ecorockgallery.com/"],a[onclick*="/etc/campaign/"],img[alt*="공정한 가치"])
+www.ytn.co.kr###container > .bnr_notice_wrap.YTN_CSA_campaign .slick-track:style(display: flex !important; flex-wrap: wrap !important; justify-content: center !important; transform: none !important; transition: none !important; width: auto !important; height: auto !important)
+www.ytn.co.kr###container > .bnr_notice_wrap.YTN_CSA_campaign :is(.slick-list,.slider_wrap):style(height: auto !important; padding-top: 0 !important)
+www.ytn.co.kr###container > .bnr_notice_wrap.YTN_CSA_campaign .slick-track > .slick-slide:not(.slick-cloned):style(width: 386px !important; margin: 0 6px !important)
+www.ytn.co.kr###container > .bnr_notice_wrap.YTN_CSA_campaign .slick-track > .slick-slide:not(.slick-cloned):watch-attr(aria-hidden,tabindex):remove-attr(/^(?:aria-hidden|tabindex)$/)
+www.ytn.co.kr###container > .bnr_notice_wrap.YTN_CSA_campaign .slick-track > .slick-slide:not(.slick-cloned) > a[onclick^="campaignClick("]:watch-attr(tabindex):remove-attr(tabindex)
 m.ohmynews.com###div10Sticky.club-bnr-wrap.floating:has(img[alt="10만인클럽 후원하기"])
 seoul.co.kr##.adArea > .ad:has(> iframe[title="광고영역"][src*="//wwwads.seoul.co.kr/"])
 www.news1.kr##iframe.ad-iframe[title="advertiseIframe"]
@@ -2456,6 +2463,7 @@ m.fmkorea.com##.fmWidgetStyle2019 > .grayWidgetStyle_content_Wrapper > iframe[sr
 www.ppomppu.co.kr###pp_ban_right.ad-banner:has(.js-ad_slot iframe[aria-label="광고"]):not(:has(input,form,nav))
 www.ppomppu.co.kr##.ad_container > .w2g[id^="w2g-slot"]:has(iframe[aria-label="광고"])
 www.ppomppu.co.kr##.ad_container > .JS-div_gpt_ad.js-ad_slot
+www.ppomppu.co.kr##.ad_container:has(> .JS-div_gpt_ad.js-ad_slot:only-child[id^="list2_f_"]):not(:has(a,button,nav,form,input))
 www.ppomppu.co.kr##:is(#main_under_top2_f_1,#main_f_1).JS-div_gpt_ad.js-ad_slot
 
 ! 루리웹 배경 광고와 목록 사이 광고
@@ -3521,8 +3529,8 @@ m.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com##.template-grid-item[data-unit
 ! m-emart.ssg.com,m-shinsegaemall.ssg.com
 m-emart.ssg.com,m-shinsegaemall.ssg.com###gnbNav li:has(> a:is([href*="/page/brandStore/ssggiftshop/"],[href*="/page/obanjang.ssg"],[href*="/page/ranking.ssg"],[href*="/page/newarrival.ssg"],[href*="/event/eventMain.ssg"],[href*="/page/happybuy.ssg"],[href*="/page/best.ssg"]))
 m-emart.ssg.com,m-shinsegaemall.ssg.com##:matches-path(/^\/(?:page\/home\.ssg)?(?:\?|$)/) main [data-testid="virtuoso-item-list"] > .template-grid:has(> [data-unit-type]:is([data-unit-type="ROLLING_BANNER_EMART"],[data-unit-type="CENTER_ROLLING_BANR"],[data-unit-type="TEXT_BANNER"],[data-unit-type="TRIPLE_IMG_ITEM"],[data-unit-type="TITLE_UNIT"],[data-unit-type="CATEGORY_TAB"],[data-unit-type="IMG_ITEM_SWIPE"])):style(height: 1px !important; min-height: 0 !important; overflow: hidden !important; visibility: hidden !important)
-m-emart.ssg.com,m-shinsegaemall.ssg.com##.template-grid-item:is([data-unit-type="KEYIN_RECOM_ITEM"],[data-unit-type="KEYIN_TREND_WORD"])
-m-emart.ssg.com,m-shinsegaemall.ssg.com##.chakra-dialog__content > div > div:has(#search-layer-input:not(:placeholder-shown)) + div:has(ul.chakra-list__root > li > a.chakra-link):not(:has(input,select,button[aria-label="검색"]))
+m.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com##.template-grid-item:is([data-unit-type="KEYIN_RECOM_ITEM"],[data-unit-type="KEYIN_TREND_WORD"])
+m.ssg.com,m-emart.ssg.com,m-shinsegaemall.ssg.com##.chakra-dialog__content > div > div:has(#search-layer-input:not(:placeholder-shown)) + div:has(ul.chakra-list__root > li > a.chakra-link):not(:has(input,select,button[aria-label="검색"]))
 m-emart.ssg.com,m-shinsegaemall.ssg.com##.chakra-dialog__content:has(#search-layer-input) a[href*="/plan/planShop.ssg"]
 m-emart.ssg.com,m-shinsegaemall.ssg.com###content .template-grid-item[data-unit-type="ITEM_UNIT"]:has(button[aria-label="AD란? 툴팁"])
 m-emart.ssg.com,m-shinsegaemall.ssg.com###content [data-testid="virtuoso-item-list"] > .template-grid:has([data-unit-type="TITLE_UNIT"]):has-text(/함께 보면 좋은 추천상품|^알뜰하게 장보기/):style(height: 1px !important; min-height: 0 !important; overflow: hidden !important; visibility: hidden !important)
@@ -3680,6 +3688,7 @@ price.enuri.com##section[class*="_root"]:has(> div[class$="_section"] > h3[class
 price.enuri.com##aside > ul > section:has(a[class$="_bannerLink"] img[class$="_bannerImage"]):not(:has(input,form,select,nav))
 price.enuri.com##section[class*="_root"]:has(> header > div[class*="_badge"]:has-text(/^광고$/)):has(a[href*="//analytics.adoffice.11st.co.kr/act/click/"]):not(:has(a[href]:not([href*="//analytics.adoffice.11st.co.kr/act/click/"]),form,input,nav,select))
 www.kurly.com##body > .ab-iam-root.ab-effect-slide:has-text(/앱에선 무료배송/):not(:has(input,form,select))
+www.kurly.com##body > .ab-iam-root.ab-effect-slide:has(> .ab-in-app-message.ab-slideup.ab-clickable):not(:has(form,input,select,textarea)):has-text(/검색하신[\s\S]*앱(?:\s*추가쿠폰|에서만 사용 가능한[\s\S]*쿠폰 지급)/)
 www.ssg.com##.chakra-collapsible__root:has(.chakra-collapsible__content button[aria-label="띠배너 닫기"]):has(a[href*="event.ssg.com/eventDetail.ssg"]):not(:has(nav,form,input,select))
 www.ssg.com##li.chakra-list__item:has(.swiper a[href*="event.ssg.com/eventDetail.ssg"]):has(button[aria-label^="배너 자동재생"])
 www.ssg.com###content div.css-6ltmtg:has(button[aria-label="AD란? 툴팁"]):has(a[href*="/item/itemView.ssg"]):not(:has(input,form,nav,select))
@@ -3695,12 +3704,17 @@ www.enuri.com##.main-bottom-content > .ad-coupang:has-text(/이런 상품 어때
 
 ! SSG·이마트 · 카드 행사
 www.ssg.com,emart.ssg.com##.floating_menu > .floating_card.ssgcard_swiper:has(a[href*="event.ssg.com/eventDetail.ssg"]):not(:has(nav,form,input))
+m.ssg.com,m-emart.ssg.com##body > .ab-iam-root.ab-effect-html:has(> iframe.ab-in-app-message:only-child[srcdoc*="/page/weeklyevent.ssg"][srcdoc*="appboy://close"][srcdoc*="swiper-slide"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<textarea" i],[srcdoc*="<select" i]))
+m.ssg.com,m-emart.ssg.com##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-html > iframe.ab-in-app-message:only-child[srcdoc*="/page/weeklyevent.ssg"][srcdoc*="appboy://close"][srcdoc*="swiper-slide"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<textarea" i],[srcdoc*="<select" i])):not(:has(dialog[open],[role="dialog"][aria-modal="true"],.ab-iam-root ~ .ab-iam-root)):style(overflow-y: auto !important; touch-action: auto !important)
 
 ! 컴퓨존 · 메뉴 옆 전환 광고
 m.auction.co.kr##.index-container > .box__sponsor-floating:has(> a.btn_detail[href*="/n/showroom"])
 
 ! 올리브영 · 첫 화면 추천 슬라이드
 www.oliveyoung.co.kr###Contents > #mainReComSlider.main_recomm_wrap.slick-slider:not(:has(nav,form,select,input[type="search"]))
+m.oliveyoung.co.kr##body > .ab-iam-root.ab-effect-slide:has(> .ab-in-app-message.ab-slideup.ab-clickable):not(:has(form,input,select,textarea)):has-text(/신규 가입하면\s*첫 구매 쿠폰 자동 발급|뷰티포인트 멤버십 연동하고[\s\S]*올리브포인트 3% 추가 적립/)
+m.oliveyoung.co.kr##body > .ab-iam-root.ab-effect-html:has(> iframe.ab-in-app-message:only-child[srcdoc*="intro_popup_impression2"][srcdoc*="/planshop/getPlanShopDetail.do"][srcdoc*="popupCloseBtn"][srcdoc*="swiper-slide"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<textarea" i],[srcdoc*="<select" i]))
+m.oliveyoung.co.kr##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-html > iframe.ab-in-app-message:only-child[srcdoc*="intro_popup_impression2"][srcdoc*="/planshop/getPlanShopDetail.do"][srcdoc*="popupCloseBtn"][srcdoc*="swiper-slide"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<textarea" i],[srcdoc*="<select" i])):not(:has(dialog[open],[aria-modal="true"],[class*="ThemeDrawerV3Panel_open__"],.ab-iam-root.ab-effect-html ~ .ab-iam-root:not(.ab-effect-slide),.ab-iam-root:not(.ab-effect-slide) ~ .ab-iam-root.ab-effect-html)):style(overflow-y: auto !important; touch-action: auto !important)
 
 ! ===== 동영상 =====
 
@@ -5489,6 +5503,9 @@ www.goodreads.com##main.PageFrame__main > #div-gpt-goodr-search-1.Ad.Ad__topBann
 www.goodreads.com###div-gpt-goodr-search-2.Ad.Ad__sidebar
 www.goodreads.com##div.Ad[id^="div-gpt-goodr-book-"][aria-label="Advertisement"]
 www.goodreads.com##.SiteHeaderBanner:has(> .SiteHeaderBanner__topFullImageContainer a[href*="/blog/show"]):not(:has(input,form,nav))
+www.goodreads.com##body > .Overlay.Overlay--floating[role="dialog"]:has(.Overlay__close button[aria-label="Close"]):has(.Overlay__content > .LoginInterstitial img[src$="gr_interstitial_popup.png"]):has(.LoginInterstitial a:is([href^="/user/sign_up"],[href^="https://play.google.com/store/apps/details"])):not(:has(form,input,textarea,select))
+www.goodreads.com##.HeaderSecondaryNav__list--signedOut > li:has(> a[aria-label="Get App - Goodreads on Google Play"][href^="https://play.google.com/store/apps/details"])
+www.goodreads.com##.HeaderSecondaryNav__list--signedOut:has(a[aria-label="Get App - Goodreads on Google Play"]) > li:has(> a[href^="/user/sign_in"]):style(display: block !important)
 linkareer.com##main .recommend-section > [class^="RecommendSearchWord__StyledWrapper"]:has(> h2.title:has-text(/^추천검색어$/))
 display.wconcept.co.kr##.items-grid.list > div:has(> .product-item:only-child > button .area-ad-tag > .tag-ad)
 www.ikea.com##.hri-section--homepage-content-start .hri-bento-container:has(.hri-bento-box-card video.hri-adaptive-video__video):has(a[href*="/kr/ko/campaigns/"]):not(:has(a[href]:not([href*="/kr/ko/campaigns/"]),nav,input,form))
@@ -5555,8 +5572,10 @@ www.decathlon.co.kr##.insider-opt-in-notification.ccb-optin
 ! 동원몰
 www.dongwonmall.com###header .search_block.search-popular > .search_rank
 www.dongwonmall.com##a.cate_banner[href*="/display/plan.do"]
-www.dongwonmall.com##body > .ab-iam-root.ab-effect-modal:has(.ab-image-area img[src*="braze-images.com/slide_up_message_parameters/images/6a70248c085ed30086500a65/"]):not(:has(input,form,select,textarea))
-www.dongwonmall.com##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-modal .ab-image-area img[src*="braze-images.com/slide_up_message_parameters/images/6a70248c085ed30086500a65/"]):not(:has(dialog[open],.ab-iam-root :is(form,input,textarea,select),.ab-iam-root ~ .ab-iam-root)):style(overflow-y: auto !important; touch-action: auto !important)
+www.dongwonmall.com,m.dongwonmall.com##body > .ab-iam-root.ab-effect-modal:has(.ab-image-area img[src^="https://braze-images.com/"][src*="/slide_up_message_parameters/images/6a70248c085ed30086500a65/"]):not(:has(input,form,select,textarea))
+www.dongwonmall.com,m.dongwonmall.com##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-modal .ab-image-area img[src^="https://braze-images.com/"][src*="/slide_up_message_parameters/images/6a70248c085ed30086500a65/"]):not(:has(dialog[open],.ab-iam-root :is(form,input,textarea,select),.ab-iam-root ~ .ab-iam-root)):style(overflow-y: auto !important; touch-action: auto !important)
+www.dongwonmall.com##main.content_box100 > .main_visual:has(> .swiper.mySwiper a[href*="/display/plan.do"]):has(.myControls button.auto-stop):not(:has(input,form,nav,textarea,select,video[controls]))
+m.dongwonmall.com###main > section.main-slide:has(> .swiper-container .slide-utils):has(.swiper-slide a[href*="/display/plan.do"]):not(:has(input,form,nav,textarea,select,video[controls]))
 m.dongwonmall.com###topAppDownLinkDiv.dwm-app-banner
 m.dongwonmall.com###main > #main-h-banner.main-h-banner
 
@@ -5587,6 +5606,10 @@ www.gongyoungshop.kr##header.global-header > .top-banner:has(a[href*="/event/sel
 www.gongyoungshop.kr##.bigbanner-wrapper > .banner-wrapper:has(.tp-main-banner-auto):not(:has(.bigbanner-tv))
 m.gongyoungshop.kr###topAppBanner.dv-appdown-popup
 m.gongyoungshop.kr###homeFloating.dv-float-popup
+m.gongyoungshop.kr##body.gy-home #gnbContainer > #mainZoneBanners:has(#topBannerPlayer a[gbn="eventNo"] img[src*="/display/rollingbanner/"]):not(:has(#topBannerPlayer :is(input,button,nav,form,select,video[controls])))
+m.gongyoungshop.kr##body.gy-home:has(#mainZoneBanners #topBannerPlayer a[gbn="eventNo"] img[src*="/display/rollingbanner/"]):not(:has(#topBannerPlayer :is(input,button,nav,form,select,video[controls]))) .global-header :is(.tp-main-livezone,#gnbContainer):style(height: 61px !important)
+m.gongyoungshop.kr##body.gy-home:has(#mainZoneBanners #topBannerPlayer a[gbn="eventNo"] img[src*="/display/rollingbanner/"]):not(:has(#topBannerPlayer :is(input,button,nav,form,select,video[controls]))) > .gnb-main-container:has(> #mainContent):style(top: 61px !important)
+m.gongyoungshop.kr##:where(:root:not([data-darkreader-mode])) body.gy-home #gnbContainer:has(#mainZoneBanners #topBannerPlayer a[gbn="eventNo"] img[src*="/display/rollingbanner/"]):not(:has(#topBannerPlayer :is(input,button,nav,form,select,video[controls]))) > .gnb-top:not(.gnb-top-min):style(background-color: #343a40 !important)
 m.gongyoungshop.kr##.tp-rolling-banner-b:has(a.banner)
 m.gongyoungshop.kr###modalHomeAbsoluteCenterBanner.dv-center-popup
 m.gongyoungshop.kr##.modal-backdrop.-modalHomeAbsoluteCenterBanner
@@ -5595,13 +5618,30 @@ m.gongyoungshop.kr##body.modal-open:has(> #modalHomeAbsoluteCenterBanner.show):n
 ! 쇼핑엔티
 www.shoppingntmall.com###main .main-visual-full .visual-bnr-wrap
 www.shoppingntmall.com###header .real-time-slide-wrap:has(#realTimeKeywordArea)
+www.shoppingntmall.com###header .ipt-wrap > .srch-menu:has(> #searchAutocomplete.autocomplete:only-child):not(:has(input,form,select,button,textarea))
+www.shoppingntmall.com###header #srchKwdInput[placeholder*="특가"]::placeholder:style(opacity: 0 !important)
+www.shoppingntmall.com###header .form-area:has(#srchKwdInput:placeholder-shown) > input[type="submit"][onclick^="goKwd("]:is([onclick*="/showtimedeal/"],[onclick*="/plan/planshop/"]):style(visibility: hidden !important)
+www.shoppingntmall.com##.srch-result-area > #keywordDiv.keyword-wrap:has(#searchResultKwywordList.keyword .srch-flag):not(:has(form,input,select,nav,textarea))
 www.shoppingntmall.com,m.shoppingntmall.com###flotPopupDiv > .flotPopupList.float-banner-re:has(a[href*="/plan/event"]):has(button.floatPopClose):not(:has(input,form,nav))
 www.shoppingntmall.com,m.shoppingntmall.com###popupDiv > .mainPopupList:has(button.mainClosePopup):has(a[href*="/plan/"]):not(:has(a[href]:not([href*="/plan/event/"],[href*="/plan/planshop/"]),form,input,select,textarea))
 m.shoppingntmall.com###popupDiv:has(> .mainPopupList.open button.mainClosePopup):has(> .mainPopupList.open a[href*="/plan/"]):not(:has(> .popup.open:not(.mainPopupList),.mainPopupList.open :is(a[href]:not([href*="/plan/event/"],[href*="/plan/planshop/"]),form,input,select,textarea))) > .dim
 www.shoppingntmall.com,m.shoppingntmall.com##html.pop-open:has(#popupDiv > .mainPopupList.open button.mainClosePopup):has(#popupDiv > .mainPopupList.open a[href*="/plan/"]):not(:has(.open:is(.pop-wrap,.popup):not(.mainPopupList),dialog[open],#popupDiv > .mainPopupList.open :is(a[href]:not([href*="/plan/event/"],[href*="/plan/planshop/"]),form,input,select,textarea))):style(overflow-y: auto !important)
 www.shoppingntmall.com,m.shoppingntmall.com##html.pop-open:has(#popupDiv > .mainPopupList.open button.mainClosePopup):has(#popupDiv > .mainPopupList.open a[href*="/plan/"]):not(:has(.open:is(.pop-wrap,.popup):not(.mainPopupList),dialog[open],#popupDiv > .mainPopupList.open :is(a[href]:not([href*="/plan/event/"],[href*="/plan/planshop/"]),form,input,select,textarea))) > body:style(overflow-y: visible !important)
-www.shoppingntmall.com,m.shoppingntmall.com##html.pop-open:has(#popupDiv > .mainPopupList.open button.mainClosePopup):has(#popupDiv > .mainPopupList.open a[href*="/plan/"]):not(:has(.open:is(.pop-wrap,.popup):not(.mainPopupList),dialog[open],#popupDiv > .mainPopupList.open :is(a[href]:not([href*="/plan/event/"],[href*="/plan/planshop/"]),form,input,select,textarea))) > body > #wrap[aria-hidden="true"]:remove-attr(aria-hidden)
+www.shoppingntmall.com,m.shoppingntmall.com##body > #wrap:watch-attr(aria-hidden):upward(html.pop-open) > body:has(#popupDiv > .mainPopupList.open button.mainClosePopup):has(#popupDiv > .mainPopupList.open a[href*="/plan/"]):not(:has(.open:is(.pop-wrap,.popup):not(.mainPopupList),dialog[open],#popupDiv > .mainPopupList.open :is(a[href]:not([href*="/plan/event/"],[href*="/plan/planshop/"]),form,input,select,textarea))) > #wrap[aria-hidden="true"]:remove-attr(aria-hidden)
 m.shoppingntmall.com##.re-top-banner:has(.btn-top-banner-stop)
+m.shoppingntmall.com##.prd-info-area #top-banner:has(.btn-top-banner-stop):has(a[href*="/plan/event/"]):not(:has(a[href]:not([href*="/plan/event/"]),form,input,select,nav,video,textarea))
+m.shoppingntmall.com###main > #searchKeyWrod.search-auto-complete:has(> ul#searchAutocomplete.search-txt-list):not(:has(input,form,select,textarea))
+m.shoppingntmall.com###searchWrodArea > .search-star-list:has(#popKeyWordLeftList_L):not(:has(form,input,nav,textarea,select))
+m.shoppingntmall.com###searchWrodArea > a.search-ai-banner:has(> img[alt="AI 쇼핑톡 배너"])
+m.shoppingntmall.com###header > #srchKeywordArea.tag-search-list-wrap:has(> #searchResultKwywordList.tag-search-list):not(:has(input,select,form,nav,textarea))
+m.shoppingntmall.com###wrap:has(> #header.type-search-filter > #srchKeywordArea.tag-search-list-wrap > #searchResultKwywordList.tag-search-list):not(:has(> #header > #srchKeywordArea :is(input,select,form,nav,textarea))) > #main:has(> #result_filter_section):style(padding-top: 56px !important)
+m.shoppingntmall.com##:where(:root:not([data-darkreader-mode])) #wrap:has(#main .re-top-banner .btn-top-banner-stop) > #header.new:not(.is-scroll):style(background-color: #343a40 !important)
+m.shoppingntmall.com###mainPageScrollDiv > a.wellist-banner[data-wellist-owned="true"][href="/display/carefood/carefoodMain"]
+m.shoppingntmall.com###header .total-search-area > a.mainSchTitl + a.mainSchBtn[onclick^="goKwd("]:is([onclick*="/showtimedeal/"],[onclick*="/plan/planshop/"])
+m.shoppingntmall.com###header .total-search-area > a.mainSchTitl:has(+ a.mainSchBtn[onclick^="goKwd("]:is([onclick*="/showtimedeal/"],[onclick*="/plan/planshop/"])):style(font-size: 0 !important; width: 100% !important; box-sizing: border-box !important; --mixdog-nt-search: "검색" !important)
+m.shoppingntmall.com###header .total-search-area > a.mainSchTitl::before:style(content: var(--mixdog-nt-search, normal) !important; font-size: 16px !important)
+m.shoppingntmall.com##body > .ab-iam-root.ab-effect-html:has(> iframe.ab-in-app-message:only-child[title="웰니스 멤버십"][srcdoc*="/plan/event/"][srcdoc*="wellness-cta"][srcdoc*="wellness-close"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<select" i],[srcdoc*="<textarea" i]))
+m.shoppingntmall.com##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-html > iframe.ab-in-app-message:only-child[title="웰니스 멤버십"][srcdoc*="/plan/event/"][srcdoc*="wellness-cta"][srcdoc*="wellness-close"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<select" i],[srcdoc*="<textarea" i])):not(:has(dialog[open],.open:is(.pop-wrap,.popup):not(.mainPopupList),.ab-iam-root ~ .ab-iam-root)):style(overflow-y: auto !important; touch-action: auto !important)
 
 ! 코오롱몰
 www.kolonmall.com##.mobile-main-banner-swiper-wrapper
@@ -5615,9 +5655,11 @@ www.kolonmall.com##body[style*="position: fixed"]:has(> .pos_fixed.bottom_0.z_10
 ! 레노버
 www.lenovo.com##.bluecoreMiddleCenterPopup:has(#bluecoreActionScreen #popup-title.bc-enter-your-email)
 www.lenovo.com##.bluecoreOverlay[overlayid]:has(~ .bluecoreMiddleCenterPopup #bluecoreActionScreen #popup-title.bc-enter-your-email)
+www.lenovo.com##section.ofp-fe-2c-homepage-hero:has(> .ofp-fe-2c-homepage-hero__swiper a[href*="/kr/ko/d/deals/"]):has(.hero-controls__toggle):not(:has(nav,form,input,select,textarea,video[controls]))
 
 ! 삼성스토어
 www.samsungstore.com##section.wrap-main-keyvisual:has(.content-keyvisual)
+www.samsungstore.com###contents > section.issue-section:has(.issue-slide .slick-gal-con a[href*="/event/"]):not(:has(form,input,nav,select,textarea))
 
 ! 전자랜드
 www.etlandmall.co.kr###topTypeBannerBox:has(a[href*="/pc/event"])
@@ -5640,6 +5682,8 @@ m.lfmall.co.kr##header > #topBanner[class^="HeaderTopBanner_headerImgBanner__"]
 
 ! 텐바이텐
 www.10x10.co.kr##.homeMain > section.mainBanner:has(.mainBannerSwiper)
+www.10x10.co.kr##body.home-index > .front-bnr:has(> p > a[href*="/event/eventmain.asp"][href*="main_popupbanner"] img):has(> .btn-group > button.btn-close):not(:has(input,form,select,textarea,a[href]:not([href*="main_popupbanner"])))
+www.10x10.co.kr##html.main-popup-visible > body.home-index:has(> .front-bnr > p > a[href*="/event/eventmain.asp"][href*="main_popupbanner"] img):has(> .front-bnr > .btn-group > button.btn-close):not(:has(dialog[open],[role="dialog"][aria-modal="true"],.front-bnr :is(input,form,select,textarea,a[href]:not([href*="main_popupbanner"])))) > #boxes:has(> #freeForm:empty) > #mask.pngFix:empty
 m.10x10.co.kr##article.today-main-wrap-renew > section.main-banner:has(.today-main-swiper-renew)
 m.10x10.co.kr##article.today-main-wrap-renew > section.roundBannerWrap:has(.roundBannerList)
 m.10x10.co.kr##body.today-main > .modal-root:has(> .modal-content--today-banner .today-banner-modal__content a[href*="/event/eventmain.asp"]):not(:has(input,form,nav,textarea,.modal-content:not(.modal-content--today-banner)))
@@ -5654,7 +5698,8 @@ www.amoremall.com##body:has(.modalPopupWrap.open > .popupWrap.module-main-popup)
 ! 이마트
 eapp.emart.com###webapp > .top-banner.ern-appdown-check
 eapp.emart.com##.ern-main-contents > article.ern-hom-banner:has(.slide-button-more)
-eapp.emart.com##.ern-main-contents > dialog.layer-card.active > #main-popup > .layer-content:has(img[alt*="웰컴 미션"]):has(img[alt*="오더투홈"]):not(:has(input,form,nav,select,img:not([alt^="웰컴 미션"],[alt^="스퀘어 챌린지"],[alt^="오더투홈"],[alt^="신선 설 선물세트"])))
+eapp.emart.com###webapp > #ern-container > .ern-main-contents > dialog.layer-card:watch-attr(open,class):upward(.ern-main-contents) > dialog.layer-card.active[open]:is(body.ern:not(.active-popup) dialog):has(> #main-popup > .btn-full > button.type-important:last-child):has(> #main-popup > .btn-full > button:first-child:nth-last-child(2)):has(> #main-popup > .layer-content img[alt^="웰컴 미션"]):has(> #main-popup > .layer-content img[alt^="오더투홈"]):not(:has(form,input,nav,select,textarea,a[href]:not(.swiper-button-pause[href="#"]),button:not(.btn-full > button),img:not([alt^="웰컴 미션"],[alt^="스퀘어 챌린지"],[alt^="오더투홈"],[alt^="신선 설 선물세트"]))):has-text(/오늘은 그만 보기\s*닫기/):remove()
+eapp.emart.com##body.ern.active-popup:has(> #webapp > #ern-container > .ern-main-contents > dialog.layer-card.active[open] > #main-popup > .btn-full > button.type-important:last-child):has(#main-popup > .btn-full > button:first-child:nth-last-child(2)):has(#main-popup > .layer-content img[alt^="웰컴 미션"]):has(#main-popup > .layer-content img[alt^="오더투홈"]):not(:has(dialog[open]:not(.ern-main-contents > dialog.layer-card.active),dialog[open] ~ dialog[open],[aria-modal="true"],.ern-main-contents > dialog[open] :is(form,input,nav,select,textarea,a[href]:not(.swiper-button-pause[href="#"]),button:not(.btn-full > button),img:not([alt^="웰컴 미션"],[alt^="스퀘어 챌린지"],[alt^="오더투홈"],[alt^="신선 설 선물세트"])))):has(#main-popup > .btn-full:has-text(/오늘은 그만 보기\s*닫기/)):watch-attr(class):remove-class(active-popup)
 
 ! 맥도날드
 www.mcdonalds.co.kr##.main-page > .kv-slides:has(.slide-item)
@@ -5667,27 +5712,44 @@ m.cjthemarket.com##main.main > .main-banner__wrap:has(.main-banner__control)
 www.fashionplus.co.kr###mm_app > .m_main-ribbon-banner:has(a[href*="/exhibition/"])
 www.fashionplus.co.kr##.mm_page-content > .m_main-hero:has(.m_main-hero-swiper)
 www.fashionplus.co.kr##.mm_page-content > section.main-banner-three:has(.three-banner-group a[href*="/exhibition/"]):not(:has(form,input,nav,select))
+www.fashionplus.co.kr##html.__pc.__layout_main__.__noscroll:has(.mm_page-content > .main-popup.__first-popup.__on .swiper-slide > a[href^="/exhibition/"]):has(.main-popup.__first-popup .swiper-slide > a[href^="/cs-center/notice/"]):not(:has(dialog[open],[aria-modal="true"],.mm_modal.__on,.mm_popup.__on)) > body:style(overflow-y: visible !important; height: auto !important)
+www.fashionplus.co.kr##html.__pc .mm_page-content > .main-popup.__first-popup.__on:has(.swiper-slide > a[href^="/exhibition/"]):has(.swiper-slide > a[href^="/cs-center/notice/"]):style(position: relative !important; height: auto !important; width: 480px !important; margin-inline: auto !important; z-index: auto !important)
+www.fashionplus.co.kr##:where(:root:not([data-darkreader-mode])) html.__pc .mm_page-content > .main-popup.__first-popup.__on:has(.swiper-slide > a[href^="/exhibition/"]):has(.swiper-slide > a[href^="/cs-center/notice/"]):style(background: none !important)
+www.fashionplus.co.kr##html.__pc .main-popup.__first-popup.__on:has(a[href^="/exhibition/"]):has(a[href^="/cs-center/notice/"]) > .main-popup-item:style(position: static !important; transform: none !important; width: 480px !important; margin: auto !important)
+www.fashionplus.co.kr##html.__pc .main-popup.__first-popup.__on:has(a[href^="/exhibition/"]):has(a[href^="/cs-center/notice/"]) .swiper-container:style(height: auto !important)
+www.fashionplus.co.kr##html.__pc .main-popup.__first-popup.__on:has(a[href^="/exhibition/"]):has(a[href^="/cs-center/notice/"]) ul.swiper-wrapper:style(display: flex !important; flex-wrap: wrap !important; transform: none !important; height: auto !important; transition: none !important; width: auto !important)
+www.fashionplus.co.kr##html.__pc .main-popup.__first-popup.__on:has(a[href^="/exhibition/"]):has(a[href^="/cs-center/notice/"]) li.swiper-slide:style(width: 240px !important; height: auto !important)
+www.fashionplus.co.kr##html.__pc .main-popup.__first-popup.__on:has(a[href^="/exhibition/"]):has(a[href^="/cs-center/notice/"]) li.swiper-slide img:style(width: 100% !important; height: auto !important)
+www.fashionplus.co.kr##html.__pc .main-popup.__first-popup.__on:has(a[href^="/exhibition/"]):has(a[href^="/cs-center/notice/"]) :is(.swiper-slide-duplicate,.mm_page-indicator)
+www.fashionplus.co.kr##html.__pc .main-popup.__first-popup.__on:has(a[href^="/cs-center/notice/"]) li.swiper-slide:has(> a[href^="/exhibition/"]:only-child)
 
 ! 롯데홈쇼핑
 m.lotteimall.com###randomPopup.bnr_random_popup:has(.main_bottom_banner)
 m.lotteimall.com###appdownPopTop:has(.btn_down .ga_eventLabel_img)
 m.lotteimall.com##.c_bnr_main_rol.c_bnr_main_list[id^="c_bnr_main_rol_"]:has(> .swiper-container .pagination_box):not(:has(nav,input,form,video,select))
+m.lotteimall.com##.pd_section > .topBannerInfo:has(> .mkt_banner_slider .swiper a.banner_item[href^="/multiEvent/"]):not(:has(nav,input,form,button,select,textarea,a[href]:not([href^="/multiEvent/"])))
 
 ! 하이마트
 www.e-himart.co.kr###display-main > section > [id^="HMN_CH_031-"]:has(a[href*="/app/displayPlan"])
 m.e-himart.co.kr###display-main > section > [id^="HMN_CH_031-"]:has(a[href*="/app/displayPlan"])
-m.e-himart.co.kr###display-main [id^="HMN_CH_204-"]:has(img[alt*="빌보드광고"])
+www.e-himart.co.kr,m.e-himart.co.kr###display-main [id^="HMN_CH_204-"]:has(img[alt*="빌보드광고"])
 m.e-himart.co.kr###hm-wrapper > div > #HMN_CH_041:has(button:has-text(/^앱으로 보기$/)):not(:has(form,nav,input))
 m.e-himart.co.kr###display-main > .contents > section:has(> #HMN_CH_023 h2:has-text(/한정수량 특가! 오늘핫딜/)):not(:has(input,form,select,nav))
 
 ! 롯데온 · 상품 상세 앱 유도
 www.lotteon.com##.v--modal-overlay:has(> .v--modal-background-click > .popupProductDetail .appReviewBox)
+www.lotteon.com##body > .ab-iam-root.ab-effect-slide:has(> .ab-in-app-message.ab-slideup.ab-clickable):not(:has(form,input,select,textarea)):has-text(/첫구매\s*5천원쿠폰\+무료배송권/)
 
 ! GS샵 · 첫 화면 행사 배너
 www.gsshop.com,m.gsshop.com###store__home > section.sect-block > .swiper-module > #homeTopBnr2.ban-swiper:has(a[href*="/planPrd/planPrd.jsp"],a[href*="/deal/deal.gs"])
 
 ! 컴퓨존 · 메뉴 옆 전환 광고
 www.compuzone.co.kr##.nav_row .nav_right > .nav_ad:has(.swiper-container-vertical a[href*="/event_zone/eventzone_view.htm"]):not(:has(nav,form,input,button))
+www.compuzone.co.kr###searchArea #wrap_list > #side_ad.side_area:has(> a[href*="/event_zone/eventzone_view.htm"]:only-child > img[src*="SearchPageRightBanner"])
+m.compuzone.co.kr###mainwrap > form > .mo_main_ban:has(.swiper-slide img:is([src*="/MobilePopBanner_"],[data-src*="/MobilePopBanner_"])):has(.mo_ban_bot a.closex):has(.mo_ban_bot a.todayno):not(:has(input,nav,select,textarea,button,a:not(.todayno,.closex),img:not([src*="/MobilePopBanner_"],[data-src*="/MobilePopBanner_"])))
+m.compuzone.co.kr###mainwrap .panel.panel1 > .main-swiper:has(.swiper-slide img:is([src*="/MobileRollingBanner_"],[data-src*="/MobileRollingBanner_"])):has(a[href*="/s_event/event_detail.htm"]):not(:has(nav,form,input,select,textarea,video[controls]))
+m.compuzone.co.kr###mainwrap .panel.panel1 > .main-evt-bnr:has(> .main-inner > a[href*="/s_event/event_detail.htm"]:only-child img[src*="MainCenterPromotion_"]):not(:has(nav,input,form,button,textarea,select))
+display.cjonstyle.com##.prd_detail_cont > .banner_marketing:has(> .prd_swipe img[alt="마케팅배너"]):has(button.btn_banner_stop):not(:has(input,nav,form,textarea,select))
 
 ! SSF샵 · 앱 설치 배너와 그 여백
 m.ssfshop.com##body > #smart-banner.responsive-wrapper:has([aria-label="Close banner"])
@@ -5713,6 +5775,7 @@ m.happycampus.com###container.page-container > #indexMainPopup.common_ev_pop:has
 m.happycampus.com##.floating-button-container--mobile > #aiWriteChatOpenButton:has(.floating-buttons__easyai-tip)
 m.happycampus.com##.layout-container__inner .banner-swiper257:has(a[href*="/banner/click/"])
 www.happycampus.com##.BannerBox:has(a[href*="/banner/click/"]):not(:has(input,form,nav))
+www.happycampus.com##.Wing-rside > .banner-swiper292:has(.swiper-wrapper a[href*="/banner/click/"]):not(:has(input,form,nav,select,a[href]:not([href*="/banner/click/"])))
 www.happycampus.com###indexMainPopup.Modal_9.Modal:has(a[href*="/banner/click/"])
 www.happycampus.com###wrap_v4 > #aiWriteChatOpenButton.BtnFloatingAi
 
@@ -5749,6 +5812,9 @@ m.megabox.co.kr##body > #mainAppInsPop.layer-transparent:has(.bd button.btn-go):
 m.megabox.co.kr##.container.mainSection > #pageBanner.adAreaBox:has(> #pageBannerImage.ad-img)
 www.megabox.co.kr##.header-add-area:has(iframe[src*="//ad.imp.joins.com/"][title="메인 상단 배너영역"]):not(:has(nav,input,form))
 www.megabox.co.kr##.brn-ad > .ad-img:has(iframe[src*="//ad.imp.joins.com/"][title="메인 혜택 우측배너영역"])
+www.megabox.co.kr###main_section02.main-benefit:has(> .wrap > .slider.main-condition .slider-control button.btn-pause):has(.slider.main-condition a[href*="/event/detail"]):has(> .wrap > .brn-ad > .banner > .blank-size):not(:has(.brn-ad :is(a,img,button,form,input,nav,video),.slider.main-condition :is(input,form,nav,select))) > .wrap > :is(.slider.main-condition,.brn-ad)
+www.megabox.co.kr###main_section02.main-benefit:has(> .wrap > .slider.main-condition .slider-control button.btn-pause):has(.slider.main-condition a[href*="/event/detail"]):has(> .wrap > .brn-ad > .banner > .blank-size):not(:has(.brn-ad :is(a,img,button,form,input,nav,video),.slider.main-condition :is(input,form,nav,select))):style(--mixdog-benefit-top: 83px !important)
+www.megabox.co.kr###main_section02.main-benefit::before:style(top: var(--mixdog-benefit-top, 513px) !important)
 m.megabox.co.kr##.container.mainSection > #banner_content.ad-popup2:has(> .btn-close-main-notice):has(a[href*="/event/detail"])
 m.megabox.co.kr##.container.mainSection > #banner_layer.layer-dimmed:has(~ #banner_content.ad-popup2 > .btn-close-main-notice):has(~ #banner_content.ad-popup2 a[href*="/event/detail"])
 m.megabox.co.kr##body.modal-open.no-scroll:has(.container.mainSection > #banner_content.ad-popup2 > .btn-close-main-notice):has(.container.mainSection > #banner_content.ad-popup2 a[href*="/event/detail"]):not(:has([role="dialog"],.layer-dimmed:not(#banner_layer))):style(overflow-y: auto !important)
@@ -5772,6 +5838,14 @@ www.ebs.co.kr###mov_pick_wrap > .adban:has(iframe[class^="adBanner_"])
 www.ebs.co.kr##.contents .ji_adban:has(iframe[class^="adBanner_"])
 www.ebs.co.kr###mov_pick_wrap > .cnt_mov:has(ul.mov_thumb):has-text(/많이 본 영상/)
 www.ebs.co.kr##.recommended_inner > .cnt_epick01.epick_slide:has(.epick_tab):has-text(/추천영상/)
+www.ebs.co.kr###Document > .insert_popup:has(#mainCenterPopup):has(.owl-stage a.hitUpdateContentsShow[data-story^="popup_#"]):has(> .close_btn):style(position: relative !important; inset: auto !important; z-index: auto !important; margin: 16px auto !important; width: auto !important; max-width: min(950px, 100% - 32px) !important; transform: none !important; height: auto !important; box-shadow: none !important)
+www.ebs.co.kr##:where(:root:not([data-darkreader-mode])) #Document > .insert_popup:has(#mainCenterPopup):has(.owl-stage a.hitUpdateContentsShow[data-story^="popup_#"]):has(> .close_btn):style(border: none !important)
+www.ebs.co.kr###Document > .insert_popup:has(#mainCenterPopup) > .close_btn:style(right: 0 !important; top: 0 !important; z-index: 2 !important)
+www.ebs.co.kr###Document > .insert_popup:has(#mainCenterPopup) .in_wrap.owl-loaded :is(.owl-dots,.owl-nav,.owl-item.cloned)
+www.ebs.co.kr###Document > .insert_popup:has(#mainCenterPopup) :is(.in_wrap.owl-loaded,.owl-stage-outer):style(height: auto !important)
+www.ebs.co.kr###Document > .insert_popup:has(#mainCenterPopup) .in_wrap.owl-loaded .owl-stage:style(display: flex !important; flex-wrap: wrap !important; justify-content: center !important; gap: 8px !important; transform: none !important; transition: none !important; width: auto !important; height: auto !important)
+www.ebs.co.kr###Document > .insert_popup:has(#mainCenterPopup) .in_wrap.owl-loaded .owl-item:style(width: min(260px, 90vw) !important; margin: 0 !important)
+www.ebs.co.kr###Document > .insert_popup:has(#mainCenterPopup) .owl-item:has(a.hitUpdateContentsShow:is([href*="mkt.shopping.naver.com/link/"],[href*="/pass/professional/"],[href*="/land/lecture/synthesis/event"],[href*="/public/9/administration/event"],[href*="/customer/service/event/"],[href*="docuprime.ebs.co.kr/docuprime/newReleaseView/"]))
 
 ! 씨네21 상단 광고
 cine21.com##.banner_top:has(> .banner_top_inner a[href*="adservice.hani.co.kr/RealMedia/ads"])
@@ -5795,11 +5869,19 @@ www.joara.com##html:has(body > div > .react-modal-sheet-container.popup-swiper [
 
 ! 북큐브 회원 혜택 홍보
 www.bookcube.com###contents .main-event .banner-list .mds-banner .slick-slide:has(img[alt^="북큐브 회원 혜택"])
+www.bookcube.com##body > .js_appinstall_pop.pop:has(> .app-down .js_pop_appinstall_now):has(> .app-down .js_pop_appinstall_next):not(:has(form,input,select,textarea))
+www.bookcube.com##.js_main_event:has(> .event-wrapper > .swiper.event .swiper-slide a[href^="/book/m/event_detail.asp"]):not(:has(button,nav,form,input,textarea,select))
+www.bookcube.com##.fix-banner.saved:has(> p > a[href^="/book/m/event_detail.asp"]:only-child)
+www.bookcube.com##.js_footer_section > .apk_down_banner:has(> a[href^="/book/m/app_install_info.asp"]:only-child)
 
 ! EBSi 교재 광고·윈터스쿨 이벤트
 www.ebsi.co.kr##.main_section.main_ad:has(.main_ad_desktop,.main_ad_mobile)
 www.ebsi.co.kr##.layerFloatBan:has(img:is([alt*="윈터스쿨 이벤트"],[alt="통합사회 통합과학 겨울방학 패키지"]))
 www.ebsi.co.kr##.modal_wrap.specialLecture:has(.modal_content img:is([alt="정시 합격예측 모의지원 서비스"],[alt="고3 인기 강좌 TOP5"]))
+www.ebsi.co.kr##section.container > .layerFloatBan:has(> .floatInner img[alt*="무상교재 신청 배너"]):has(area[href*="/grtsBookMain.ebs"]):style(position: static !important; width: 181px !important; margin: 1rem auto 2rem !important; padding-bottom: 30px !important)
+www.ebsi.co.kr##section.container > .modal_wrap.specialLecture.active:has(.modal_content img[alt="EBS 연계교재 목록 및 발행 일정 안내"]):has(button.modal_close):not(:has(input:not([type="checkbox"]),textarea,select)):style(position: static !important; height: auto !important; margin: 1rem auto !important; padding-block: 34px 42px !important; box-sizing: content-box !important)
+www.ebsi.co.kr##:where(:root:not([data-darkreader-mode])) section.container > .modal_wrap.specialLecture.active:has(.modal_content img[alt="EBS 연계교재 목록 및 발행 일정 안내"]):has(button.modal_close):not(:has(input:not([type="checkbox"]),textarea,select)):style(background: none !important)
+www.ebsi.co.kr##section.container > .modal_wrap.specialLecture.active:has(.modal_content img[alt="EBS 연계교재 목록 및 발행 일정 안내"]) > .modal:style(margin: 0 0 32px !important)
 www.ebsi.co.kr###proTopBannerArea.top_banner:has(> a[href*="promotion.ebsi.co.kr/goPromotion.do"]):not(:has(a[href]:not([href*="promotion.ebsi.co.kr/goPromotion.do"]),nav,form))
 www.ebsi.co.kr###proMainFioArea2.sticky_teacher_floating:has(> .teacher_home)
 www.ebsi.co.kr###proMainBigArea2.keyVisual_banner:has(a[href*="promotion.ebsi.co.kr/goPromotion.do"])
@@ -5853,11 +5935,12 @@ variety.com###leaderboard-no-padding.above-header-ad:has(> #adm-leaderboard)
 variety.com##.vip-banner__outer:has(#adm-homepage-top-stories)
 variety.com###adm-sponsored-most-popular.admz
 variety.com##.floating-preroll-ad:has(> .floating-preroll-ad-container > .floating-preroll-ad-close)
+variety.com,www.rollingstone.com##.admz[id^="adm-"]:has(> .adma.boomerang > .pmc-adm-boomerang-pub-div.ad-text > div:is([id^="gpt-"],[id^="div-gpt-"])):not(:has(nav,a,form,input,article,video,p,button))
 www.aljazeera.com##.container--ads-leaderboard-atf:has(> .ads > .ads__slot)
 www.aljazeera.com##.ads:is(.article-ad-left,.homepage-ad-left,.fs-sticky-footer):has(> .ads__slot):not(:has(a,input,form,nav,video))
 www.aljazeera.com##.ads__slot:has(.freestar-ads[id^="div-gpt-ad-"] iframe:is([aria-label="광고"],[aria-label="Advertisement"])):not(:has(a,input,form,nav,video))
 www.aljazeera.com##.container--ads:is(.in-article-ads,.container--ads-leaderboard-mid) > .ads:has(> .ads__title):has(> .ads__slot):not(:has(a,nav,form,input,article,video))
-www.aljazeera.com,apnews.com,www.rollingstone.com,www.thewrap.com##.cnx-ad-container .cnx-ad-bid-slot > .cnx-ad-slot:has(> video.cnx-ad-video-slot[aria-label="Advertisement"]):not(:has(nav,form,input,video[controls]))
+www.aljazeera.com,apnews.com,www.rollingstone.com,www.thewrap.com,variety.com##.cnx-ad-container .cnx-ad-bid-slot > .cnx-ad-slot:has(> video.cnx-ad-video-slot[aria-label="Advertisement"]):not(:has(nav,form,input,video[controls]))
 www.aljazeera.com###most-read-container:has(> .trending-articles)
 www.aljazeera.com##.sidebar-style.sib-newsletter-form
 nautil.us##.ad-slot-container:has(> div[id^="asc-Nautilus_"])
@@ -6002,6 +6085,14 @@ orbi.kr##.panel > .panel-body > ul.sponsor:has(> li a[href^="/000"])
 orbi.kr##body > #ads-Z:has(a[href*="servedby.aqua-adserver.com/"])
 orbi.kr##.layout-main > .ad-wrap:has(#ads-TD a[href*="servedby.aqua-adserver.com/"])
 orbi.kr##.layout-main #ads-EM1:has(a[href*="servedby.aqua-adserver.com/"])
+orbi.kr##.layout-main > #diamondBanner:has(> .image #ads-MM a[href*="servedby.aqua-adserver.com/"]):not(:has(form,input,nav,button,a[href]:not([href*="servedby.aqua-adserver.com/"])))
+orbi.kr##.layout-main > #diamondBanner:has(> .image #ads-MM a[href*="servedby.aqua-adserver.com/"]):not(:has(form,input,nav,button,a[href]:not([href*="servedby.aqua-adserver.com/"]))) + .main-menu:has(+ .diamond-banner-block:empty):style(position: fixed !important; top: 53px !important)
+orbi.kr##.layout-main > #diamondBanner:has(> .image #ads-MM a[href*="servedby.aqua-adserver.com/"]):not(:has(form,input,nav,button,a[href]:not([href*="servedby.aqua-adserver.com/"]))) + .main-menu + .diamond-banner-block:empty:style(height: 57px !important; padding: 0 !important)
+orbi.kr##.layout-main > div:has(> ins[data-revive-zoneid] > a[href*="servedby.aqua-adserver.com/"]):not(:has(nav,input,form,button,select,a[href]:not([href*="servedby.aqua-adserver.com/"])))
+orbi.kr##.layout-main .panel-body > :is(#ads-ME1,#ads-ME2,#ads-ME3):has(> ins[data-revive-zoneid] > a[href*="servedby.aqua-adserver.com/"])
+orbi.kr##.postList li.listAd:has(> #ads-MF:only-child > ins[data-revive-zoneid] > a[href*="servedby.aqua-adserver.com/"])
+orbi.kr###react__search-box [class^="_rankingContainer_"] > div:has(span[class^="_idx_"]):has(span[class^="_key_"]):not(:has(input,form,textarea,button)):style(visibility: hidden !important)
+orbi.kr###react__portal [class^="_modalContent_"] div:has(> .chakra-tabs [role="tablist"]):not(:has(input,form,textarea,select)):has(> p.chakra-text:has-text(/^실시간 인기 검색어$/))
 
 ! 드림레일 광고
 dreamrail.co.kr##.custom_code.header_bottom:has(> ins.adsbygoogle)
