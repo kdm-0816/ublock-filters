@@ -3712,7 +3712,8 @@ m.ssg.com,m-emart.ssg.com##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-
 m.auction.co.kr##.index-container > .box__sponsor-floating:has(> a.btn_detail[href*="/n/showroom"])
 
 ! 올리브영 · 첫 화면 추천 슬라이드
-www.oliveyoung.co.kr###Contents > #mainReComSlider.main_recomm_wrap.slick-slider:not(:has(nav,form,select,input[type="search"]))
+www.oliveyoung.co.kr###Contents > #mainReComSlider.main_recomm_wrap:not(:has(nav,form,select,input[type="search"]))
+www.oliveyoung.co.kr###Contents > h3.main_sub_tit:has(+ #mainReComSlider.main_recomm_wrap):not(:has(+ #mainReComSlider :is(nav,form,select,input[type="search"])))
 www.oliveyoung.co.kr###w_search_box .search_layer .layer_inner > #w_pop_cont.sharp_rise:has(ul#mainPopword):not(:has(input,nav,form,button,select,textarea))
 www.oliveyoung.co.kr###w_search_box .search_layer .layer_inner:has(> #w_pop_cont.sharp_rise ul#mainPopword) > #recent_cont.recent_keyword:style(width: 100% !important)
 www.oliveyoung.co.kr###w_search_box:has(input#query.header_search_input:not(:placeholder-shown)) .search_layer:has(#auto_search_cont > :is(#brand_cate_wrap,#ark_w.auto_list)):has(#recent_cont[style*="display: none"]):not(:has(#auto_search_cont :is(form,input,nav,select,button,textarea)))
