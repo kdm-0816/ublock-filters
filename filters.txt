@@ -1483,6 +1483,7 @@ www.ohmynews.com##.content_box > .AD-160x600:has(> [id^="dablewidget_"])
 www.kmib.co.kr##div[id^="from_"] > .ad_box:has(> iframe[title="광고"]):not(:has(a,form,nav))
 kormedi.com##div[id^="tdn_S003_kormedi_ga01_mo_post_mid_"]:has(iframe[aria-label="광고"])
 mnews.sbs.co.kr###contentText .article-mid-ad:has(iframe.adframe)
+news.sbs.co.kr##.w_search > .search_swiper:has(a[href^="/news/search/result.do"]):not(:has(input,button,select,textarea,form,nav))
 www.hankyung.com###articletxt.article-body > iframe[title="광고"]
 www.yonhapnewstv.co.kr##.view-ad-fixed:has(> div[id^="RS_yonhapnewstv_bottomfix_"] iframe[aria-label="광고"])
 www.ytn.co.kr##.wing div[id^="aceplanet_"]:has(.ad_box iframe[src*="//ad.aceplanet.co.kr/"])
@@ -3712,6 +3713,13 @@ m.auction.co.kr##.index-container > .box__sponsor-floating:has(> a.btn_detail[hr
 
 ! 올리브영 · 첫 화면 추천 슬라이드
 www.oliveyoung.co.kr###Contents > #mainReComSlider.main_recomm_wrap.slick-slider:not(:has(nav,form,select,input[type="search"]))
+www.oliveyoung.co.kr###w_search_box .search_layer .layer_inner > #w_pop_cont.sharp_rise:has(ul#mainPopword):not(:has(input,nav,form,button,select,textarea))
+www.oliveyoung.co.kr###w_search_box .search_layer .layer_inner:has(> #w_pop_cont.sharp_rise ul#mainPopword) > #recent_cont.recent_keyword:style(width: 100% !important)
+www.oliveyoung.co.kr###w_search_box:has(input#query.header_search_input:not(:placeholder-shown)) .search_layer:has(#auto_search_cont > :is(#brand_cate_wrap,#ark_w.auto_list)):has(#recent_cont[style*="display: none"]):not(:has(#auto_search_cont :is(form,input,nav,select,button,textarea)))
+m.oliveyoung.co.kr###main-inner-swiper-home section[class^="TrendingKeywordSection_trending-keyword-section__"]:has([class*="TrendingKeywordSection_goto__"]):not(:has(form,nav,input,select,textarea))
+m.oliveyoung.co.kr##main#content [class^="search-input-page_content__"] > :is(section[class^="ai-agent-keyword-section_agent-keyword__"],div[class^="hot-keyword-section_sudden_search__"]):not(:has(form,nav,input,textarea,select))
+m.oliveyoung.co.kr##main#content [class^="search-input-page_content__"] > [class^="auto-complete-section_auto-area__"]:has(ul[class^="auto-complete-section_list__"],[class^="auto-complete-section_auto-related__"]):not(:has(nav,form,input,button,select,textarea))
+m.oliveyoung.co.kr##[class^="product-container_result__"] > [class^="keyword-from-review_keywordFromReviewWrap__"]:has([class^="keyword-from-review_scrollArea__"] a):not(:has(form,nav,input,button,select,textarea))
 m.oliveyoung.co.kr##body > .ab-iam-root.ab-effect-slide:has(> .ab-in-app-message.ab-slideup.ab-clickable):not(:has(form,input,select,textarea)):has-text(/신규 가입하면\s*첫 구매 쿠폰 자동 발급|뷰티포인트 멤버십 연동하고[\s\S]*올리브포인트 3% 추가 적립/)
 m.oliveyoung.co.kr##body > .ab-iam-root.ab-effect-html:has(> iframe.ab-in-app-message:only-child[srcdoc*="intro_popup_impression2"][srcdoc*="/planshop/getPlanShopDetail.do"][srcdoc*="popupCloseBtn"][srcdoc*="swiper-slide"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<textarea" i],[srcdoc*="<select" i]))
 m.oliveyoung.co.kr##body.ab-pause-scrolling:has(> .ab-iam-root.ab-effect-html > iframe.ab-in-app-message:only-child[srcdoc*="intro_popup_impression2"][srcdoc*="/planshop/getPlanShopDetail.do"][srcdoc*="popupCloseBtn"][srcdoc*="swiper-slide"]:not([srcdoc*="<form" i],[srcdoc*="<input" i],[srcdoc*="<textarea" i],[srcdoc*="<select" i])):not(:has(dialog[open],[aria-modal="true"],[class*="ThemeDrawerV3Panel_open__"],.ab-iam-root.ab-effect-html ~ .ab-iam-root:not(.ab-effect-slide),.ab-iam-root:not(.ab-effect-slide) ~ .ab-iam-root.ab-effect-html)):style(overflow-y: auto !important; touch-action: auto !important)
@@ -5536,7 +5544,14 @@ m.comic.naver.com###naver_glad_da.section_da:has(iframe#naver_glad_da_tgtLREC)
 comic.naver.com###wrap > aside#ad_premium_area[class*="WingBanner__wing_banner"]
 map.naver.com##.home_scroll > [class*="StyledHomeAdBanner-"]:has(> #base_ad_area.ad_area):not(:has(input,nav,button,form))
 www.clien.net##.ad_banner:is(#div-pc-main-top,#div-pc-main-center,#div-pc-list-below)
+www.clien.net##.contents_main > div:has(> #div-pc-main-center.ad_banner:only-child):not(:has(a,button,form,nav,input,article,select,textarea,video))
+www.clien.net###down > .footer_ad:has(> .main_under:only-child > #div-pc-main-under.ad_banner:only-child):not(:has(a,button,form,nav,input,video))
+www.clien.net##.post_writer > div:has(> #div-pc-view-center.ad_banner:only-child):not(:has(a,button,form,nav,input,article,select,textarea,video))
+www.clien.net##:is(.view_bottom_ad,.list_bottom_ad):has(> #div-pc-list-below.ad_banner:only-child):not(:has(a,button,form,nav,input,article,select,textarea,video))
+www.clien.net,m.clien.net##:is(#naverAd,#naverAd2,#naverAdTop):has(> .naver_ad:only-child a[href^="https://ader.naver.com/"]):not(:has(form,button,input,select,textarea,nav,article,.list_item,.post_content))
 m.clien.net##.ad_banner:is(#div-mw-main-top,#div-mw-main-center)
+m.clien.net##:is(.content_main,.content_list.search,.post_view,#listDiv.view_list) > div:has(> div:only-child > .ad_banner:is(#div-mw-main-top,#div-mw-main-center,#div-mw-list-center,#div-mw-view-top,#div-mw-view-center):only-child):not(:has(a,button,form,nav,input,article,select,textarea,video))
+m.clien.net##:is(.content_view_list,.nav_container) > div:has(> div:only-child > .ad_banner:is(#div-mw-main-under,#div-mw-view-under,#div-mw-list-under) + button.btn_ad_close):not(:has(a,button:not(.btn_ad_close),form,nav,input,article,select,textarea,video,.list_item))
 m.clien.net##.shop_naver:has(> #n_main_shop_1 iframe#n_main_shop_1_tgtLREC):not(:has(nav,input,form,a,button))
 bobaedream.co.kr##div[id^="div-gpt-ad-"]:has(iframe[aria-label="광고"])
 m.bobaedream.co.kr##.wtg__wrapper:has(> .wtg__slot iframe[title="3rd party ad content"]):not(:has(a,nav,form,input))
@@ -5547,6 +5562,7 @@ dvdprime.com###ad_view_right1.rc_ad:has(> #slot-3):not(:has(a,input,form,nav,but
 chimhaha.net##div[id^="slot-"]:has(iframe[src*="//sf.vntsm.com/"]):not(:has(a,nav,button,input,form))
 superuser.com##div.everyoneloves__native-question[id^="dfp-nativequestion-"]:has(iframe[aria-label="광고"])
 superuser.com###sidebar .zone-container-sidebar:has(> :is(#dfp-tsb,#dfp-msb,#dfp-bsb) iframe:is([aria-label="광고"],[aria-label="Advertisement"])):not(:has(a,button:not(.js-report-ad),form,nav,input))
+superuser.com##body > #pb-anchor--wrapper.tude-anchor-wrapper-outer:has(> #pb-anchor--wrapper-inner > #pb-anchor.tude-anchor-slot):not(:has(a,button:not(.js-report-ad),form,nav,input,select,textarea,video))
 display.cjonstyle.com##.appsflyer-smart-banner-host:has(> #smart-banner.responsive-wrapper):has-text(/앱 설치하면/)
 
 ! 시사IN · 첫 화면과 기사 상단 광고
@@ -5602,8 +5618,16 @@ m.hnsmall.com##.homebanner-pop.pos-bottom:has(.homebanner-cont)
 m.hnsmall.com##body:has(> .homebanner-pop.pos-bottom:not([style*="display: none"])) > .layerDim
 
 ! 공영쇼핑
-www.gongyoungshop.kr##header.global-header > .top-banner:has(a[href*="/event/selectEventDetail.do"])
+www.gongyoungshop.kr##header.global-header > .top-banner:has(a[href*="/event/selectEventDetail.do"],a[onclick*="bizTool.netFunnel.eventDetail("] img[src*="/share/admin/banner/"]):not(:has(nav,input,button,form,select,textarea))
 www.gongyoungshop.kr##.bigbanner-wrapper > .banner-wrapper:has(.tp-main-banner-auto):not(:has(.bigbanner-tv))
+www.gongyoungshop.kr##.global-header-wrapper > .global-search-ranking:has(> #swiperSearchRanking .dv-search-tab1-roll a.search-rank-item):not(:has(nav,input,button,form,select,textarea))
+www.gongyoungshop.kr###globalSearchDropdown > .dv-gnb-search-auto-kword:has(ul.search-key-list > li.dv-gnb-search-auto-kword-item):not(:has(input,button,select,textarea,form,nav))
+www.gongyoungshop.kr###globalSearchDropdown:has(> .dv-gnb-search-auto-kword li.dv-gnb-search-auto-kword-item):has(> .dv-gnb-search-tab2[style*="display: none"]):style(padding-top: 0 !important)
+www.gongyoungshop.kr###mainContent > .search-header.dv-search-result > .tags-container.dv-relation-kwd-list:has(a.tag-item.dv-relation-kwd-list-item):not(:has(input,select,nav,textarea,form,button))
+m.gongyoungshop.kr###mainContainer .tp-main-hotkeyword:has(> .search-ranking-home #swiperSearchRanking .swiper-slide):not(:has(input,button,select,textarea,form,nav))
+m.gongyoungshop.kr###globalSearch > .dv-gnb-search-auto-kword:has(ul.search-key-list > li.dv-gnb-search-auto-kword-item):not(:has(input,button,select,textarea,form,nav))
+m.gongyoungshop.kr###globalSearch > .dv-gnb-search-sum-body .searchbox:has(> ul.dv-search-tab1-layer > li.dv-search-tab1-layer-item):not(:has(.dv-gnb-search-tab2,input,button,select,textarea,form,nav))
+m.gongyoungshop.kr###mainContent > #kwdList.dv-relation-kwd-list:has(ul.search-key-buttons > li.dv-relation-kwd-list-item):not(:has(nav,input,button,form,select,textarea))
 m.gongyoungshop.kr###topAppBanner.dv-appdown-popup
 m.gongyoungshop.kr###homeFloating.dv-float-popup
 m.gongyoungshop.kr##body.gy-home #gnbContainer > #mainZoneBanners:has(#topBannerPlayer a[gbn="eventNo"] img[src*="/display/rollingbanner/"]):not(:has(#topBannerPlayer :is(input,button,nav,form,select,video[controls])))
@@ -5965,6 +5989,7 @@ apnews.com##.FreeStar.Advertisement:has(> .apnews_home_curated)
 www.npr.org##.homepage-injected-ad:has(> aside.ad-wrap)
 www.npr.org##aside.ad-wrap:has(> .ad-header):has(.ad-config)
 edition.cnn.com##.ad-slot-header__wrapper:has(> .ad-slot-header .ad-slot)
+edition.cnn.com##:is(.zone__ads,.container__ads,.ad-slot-dynamic) > .ad-slot:has(> div.ad:is([id^="ad_bnr_"],[id^="ad_rect_"],[id^="ad_nat_"])):not(:has(a,form,input,button,nav,select,video,article))
 www.bloomberg.com##[data-component="leaderboard-ad"]:has(> #leaderboard-decoupled)
 www.bloomberg.com##div[class*="media-ui-BaseAd_adPlaceholder-"][aria-label="Advertisement"]:not(:has(a,button,nav,input,form,video))
 www.bloomberg.com###fortress-container-root [class^="_dismissibleBanner_"]:has([class^="_dismissArea_"]):has-text(/New Year Sale:\s*Save over/):not(:has(form,input,select))
@@ -6013,18 +6038,20 @@ www.tomsguide.com###latest---trending.widget-latest---trending:has(> .widget-hea
 9to5mac.com##aside.sidebar > .ninetofive-trending-deals:has(> .trending-deals)
 9to5google.com##.ad-container--leaderboard:has(> .inlinead)
 9to5google.com##ins.adsbygoogle
+9to5google.com##.post-content > [id^="div-gpt-ad-outbrain-ad-"]:not(:has(a,button,form,nav,input,select,textarea,article,video,p))
+9to5google.com##.cnx-ad-container .cnx-ad-slot iframe[title="Advertisement"]
 www.androidauthority.com###pw-oop-bottom_rail.pw-tag:has(iframe[aria-label="ad"])
 www.npr.org##div[id^="ad-standard__ayManagerEnv__"]:has(iframe[aria-label="Advertisement"])
 www.npr.org##div[id^="ad-backstage__ayManagerEnv__"]:has(iframe[aria-label="Advertisement"])
 www.tomsguide.com,www.androidcentral.com,www.pcgamer.com##.bordeaux-slot.bordeaux-filled-slot:has(> div[id^="bordeaux-ad-"]):not(:has(nav,a,form,input,video))
 www.tomsguide.com##.skyscraper-container:has(.skyscraper-gpt-left[id^="bordeaux-ad-"]):not(:has(nav,a,form,input,video))
 9to5google.com##.inlinead.ad-container--river:has(> .pw-tag)
-9to5google.com##aside.sidebar > .hide-sm:has(iframe:is([src*="//cdn.fservr.com/"],[src*="//cdn.gresrv.com/"])):not(:has(a,form,input,button,video))
+9to5google.com##aside.sidebar > .hide-sm:has(iframe:is([src*="//cdn.fservr.com/"],[src*="//cdn.gresrv.com/"],[src*="//cdn.dclsrv.com/"])):not(:has(a,form,input,button,video))
 9to5google.com##aside.sidebar > .ninetofive-network-trending:has(> .network-trending)
 9to5google.com##aside.sidebar > .ninetofive-trending-deals:has(> .trending-deals)
 www.androidcentral.com###ads-lightbox2.widget-ads:has(> #bdx_static-lightbox2)
 www.androidcentral.com###main > #top-leaderboard.ad-unit
-www.androidcentral.com##.bordeaux-anchored-container:has(> #bordeaux_slot_anchored > div[id^="bordeaux-ad-"] iframe[aria-label="Advertisement"]):not(:has(nav,input,form,video))
+www.androidcentral.com##.bordeaux-anchored-container:has(> #bordeaux_slot_anchored.bordeaux-slot > div[id^="bordeaux-ad-"]):not(:has(nav,input,form,video,a,select,textarea))
 
 ! 게임 · 광고와 인기 링크
 www.gamespot.com##.fandom-ad-sticky-container:has(.fandom-ad-wrapper > fandom-ad)
@@ -6227,7 +6254,7 @@ www.spotvnews.co.kr##.article_wide > iframe[src*="//ad.reople.co.kr/"]
 www.spotvnews.co.kr##.article_wide .article div[id^="rtbx-ad-pl-"]:not(:has(nav,input,form,video,figure))
 www.spotvnews.co.kr,m.fomos.kr##html > #google-anno-sa:has(> #google-anno-sa-glow-border,> span#gda):remove()
 www.sportschosun.com,www.spotvnews.co.kr,www.lec.co.kr,www.bntnews.co.kr,www.itbiznews.com##html > ins.adsbygoogle.adsbygoogle-noablate:has(iframe[id^="aswift_"]):remove()
-www.wikitree.co.kr,m.wikitree.co.kr,zdnet.co.kr,www.hani.co.kr,www.sportschosun.com,www.spotvnews.co.kr,www.the-independent.com##.videoCube.trc_spotlight_item:has(.attribution-disclosure-link-sponsored a[rel~="sponsored"]):not(:has(form,nav,input,article))
+www.wikitree.co.kr,m.wikitree.co.kr,zdnet.co.kr,www.hani.co.kr,www.sportschosun.com,www.spotvnews.co.kr,www.the-independent.com,m.pressian.com##.videoCube.trc_spotlight_item:has(.attribution-disclosure-link-sponsored a[rel~="sponsored"]):not(:has(form,nav,input,article))
 www.asiatoday.co.kr##div[class^="InstreamDom_player_"] iframe[src*="//ad.adnmore.co.kr/"]
 www.asiatoday.co.kr###font.article_body > #jcg_wrap:has(iframe[src*="//kitweb.tadapi.info/"]):not(:has(a,input,p,figure,form,video))
 
